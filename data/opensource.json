@@ -10,10 +10,10 @@
       "url": "https://github.com/miqdadbadjuber/anti-slop",
       "homepage": "https://antislop.ai.id",
       "description": "Rules for an AI coding agent to filter out generic AI-generated UI designs, text, and code.",
-      "language": "JavaScript",
-      "stars": 10357,
-      "forks": 699,
-      "openIssues": 0,
+      "language": "Python",
+      "stars": 10415,
+      "forks": 703,
+      "openIssues": 1,
       "license": "MIT",
       "topics": [
         "accessibility",
@@ -28,7 +28,7 @@
         "ui-design"
       ],
       "archived": false,
-      "pushedAt": "2026-11-26T21:23:39Z",
+      "pushedAt": "2026-11-29T20:20:33Z",
       "createdAt": "2026-08-07T10:29:56Z"
     },
     {
@@ -128,14 +128,14 @@
       "language": "PHP",
       "stars": 1240,
       "forks": 1197,
-      "openIssues": 353,
+      "openIssues": 359,
       "license": null,
       "topics": [
         "opensid",
         "sistem-informasi-desa"
       ],
       "archived": false,
-      "pushedAt": "2026-11-28T12:18:53Z",
+      "pushedAt": "2026-11-29T10:10:23Z",
       "createdAt": "2016-05-21T10:55:38Z"
     },
     {
@@ -150,7 +150,7 @@
       "description": "Windows desktop app that turns long-form YouTube videos into 9:16 short-form clips — AI highlight detection, face-tracking portrait reframe, and word-by-word captions.",
       "language": "TypeScript",
       "stars": 1120,
-      "forks": 315,
+      "forks": 317,
       "openIssues": 2,
       "license": "MIT",
       "topics": [
@@ -187,9 +187,9 @@
       "homepage": "https://bridgeplay.dev",
       "description": "Free fork of NotProton: Windows Steam games in Mac Steam, on CodeWeavers' Wine and Apple's Game Porting Toolkit",
       "language": "Scala",
-      "stars": 1081,
-      "forks": 160,
-      "openIssues": 25,
+      "stars": 1089,
+      "forks": 159,
+      "openIssues": 29,
       "license": "GPL-3.0",
       "topics": [
         "apple-silicon",
@@ -208,7 +208,7 @@
         "winecx"
       ],
       "archived": false,
-      "pushedAt": "2026-11-28T23:25:49Z",
+      "pushedAt": "2026-11-30T00:48:33Z",
       "createdAt": "2026-10-20T03:13:58Z"
     },
     {
@@ -222,9 +222,9 @@
       "homepage": "https://ahmadrosid.github.io/nakama",
       "description": "The AI workspace where teams share agents, skills and automations that the whole company builds on.",
       "language": "TypeScript",
-      "stars": 870,
-      "forks": 150,
-      "openIssues": 30,
+      "stars": 872,
+      "forks": 151,
+      "openIssues": 33,
       "license": "MIT",
       "topics": [
         "agents",
@@ -234,7 +234,7 @@
         "openai"
       ],
       "archived": false,
-      "pushedAt": "2026-11-28T19:15:13Z",
+      "pushedAt": "2026-11-29T19:02:08Z",
       "createdAt": "2026-05-23T06:02:30Z"
     },
     {
@@ -269,7 +269,7 @@
       "description": "Free Open Source Tailwind CSS Component for Sat-set Developers with Zero Configuration, Installation, and Setup",
       "language": "TypeScript",
       "stars": 420,
-      "forks": 27,
+      "forks": 28,
       "openIssues": 8,
       "license": "MIT",
       "topics": [
@@ -334,23 +334,24 @@
       "ownerAvatar": "https://avatars.githubusercontent.com/u/116653610?v=4",
       "url": "https://github.com/Drenzzz/ADBKit",
       "homepage": "https://adbkit.pages.dev",
-      "description": "A simple, modern GUI for ADB, Fastboot and Scrcpy",
+      "description": "All your daily ADB, Fastboot, and scrcpy tools in one native app.",
       "language": "TypeScript",
-      "stars": 376,
+      "stars": 379,
       "forks": 47,
       "openIssues": 5,
-      "license": "MIT",
+      "license": "GPL-3.0",
       "topics": [
         "adb",
         "fastboot",
         "go",
         "react",
         "scrcpy",
+        "typescript",
         "wails",
         "wails-app"
       ],
       "archived": false,
-      "pushedAt": "2026-11-28T15:40:06Z",
+      "pushedAt": "2026-11-29T04:18:40Z",
       "createdAt": "2025-11-04T15:37:00Z"
     },
     {
@@ -365,8 +366,8 @@
       "description": "Troupe any Agents in one UI for Claude, ChatGPT, Antigravity and 30+ more",
       "language": "TypeScript",
       "stars": 371,
-      "forks": 69,
-      "openIssues": 58,
+      "forks": 70,
+      "openIssues": 68,
       "license": "MIT",
       "topics": [
         "cross-platform",
@@ -384,7 +385,7 @@
         "workspace-manager"
       ],
       "archived": false,
-      "pushedAt": "2026-11-28T23:54:58Z",
+      "pushedAt": "2026-11-29T23:45:50Z",
       "createdAt": "2026-01-13T04:36:02Z"
     },
     {
@@ -440,7 +441,7 @@
       "description": "ERD Builder Pro is a database design and documentation tool for developers. Build ERDs, flowcharts, notes, and drawings — all in one workspace",
       "language": "TypeScript",
       "stars": 208,
-      "forks": 40,
+      "forks": 41,
       "openIssues": 13,
       "license": null,
       "topics": [
@@ -457,7 +458,7 @@
         "tiptap-editor"
       ],
       "archived": false,
-      "pushedAt": "2026-11-28T09:23:52Z",
+      "pushedAt": "2026-11-29T10:25:17Z",
       "createdAt": "2026-03-30T00:18:38Z"
     },
     {
@@ -527,7 +528,7 @@
       "homepage": "https://keirouter.app",
       "description": "Your friendly, blazing-fast, self-hostable AI gateway",
       "language": "Go",
-      "stars": 167,
+      "stars": 168,
       "forks": 56,
       "openIssues": 5,
       "license": "MIT",
@@ -632,7 +633,7 @@
       "language": "TypeScript",
       "stars": 107,
       "forks": 17,
-      "openIssues": 2,
+      "openIssues": 4,
       "license": null,
       "topics": [
         "browser-shell",
@@ -655,7 +656,7 @@
         "web-terminal"
       ],
       "archived": false,
-      "pushedAt": "2026-11-28T21:47:35Z",
+      "pushedAt": "2026-11-29T22:36:52Z",
       "createdAt": "2026-05-29T17:44:06Z"
     },
     {
@@ -669,7 +670,7 @@
       "homepage": "https://svelte-audio-ui.vercel.app/",
       "description": "A set of accessible and composable Audio UI components.",
       "language": "Svelte",
-      "stars": 104,
+      "stars": 106,
       "forks": 4,
       "openIssues": 16,
       "license": "MIT",
@@ -698,8 +699,8 @@
       "description": "IndoGitHubers is an application that displays the GitHub rank of users in Indonesia.",
       "language": "TypeScript",
       "stars": 99,
-      "forks": 22,
-      "openIssues": 11,
+      "forks": 23,
+      "openIssues": 12,
       "license": "MIT",
       "topics": [
         "hacktoberfest",
@@ -759,7 +760,7 @@
       "license": "MIT",
       "topics": [],
       "archived": false,
-      "pushedAt": "2026-11-28T10:36:14Z",
+      "pushedAt": "2026-11-30T00:38:53Z",
       "createdAt": "2026-06-09T15:06:10Z"
     },
     {
@@ -805,7 +806,7 @@
         "ruby"
       ],
       "archived": false,
-      "pushedAt": "2026-11-28T15:13:40Z",
+      "pushedAt": "2026-11-29T05:16:13Z",
       "createdAt": "2026-05-23T01:58:17Z"
     },
     {
@@ -858,6 +859,39 @@
       "createdAt": "2026-03-29T13:58:03Z"
     },
     {
+      "slug": "rizukirr/no-vibe",
+      "fullName": "rizukirr/no-vibe",
+      "name": "no-vibe",
+      "owner": "rizukirr",
+      "ownerUrl": "https://github.com/rizukirr",
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/230007457?v=4",
+      "url": "https://github.com/rizukirr/no-vibe",
+      "homepage": null,
+      "description": "Turn your AI coding agent into a tutor. It learns your level and adapts to you",
+      "language": "Shell",
+      "stars": 51,
+      "forks": 1,
+      "openIssues": 0,
+      "license": "MIT",
+      "topics": [
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "learning",
+        "llm",
+        "mentor",
+        "opencode",
+        "plugin",
+        "study",
+        "tutor",
+        "vibe-coding",
+        "vibecoding"
+      ],
+      "archived": false,
+      "pushedAt": "2026-11-21T17:54:13Z",
+      "createdAt": "2026-04-09T16:08:42Z"
+    },
+    {
       "slug": "mmenghancurkan/dynaqris",
       "fullName": "mmenghancurkan/dynaQRIS",
       "name": "dynaQRIS",
@@ -896,39 +930,6 @@
       "archived": false,
       "pushedAt": "2026-02-18T08:47:11Z",
       "createdAt": "2026-01-11T07:23:01Z"
-    },
-    {
-      "slug": "rizukirr/no-vibe",
-      "fullName": "rizukirr/no-vibe",
-      "name": "no-vibe",
-      "owner": "rizukirr",
-      "ownerUrl": "https://github.com/rizukirr",
-      "ownerAvatar": "https://avatars.githubusercontent.com/u/230007457?v=4",
-      "url": "https://github.com/rizukirr/no-vibe",
-      "homepage": null,
-      "description": "Turn your AI coding agent into a tutor. It learns your level and adapts to you",
-      "language": "Shell",
-      "stars": 49,
-      "forks": 1,
-      "openIssues": 0,
-      "license": "MIT",
-      "topics": [
-        "ai-agents",
-        "claude-code",
-        "codex",
-        "learning",
-        "llm",
-        "mentor",
-        "opencode",
-        "plugin",
-        "study",
-        "tutor",
-        "vibe-coding",
-        "vibecoding"
-      ],
-      "archived": false,
-      "pushedAt": "2026-11-21T17:54:13Z",
-      "createdAt": "2026-04-09T16:08:42Z"
     },
     {
       "slug": "andriawan/andkasir",
@@ -1045,7 +1046,7 @@
       "description": "Open-source, self-hostable Notion/Obsidian-style workspace — block editor for notes, docs and lightweight databases, plus a knowledge graph over them. Next.js 16 · React 19 · Convex · Tailwind v4.",
       "language": "TypeScript",
       "stars": 37,
-      "forks": 7,
+      "forks": 8,
       "openIssues": 0,
       "license": "MIT",
       "topics": [
@@ -1197,7 +1198,7 @@
       "license": "MIT",
       "topics": [],
       "archived": false,
-      "pushedAt": "2026-11-28T01:48:32Z",
+      "pushedAt": "2026-11-29T00:15:05Z",
       "createdAt": "2026-06-01T10:04:41Z"
     },
     {
@@ -1490,6 +1491,26 @@
       "createdAt": "2026-03-12T09:55:51Z"
     },
     {
+      "slug": "ahmadghaisanfad2/absen-kelas",
+      "fullName": "ahmadghaisanfad2/absen-kelas",
+      "name": "absen-kelas",
+      "owner": "ahmadghaisanfad2",
+      "ownerUrl": "https://github.com/ahmadghaisanfad2",
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/82021575?v=4",
+      "url": "https://github.com/ahmadghaisanfad2/absen-kelas",
+      "homepage": null,
+      "description": null,
+      "language": "TypeScript",
+      "stars": 13,
+      "forks": 3,
+      "openIssues": 0,
+      "license": "MIT",
+      "topics": [],
+      "archived": false,
+      "pushedAt": "2026-06-11T16:34:43Z",
+      "createdAt": "2026-05-31T14:34:04Z"
+    },
+    {
       "slug": "naeos-foundation/naeos",
       "fullName": "NAEOS-foundation/naeos",
       "name": "naeos",
@@ -1502,7 +1523,7 @@
       "language": "Go",
       "stars": 12,
       "forks": 6,
-      "openIssues": 60,
+      "openIssues": 62,
       "license": "Apache-2.0",
       "topics": [
         "linux",
@@ -1520,28 +1541,8 @@
         "system-programming-control-systems"
       ],
       "archived": false,
-      "pushedAt": "2026-11-28T20:00:33Z",
+      "pushedAt": "2026-11-29T18:05:52Z",
       "createdAt": "2026-07-09T15:14:16Z"
-    },
-    {
-      "slug": "ahmadghaisanfad2/absen-kelas",
-      "fullName": "ahmadghaisanfad2/absen-kelas",
-      "name": "absen-kelas",
-      "owner": "ahmadghaisanfad2",
-      "ownerUrl": "https://github.com/ahmadghaisanfad2",
-      "ownerAvatar": "https://avatars.githubusercontent.com/u/82021575?v=4",
-      "url": "https://github.com/ahmadghaisanfad2/absen-kelas",
-      "homepage": null,
-      "description": null,
-      "language": "TypeScript",
-      "stars": 12,
-      "forks": 3,
-      "openIssues": 0,
-      "license": "MIT",
-      "topics": [],
-      "archived": false,
-      "pushedAt": "2026-06-11T16:34:43Z",
-      "createdAt": "2026-05-31T14:34:04Z"
     },
     {
       "slug": "rizukirr/apic",
@@ -2183,14 +2184,14 @@
     {
       "name": "IndopenSource/awesome-indonesia",
       "url": "https://github.com/IndopenSource/awesome-indonesia",
-      "syncedAt": "2026-11-29T00:14:54.426Z"
+      "syncedAt": "2026-11-30T01:10:37.763Z"
     },
     {
       "name": "GitHub API",
       "url": "https://docs.github.com/en/rest/repos/repos#get-a-repository",
-      "syncedAt": "2026-11-29T00:14:54.426Z"
+      "syncedAt": "2026-11-30T01:10:37.763Z"
     }
   ],
-  "syncedAt": "2026-11-29T00:14:54.426Z",
+  "syncedAt": "2026-11-30T01:10:37.763Z",
   "count": 80
 }
