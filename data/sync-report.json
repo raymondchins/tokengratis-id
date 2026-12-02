@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T08:52:00.642Z",
+  "generatedAt": "2026-12-02T15:30:20.761Z",
   "outcome": "ok-with-warnings",
   "sources": {
     "mnfst/awesome-free-llm-apis": {
@@ -11,18 +11,18 @@
     "freellm.net": {
       "status": "ok",
       "providers": 23,
-      "models": 291,
+      "models": 292,
       "shapeIssues": [
         {
           "severity": "warn",
           "source": "freellm.net",
           "field": "maxOutput",
           "rule": "all-null-collapse",
-          "count": 291,
-          "total": 291,
+          "count": 292,
+          "total": 292,
           "ratio": 1,
           "samples": [],
-          "message": "Field \"maxOutput\": 100% null di 291 model dari sumber \"freellm.net\". Ini BISA legit (sumber emang ga publish kolom ini — persis kasus freellm.net yang Max Output-nya hilang dari layout baru, lihat INCIDENT 2026-07-25) ATAU tanda parser patah gagal narik kolom yang harusnya ada. Manusia perlu cek struktur sumber \"freellm.net\" langsung untuk mutusin."
+          "message": "Field \"maxOutput\": 100% null di 292 model dari sumber \"freellm.net\". Ini BISA legit (sumber emang ga publish kolom ini — persis kasus freellm.net yang Max Output-nya hilang dari layout baru, lihat INCIDENT 2026-07-25) ATAU tanda parser patah gagal narik kolom yang harusnya ada. Manusia perlu cek struktur sumber \"freellm.net\" langsung untuk mutusin."
         },
         {
           "severity": "warn",
@@ -86,12 +86,12 @@
         "field": "maxOutput",
         "rule": "maxoutput-shape",
         "count": 1,
-        "total": 122,
-        "ratio": 0.00819672131147541,
+        "total": 123,
+        "ratio": 0.008130081300813009,
         "samples": [
           "448"
         ],
-        "message": "Field \"maxOutput\": 1/122 (1%) nilai TIDAK berbentuk token output yang wajar (contoh valid: \"8K\", \"Varies\", \"Model-dependent\"). Sample: 448. Cek apakah kolom maxOutput di sumber \"merged\" ketuker dengan kolom lain (currency/tanggal/persentase/prosa bebas bukan bentuk maxOutput yang valid)."
+        "message": "Field \"maxOutput\": 1/123 (1%) nilai TIDAK berbentuk token output yang wajar (contoh valid: \"8K\", \"Varies\", \"Model-dependent\"). Sample: 448. Cek apakah kolom maxOutput di sumber \"merged\" ketuker dengan kolom lain (currency/tanggal/persentase/prosa bebas bukan bentuk maxOutput yang valid)."
       }
     ]
   },
@@ -115,10 +115,16 @@
       "fieldChurn": {
         "model": {
           "context": {
-            "eligible": 276,
-            "changed": 0,
-            "ratioPct": 0,
-            "examples": []
+            "eligible": 274,
+            "changed": 1,
+            "ratioPct": 0.36496350364963503,
+            "examples": [
+              {
+                "label": "nvidia-nim/stepfun-ai-step-5-preview",
+                "from": "1.0M",
+                "to": "262K"
+              }
+            ]
           },
           "maxOutput": {
             "eligible": 121,
@@ -127,13 +133,13 @@
             "examples": []
           },
           "modality": {
-            "eligible": 237,
+            "eligible": 236,
             "changed": 0,
             "ratioPct": 0,
             "examples": []
           },
           "rateLimit": {
-            "eligible": 178,
+            "eligible": 177,
             "changed": 0,
             "ratioPct": 0,
             "examples": []
@@ -142,15 +148,9 @@
         "provider": {
           "description": {
             "eligible": 16,
-            "changed": 1,
-            "ratioPct": 6.25,
-            "examples": [
-              {
-                "label": "axforge",
-                "from": "Permanent free tier, no credit card required: 3M tokens every 30 days, shared across models. Open models hosted in the EU (Stockholm, Sweden). OpenAI SDK-compatible.",
-                "to": "Permanent free tier: 3M tokens every 30 days, shared across models, after a card check (nothing charged). Open models hosted in the EU (Stockholm, Sweden). OpenAI SDK-compatible."
-              }
-            ]
+            "changed": 0,
+            "ratioPct": 0,
+            "examples": []
           },
           "baseUrl": {
             "eligible": 16,
@@ -166,9 +166,15 @@
           },
           "maxContext": {
             "eligible": 22,
-            "changed": 0,
-            "ratioPct": 0,
-            "examples": []
+            "changed": 1,
+            "ratioPct": 4.545454545454546,
+            "examples": [
+              {
+                "label": "openrouter",
+                "from": "1.049M",
+                "to": "1.024M"
+              }
+            ]
           }
         }
       }
@@ -181,11 +187,11 @@
       "source": "freellm.net",
       "field": "maxOutput",
       "rule": "all-null-collapse",
-      "count": 291,
-      "total": 291,
+      "count": 292,
+      "total": 292,
       "ratio": 1,
       "samples": [],
-      "message": "Field \"maxOutput\": 100% null di 291 model dari sumber \"freellm.net\". Ini BISA legit (sumber emang ga publish kolom ini — persis kasus freellm.net yang Max Output-nya hilang dari layout baru, lihat INCIDENT 2026-07-25) ATAU tanda parser patah gagal narik kolom yang harusnya ada. Manusia perlu cek struktur sumber \"freellm.net\" langsung untuk mutusin."
+      "message": "Field \"maxOutput\": 100% null di 292 model dari sumber \"freellm.net\". Ini BISA legit (sumber emang ga publish kolom ini — persis kasus freellm.net yang Max Output-nya hilang dari layout baru, lihat INCIDENT 2026-07-25) ATAU tanda parser patah gagal narik kolom yang harusnya ada. Manusia perlu cek struktur sumber \"freellm.net\" langsung untuk mutusin."
     },
     {
       "severity": "warn",
@@ -228,12 +234,12 @@
       "field": "maxOutput",
       "rule": "maxoutput-shape",
       "count": 1,
-      "total": 122,
-      "ratio": 0.00819672131147541,
+      "total": 123,
+      "ratio": 0.008130081300813009,
       "samples": [
         "448"
       ],
-      "message": "Field \"maxOutput\": 1/122 (1%) nilai TIDAK berbentuk token output yang wajar (contoh valid: \"8K\", \"Varies\", \"Model-dependent\"). Sample: 448. Cek apakah kolom maxOutput di sumber \"merged\" ketuker dengan kolom lain (currency/tanggal/persentase/prosa bebas bukan bentuk maxOutput yang valid)."
+      "message": "Field \"maxOutput\": 1/123 (1%) nilai TIDAK berbentuk token output yang wajar (contoh valid: \"8K\", \"Varies\", \"Model-dependent\"). Sample: 448. Cek apakah kolom maxOutput di sumber \"merged\" ketuker dengan kolom lain (currency/tanggal/persentase/prosa bebas bukan bentuk maxOutput yang valid)."
     }
   ],
   "quarantine": {

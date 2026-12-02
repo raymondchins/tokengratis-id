@@ -1,5 +1,21 @@
 [
   {
+    "date": "2026-12-02",
+    "providersAdded": [],
+    "providersRemoved": [],
+    "models": [
+      {
+        "provider": "OpenRouter",
+        "added": [
+          "ScaleDown: Toolcall (free)"
+        ],
+        "removed": [
+          "Particle AI: Particle-1 (free)"
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-11-29",
     "providersAdded": [],
     "providersRemoved": [],
@@ -1923,20 +1939,6 @@
         "provider": "NVIDIA NIM",
         "added": [
           "nvidia/nemotron-parse-2.0"
-        ],
-        "removed": []
-      }
-    ]
-  },
-  {
-    "date": "2026-09-12",
-    "providersAdded": [],
-    "providersRemoved": [],
-    "models": [
-      {
-        "provider": "NVIDIA NIM",
-        "added": [
-          "z-ai/glm-5.3-flash"
         ],
         "removed": []
       }

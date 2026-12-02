@@ -11,9 +11,9 @@
       "homepage": "https://antislop.ai.id",
       "description": "Rules for an AI coding agent to filter out generic AI-generated UI designs, text, and code.",
       "language": "Python",
-      "stars": 10549,
-      "forks": 712,
-      "openIssues": 1,
+      "stars": 10668,
+      "forks": 718,
+      "openIssues": 2,
       "license": "MIT",
       "topics": [
         "accessibility",
@@ -42,9 +42,9 @@
       "homepage": "https://uaparser.dev/",
       "description": "UAParser.js: The Essential Web Development Tool for User-Agent Detection. Detect Browsers, OS, Devices, Bots, Apps, AI Crawlers, and more. Run in Browser or Node",
       "language": "JavaScript",
-      "stars": 10221,
+      "stars": 10223,
       "forks": 1219,
-      "openIssues": 18,
+      "openIssues": 19,
       "license": "AGPL-3.0",
       "topics": [
         "analytics",
@@ -128,7 +128,7 @@
       "language": "PHP",
       "stars": 1242,
       "forks": 1197,
-      "openIssues": 343,
+      "openIssues": 346,
       "license": null,
       "topics": [
         "opensid",
@@ -149,9 +149,9 @@
       "homepage": null,
       "description": "Windows desktop app that turns long-form YouTube videos into 9:16 short-form clips — AI highlight detection, face-tracking portrait reframe, and word-by-word captions.",
       "language": "TypeScript",
-      "stars": 1123,
+      "stars": 1124,
       "forks": 319,
-      "openIssues": 2,
+      "openIssues": 3,
       "license": "MIT",
       "topics": [
         "ai-video",
@@ -187,9 +187,9 @@
       "homepage": "https://bridgeplay.dev",
       "description": "Free fork of NotProton: Windows Steam games in Mac Steam, on CodeWeavers' Wine and Apple's Game Porting Toolkit",
       "language": "Scala",
-      "stars": 1099,
-      "forks": 161,
-      "openIssues": 27,
+      "stars": 1107,
+      "forks": 163,
+      "openIssues": 29,
       "license": "GPL-3.0",
       "topics": [
         "apple-silicon",
@@ -208,7 +208,7 @@
         "winecx"
       ],
       "archived": false,
-      "pushedAt": "2026-12-01T08:38:04Z",
+      "pushedAt": "2026-12-02T14:34:07Z",
       "createdAt": "2026-10-20T03:13:58Z"
     },
     {
@@ -224,7 +224,7 @@
       "language": "TypeScript",
       "stars": 873,
       "forks": 151,
-      "openIssues": 33,
+      "openIssues": 37,
       "license": "MIT",
       "topics": [
         "agents",
@@ -234,7 +234,7 @@
         "openai"
       ],
       "archived": false,
-      "pushedAt": "2026-11-30T02:24:41Z",
+      "pushedAt": "2026-12-02T15:30:11Z",
       "createdAt": "2026-05-23T06:02:30Z"
     },
     {
@@ -268,7 +268,7 @@
       "homepage": "https://jokoui.web.id",
       "description": "Free Open Source Tailwind CSS Component for Sat-set Developers with Zero Configuration, Installation, and Setup",
       "language": "TypeScript",
-      "stars": 421,
+      "stars": 420,
       "forks": 28,
       "openIssues": 8,
       "license": "MIT",
@@ -294,10 +294,10 @@
       "url": "https://github.com/gnoviawan/troupe",
       "homepage": "https://usetroupe.dev",
       "description": "Troupe any Agents in one UI for Claude, ChatGPT, Antigravity and 30+ more",
-      "language": "TypeScript",
-      "stars": 385,
-      "forks": 71,
-      "openIssues": 69,
+      "language": "Rust",
+      "stars": 386,
+      "forks": 70,
+      "openIssues": 71,
       "license": "MIT",
       "topics": [
         "cross-platform",
@@ -315,7 +315,7 @@
         "workspace-manager"
       ],
       "archived": false,
-      "pushedAt": "2026-12-01T08:47:21Z",
+      "pushedAt": "2026-12-02T15:21:04Z",
       "createdAt": "2026-01-13T04:36:02Z"
     },
     {
@@ -329,9 +329,9 @@
       "homepage": "https://omni.weekndlabs.com/docs",
       "description": "The one place for the skills, keys and memory of every agent you use. Formerly OMNI.",
       "language": "Rust",
-      "stars": 382,
+      "stars": 380,
       "forks": 37,
-      "openIssues": 16,
+      "openIssues": 20,
       "license": "Apache-2.0",
       "topics": [
         "agentic-ai",
@@ -356,7 +356,7 @@
         "token-optimization"
       ],
       "archived": false,
-      "pushedAt": "2026-11-30T11:00:49Z",
+      "pushedAt": "2026-12-01T17:22:26Z",
       "createdAt": "2026-03-15T03:38:04Z"
     },
     {
@@ -370,7 +370,7 @@
       "homepage": "https://adbkit.xyz",
       "description": "All your daily ADB, Fastboot, and scrcpy tools in one native app.",
       "language": "TypeScript",
-      "stars": 378,
+      "stars": 379,
       "forks": 47,
       "openIssues": 0,
       "license": "GPL-3.0",
@@ -399,9 +399,9 @@
       "homepage": "https://uteke.app",
       "description": "Long-term memory for AI agents (MCP). One Rust binary, offline, 98.2% recall@5 on LongMemEval-S. Works with Claude Code, Cursor, Codex. Self-host free or use Uteke Cloud.",
       "language": "Rust",
-      "stars": 294,
+      "stars": 295,
       "forks": 30,
-      "openIssues": 9,
+      "openIssues": 10,
       "license": "Apache-2.0",
       "topics": [
         "agent-memory",
@@ -426,7 +426,7 @@
         "vector-database"
       ],
       "archived": false,
-      "pushedAt": "2026-12-01T03:18:47Z",
+      "pushedAt": "2026-12-01T19:18:53Z",
       "createdAt": "2026-05-29T00:27:31Z"
     },
     {
@@ -442,7 +442,7 @@
       "language": "TypeScript",
       "stars": 208,
       "forks": 41,
-      "openIssues": 13,
+      "openIssues": 16,
       "license": null,
       "topics": [
         "coding",
@@ -458,7 +458,7 @@
         "tiptap-editor"
       ],
       "archived": false,
-      "pushedAt": "2026-12-01T04:54:39Z",
+      "pushedAt": "2026-12-02T04:13:34Z",
       "createdAt": "2026-03-30T00:18:38Z"
     },
     {
@@ -528,7 +528,7 @@
       "homepage": "https://keirouter.app",
       "description": "Your friendly, blazing-fast, self-hostable AI gateway",
       "language": "Go",
-      "stars": 167,
+      "stars": 169,
       "forks": 55,
       "openIssues": 5,
       "license": "MIT",
@@ -567,7 +567,7 @@
       "homepage": "https://pddikti.kemdiktisaintek.go.id/",
       "description": "Unofficial Python 3 API wrapper to retrieve data from PDDIKTI Kemdikbudristek.",
       "language": "Python",
-      "stars": 145,
+      "stars": 146,
       "forks": 29,
       "openIssues": 0,
       "license": null,
@@ -633,7 +633,7 @@
       "language": "TypeScript",
       "stars": 107,
       "forks": 17,
-      "openIssues": 3,
+      "openIssues": 2,
       "license": null,
       "topics": [
         "browser-shell",
@@ -656,7 +656,7 @@
         "web-terminal"
       ],
       "archived": false,
-      "pushedAt": "2026-12-01T07:00:55Z",
+      "pushedAt": "2026-12-02T06:37:15Z",
       "createdAt": "2026-05-29T17:44:06Z"
     },
     {
@@ -723,7 +723,7 @@
       "homepage": "https://bansos.dev",
       "description": "bansos.dev — Promo developer Indonesia: domain gratis, AI credits, cloud credits, hosting free-tier, API credits, database credits, startup credits, diskon tools coding & hosting gratis. Open source.",
       "language": "Svelte",
-      "stars": 74,
+      "stars": 75,
       "forks": 19,
       "openIssues": 4,
       "license": "MIT",
@@ -740,7 +740,7 @@
         "sveltekit"
       ],
       "archived": false,
-      "pushedAt": "2026-11-28T09:19:36Z",
+      "pushedAt": "2026-12-01T11:18:29Z",
       "createdAt": "2026-06-11T13:28:54Z"
     },
     {
@@ -760,7 +760,7 @@
       "license": "MIT",
       "topics": [],
       "archived": false,
-      "pushedAt": "2026-12-01T05:48:22Z",
+      "pushedAt": "2026-12-02T09:08:56Z",
       "createdAt": "2026-06-09T15:06:10Z"
     },
     {
@@ -796,7 +796,7 @@
       "language": "Ruby",
       "stars": 56,
       "forks": 6,
-      "openIssues": 1,
+      "openIssues": 2,
       "license": "MIT",
       "topics": [
         "agent-orchestration",
@@ -806,7 +806,7 @@
         "ruby"
       ],
       "archived": false,
-      "pushedAt": "2026-12-01T06:55:28Z",
+      "pushedAt": "2026-12-02T15:20:08Z",
       "createdAt": "2026-05-23T01:58:17Z"
     },
     {
@@ -869,7 +869,7 @@
       "homepage": null,
       "description": "Turn your AI coding agent into a tutor. It learns your level and adapts to you",
       "language": "Shell",
-      "stars": 51,
+      "stars": 52,
       "forks": 1,
       "openIssues": 0,
       "license": "MIT",
@@ -991,7 +991,7 @@
       "homepage": "https://dns.akbxr.com",
       "description": "DNS Pemblokir Judol, Iklan & Tracker",
       "language": null,
-      "stars": 44,
+      "stars": 45,
       "forks": 5,
       "openIssues": 20,
       "license": "MIT",
@@ -1031,7 +1031,7 @@
         "omarchy"
       ],
       "archived": false,
-      "pushedAt": "2026-11-11T13:35:48Z",
+      "pushedAt": "2026-12-02T13:45:50Z",
       "createdAt": "2025-10-04T10:27:45Z"
     },
     {
@@ -1198,7 +1198,7 @@
       "license": "MIT",
       "topics": [],
       "archived": false,
-      "pushedAt": "2026-11-30T01:10:53Z",
+      "pushedAt": "2026-12-01T08:52:20Z",
       "createdAt": "2026-06-01T10:04:41Z"
     },
     {
@@ -1232,8 +1232,28 @@
         "vibecoding"
       ],
       "archived": false,
-      "pushedAt": "2026-11-30T17:25:09Z",
+      "pushedAt": "2026-12-02T14:53:57Z",
       "createdAt": "2026-04-21T15:17:02Z"
+    },
+    {
+      "slug": "muhfauziazhar/nusakit-api",
+      "fullName": "muhfauziazhar/nusakit-api",
+      "name": "nusakit-api",
+      "owner": "muhfauziazhar",
+      "ownerUrl": "https://github.com/muhfauziazhar",
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/72305833?v=4",
+      "url": "https://github.com/muhfauziazhar/nusakit-api",
+      "homepage": "https://nusakit.my.id",
+      "description": "🇮🇩 Indonesian Data Validation API — NIK, NPWP, Phone, Rupiah, Bank, Wilayah. Live: nusakit.my.id",
+      "language": "TypeScript",
+      "stars": 21,
+      "forks": 2,
+      "openIssues": 0,
+      "license": "MIT",
+      "topics": [],
+      "archived": false,
+      "pushedAt": "2026-06-13T16:18:08Z",
+      "createdAt": "2026-06-12T01:36:09Z"
     },
     {
       "slug": "rafiulm/warungos",
@@ -1284,7 +1304,7 @@
         "windows-desktop"
       ],
       "archived": false,
-      "pushedAt": "2026-11-30T18:54:42Z",
+      "pushedAt": "2026-12-01T10:43:40Z",
       "createdAt": "2026-02-23T13:59:12Z"
     },
     {
@@ -1319,26 +1339,6 @@
       "archived": false,
       "pushedAt": "2026-10-28T13:05:52Z",
       "createdAt": "2026-03-20T14:25:48Z"
-    },
-    {
-      "slug": "muhfauziazhar/nusakit-api",
-      "fullName": "muhfauziazhar/nusakit-api",
-      "name": "nusakit-api",
-      "owner": "muhfauziazhar",
-      "ownerUrl": "https://github.com/muhfauziazhar",
-      "ownerAvatar": "https://avatars.githubusercontent.com/u/72305833?v=4",
-      "url": "https://github.com/muhfauziazhar/nusakit-api",
-      "homepage": "https://nusakit.my.id",
-      "description": "🇮🇩 Indonesian Data Validation API — NIK, NPWP, Phone, Rupiah, Bank, Wilayah. Live: nusakit.my.id",
-      "language": "TypeScript",
-      "stars": 20,
-      "forks": 2,
-      "openIssues": 0,
-      "license": "MIT",
-      "topics": [],
-      "archived": false,
-      "pushedAt": "2026-06-13T16:18:08Z",
-      "createdAt": "2026-06-12T01:36:09Z"
     },
     {
       "slug": "rayasabari/yntk-ts",
@@ -1523,7 +1523,7 @@
       "language": "Go",
       "stars": 12,
       "forks": 6,
-      "openIssues": 62,
+      "openIssues": 73,
       "license": "Apache-2.0",
       "topics": [
         "linux",
@@ -1541,7 +1541,7 @@
         "system-programming-control-systems"
       ],
       "archived": false,
-      "pushedAt": "2026-11-30T17:43:07Z",
+      "pushedAt": "2026-12-02T14:31:58Z",
       "createdAt": "2026-07-09T15:14:16Z"
     },
     {
@@ -2184,14 +2184,14 @@
     {
       "name": "IndopenSource/awesome-indonesia",
       "url": "https://github.com/IndopenSource/awesome-indonesia",
-      "syncedAt": "2026-12-01T08:52:08.191Z"
+      "syncedAt": "2026-12-02T15:30:29.586Z"
     },
     {
       "name": "GitHub API",
       "url": "https://docs.github.com/en/rest/repos/repos#get-a-repository",
-      "syncedAt": "2026-12-01T08:52:08.191Z"
+      "syncedAt": "2026-12-02T15:30:29.586Z"
     }
   ],
-  "syncedAt": "2026-12-01T08:52:08.191Z",
+  "syncedAt": "2026-12-02T15:30:29.586Z",
   "count": 80
 }
