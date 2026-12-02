@@ -386,7 +386,7 @@
     "category": "devtool",
     "kind": "free_tier",
     "url": "https://sandscale.dev/pricing",
-    "description": "Sandbox microVM dan workspace cloud buat menjalankan coding agent (Claude Code, Codex, Cursor) di mesin sendiri, bukan di laptop. Paket Free ditujukan buat nyoba.",
+    "description": "Memindahkan kerja coding agent (Claude Code, Codex, Cursor) dari laptop ke environment cloud. Paket Free ditujukan buat nyoba, tetap dengan agent dan alur kerja yang sudah dipakai.",
     "limits": [
       "100 awake vCPU-hour/bulan",
       "3 box jalan bersamaan",
