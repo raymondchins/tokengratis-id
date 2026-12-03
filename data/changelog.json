@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-12-03",
+    "providersAdded": [],
+    "providersRemoved": [],
+    "models": [
+      {
+        "provider": "OpenRouter",
+        "added": [
+          "Particle AI: Particle-1 (free)",
+          "Recursive: Flint 1.1 (free)",
+          "Recursive: Flint Latest (free)"
+        ],
+        "removed": [
+          "Recursive: Flint (free)"
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-02",
     "providersAdded": [],
     "providersRemoved": [],
@@ -1917,28 +1935,6 @@
         "provider": "OpenRouter",
         "added": [
           "Z.ai: GLM 5.2 (free)"
-        ],
-        "removed": []
-      }
-    ]
-  },
-  {
-    "date": "2026-09-14",
-    "providersAdded": [],
-    "providersRemoved": [],
-    "models": [
-      {
-        "provider": "ModelScope",
-        "added": [
-          "nex-agi/Nex-N2.5-mini",
-          "nex-agi/Nex-N2.5-Pro"
-        ],
-        "removed": []
-      },
-      {
-        "provider": "NVIDIA NIM",
-        "added": [
-          "nvidia/nemotron-parse-2.0"
         ],
         "removed": []
       }

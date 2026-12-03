@@ -11,8 +11,8 @@
       "homepage": "https://antislop.ai.id",
       "description": "Rules for an AI coding agent to filter out generic AI-generated UI designs, text, and code.",
       "language": "Python",
-      "stars": 10668,
-      "forks": 718,
+      "stars": 10772,
+      "forks": 726,
       "openIssues": 2,
       "license": "MIT",
       "topics": [
@@ -57,7 +57,7 @@
         "user-agent-parser"
       ],
       "archived": false,
-      "pushedAt": "2026-11-28T05:01:26Z",
+      "pushedAt": "2026-12-03T05:46:46Z",
       "createdAt": "2012-02-01T01:11:49Z"
     },
     {
@@ -128,14 +128,14 @@
       "language": "PHP",
       "stars": 1242,
       "forks": 1197,
-      "openIssues": 346,
+      "openIssues": 347,
       "license": null,
       "topics": [
         "opensid",
         "sistem-informasi-desa"
       ],
       "archived": false,
-      "pushedAt": "2026-11-30T04:13:11Z",
+      "pushedAt": "2026-12-03T03:09:31Z",
       "createdAt": "2016-05-21T10:55:38Z"
     },
     {
@@ -149,7 +149,7 @@
       "homepage": null,
       "description": "Windows desktop app that turns long-form YouTube videos into 9:16 short-form clips — AI highlight detection, face-tracking portrait reframe, and word-by-word captions.",
       "language": "TypeScript",
-      "stars": 1124,
+      "stars": 1126,
       "forks": 319,
       "openIssues": 3,
       "license": "MIT",
@@ -187,9 +187,9 @@
       "homepage": "https://bridgeplay.dev",
       "description": "Free fork of NotProton: Windows Steam games in Mac Steam, on CodeWeavers' Wine and Apple's Game Porting Toolkit",
       "language": "Scala",
-      "stars": 1107,
+      "stars": 1110,
       "forks": 163,
-      "openIssues": 29,
+      "openIssues": 30,
       "license": "GPL-3.0",
       "topics": [
         "apple-silicon",
@@ -208,7 +208,7 @@
         "winecx"
       ],
       "archived": false,
-      "pushedAt": "2026-12-02T14:34:07Z",
+      "pushedAt": "2026-12-03T19:29:02Z",
       "createdAt": "2026-10-20T03:13:58Z"
     },
     {
@@ -223,8 +223,8 @@
       "description": "The AI workspace where teams share agents, skills and automations that the whole company builds on.",
       "language": "TypeScript",
       "stars": 873,
-      "forks": 151,
-      "openIssues": 37,
+      "forks": 152,
+      "openIssues": 36,
       "license": "MIT",
       "topics": [
         "agents",
@@ -234,7 +234,7 @@
         "openai"
       ],
       "archived": false,
-      "pushedAt": "2026-12-02T15:30:11Z",
+      "pushedAt": "2026-12-03T05:58:48Z",
       "createdAt": "2026-05-23T06:02:30Z"
     },
     {
@@ -295,9 +295,9 @@
       "homepage": "https://usetroupe.dev",
       "description": "Troupe any Agents in one UI for Claude, ChatGPT, Antigravity and 30+ more",
       "language": "Rust",
-      "stars": 386,
+      "stars": 392,
       "forks": 70,
-      "openIssues": 71,
+      "openIssues": 125,
       "license": "MIT",
       "topics": [
         "cross-platform",
@@ -315,7 +315,7 @@
         "workspace-manager"
       ],
       "archived": false,
-      "pushedAt": "2026-12-02T15:21:04Z",
+      "pushedAt": "2026-12-03T19:54:08Z",
       "createdAt": "2026-01-13T04:36:02Z"
     },
     {
@@ -331,7 +331,7 @@
       "language": "Rust",
       "stars": 380,
       "forks": 37,
-      "openIssues": 20,
+      "openIssues": 22,
       "license": "Apache-2.0",
       "topics": [
         "agentic-ai",
@@ -356,7 +356,7 @@
         "token-optimization"
       ],
       "archived": false,
-      "pushedAt": "2026-12-01T17:22:26Z",
+      "pushedAt": "2026-12-03T14:46:27Z",
       "createdAt": "2026-03-15T03:38:04Z"
     },
     {
@@ -371,7 +371,7 @@
       "description": "All your daily ADB, Fastboot, and scrcpy tools in one native app.",
       "language": "TypeScript",
       "stars": 379,
-      "forks": 47,
+      "forks": 48,
       "openIssues": 0,
       "license": "GPL-3.0",
       "topics": [
@@ -401,7 +401,7 @@
       "language": "Rust",
       "stars": 295,
       "forks": 30,
-      "openIssues": 10,
+      "openIssues": 11,
       "license": "Apache-2.0",
       "topics": [
         "agent-memory",
@@ -426,7 +426,7 @@
         "vector-database"
       ],
       "archived": false,
-      "pushedAt": "2026-12-01T19:18:53Z",
+      "pushedAt": "2026-12-03T18:19:21Z",
       "createdAt": "2026-05-29T00:27:31Z"
     },
     {
@@ -442,7 +442,7 @@
       "language": "TypeScript",
       "stars": 208,
       "forks": 41,
-      "openIssues": 16,
+      "openIssues": 12,
       "license": null,
       "topics": [
         "coding",
@@ -458,7 +458,7 @@
         "tiptap-editor"
       ],
       "archived": false,
-      "pushedAt": "2026-12-02T04:13:34Z",
+      "pushedAt": "2026-12-03T14:04:08Z",
       "createdAt": "2026-03-30T00:18:38Z"
     },
     {
@@ -529,7 +529,7 @@
       "description": "Your friendly, blazing-fast, self-hostable AI gateway",
       "language": "Go",
       "stars": 169,
-      "forks": 55,
+      "forks": 56,
       "openIssues": 5,
       "license": "MIT",
       "topics": [
@@ -567,7 +567,7 @@
       "homepage": "https://pddikti.kemdiktisaintek.go.id/",
       "description": "Unofficial Python 3 API wrapper to retrieve data from PDDIKTI Kemdikbudristek.",
       "language": "Python",
-      "stars": 146,
+      "stars": 147,
       "forks": 29,
       "openIssues": 0,
       "license": null,
@@ -656,7 +656,7 @@
         "web-terminal"
       ],
       "archived": false,
-      "pushedAt": "2026-12-02T06:37:15Z",
+      "pushedAt": "2026-12-03T02:05:32Z",
       "createdAt": "2026-05-29T17:44:06Z"
     },
     {
@@ -670,7 +670,7 @@
       "homepage": "https://svelte-audio-ui.vercel.app/",
       "description": "A set of accessible and composable Audio UI components.",
       "language": "Svelte",
-      "stars": 107,
+      "stars": 106,
       "forks": 4,
       "openIssues": 16,
       "license": "MIT",
@@ -760,7 +760,7 @@
       "license": "MIT",
       "topics": [],
       "archived": false,
-      "pushedAt": "2026-12-02T09:08:56Z",
+      "pushedAt": "2026-12-03T10:03:59Z",
       "createdAt": "2026-06-09T15:06:10Z"
     },
     {
@@ -806,7 +806,7 @@
         "ruby"
       ],
       "archived": false,
-      "pushedAt": "2026-12-02T15:20:08Z",
+      "pushedAt": "2026-12-03T09:55:51Z",
       "createdAt": "2026-05-23T01:58:17Z"
     },
     {
@@ -1018,7 +1018,7 @@
       "homepage": "https://rizukirr.github.io/hyprsimple-web/",
       "description": "Minimal aesthetic arch linux + hyprland dotfiles",
       "language": "Shell",
-      "stars": 42,
+      "stars": 43,
       "forks": 4,
       "openIssues": 0,
       "license": null,
@@ -1193,12 +1193,12 @@
       "description": "Directory free AI credits & free tier, Indonesia-first, auto-aggregated dari sumber komunitas. Aggregator transparan (bukan verifier), anti-halusinasi, maintenance nyaris nol.",
       "language": "JavaScript",
       "stars": 30,
-      "forks": 7,
-      "openIssues": 2,
+      "forks": 8,
+      "openIssues": 3,
       "license": "MIT",
       "topics": [],
       "archived": false,
-      "pushedAt": "2026-12-01T08:52:20Z",
+      "pushedAt": "2026-12-02T15:30:42Z",
       "createdAt": "2026-06-01T10:04:41Z"
     },
     {
@@ -1232,8 +1232,40 @@
         "vibecoding"
       ],
       "archived": false,
-      "pushedAt": "2026-12-02T14:53:57Z",
+      "pushedAt": "2026-12-03T08:15:01Z",
       "createdAt": "2026-04-21T15:17:02Z"
+    },
+    {
+      "slug": "muslimtify-org/muslimtify",
+      "fullName": "muslimtify-org/muslimtify",
+      "name": "muslimtify",
+      "owner": "muslimtify-org",
+      "ownerUrl": "https://github.com/muslimtify-org",
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/302768915?v=4",
+      "url": "https://github.com/muslimtify-org/muslimtify",
+      "homepage": "https://muslimtify.org",
+      "description": "A daily prayer notification & reminder for Muslims on Windows and Linux, supporting all global standard calculation methods, all madzhab, all country.",
+      "language": "C",
+      "stars": 21,
+      "forks": 1,
+      "openIssues": 1,
+      "license": "GPL-3.0",
+      "topics": [
+        "c-language",
+        "cross-platform",
+        "daemon",
+        "linux",
+        "muslim-prayer-times",
+        "muslims-prayer",
+        "notification",
+        "systemd",
+        "windows",
+        "windows-app",
+        "windows-desktop"
+      ],
+      "archived": false,
+      "pushedAt": "2026-12-03T16:41:38Z",
+      "createdAt": "2026-02-23T13:59:12Z"
     },
     {
       "slug": "muhfauziazhar/nusakit-api",
@@ -1274,38 +1306,6 @@
       "archived": false,
       "pushedAt": "2026-05-21T16:51:06Z",
       "createdAt": "2026-03-28T09:34:42Z"
-    },
-    {
-      "slug": "muslimtify-org/muslimtify",
-      "fullName": "muslimtify-org/muslimtify",
-      "name": "muslimtify",
-      "owner": "muslimtify-org",
-      "ownerUrl": "https://github.com/muslimtify-org",
-      "ownerAvatar": "https://avatars.githubusercontent.com/u/302768915?v=4",
-      "url": "https://github.com/muslimtify-org/muslimtify",
-      "homepage": "https://muslimtify.org",
-      "description": "A daily prayer notification & reminder for Muslims on Windows and Linux, supporting 21 global standard calculation methods, all madzhab, all country.",
-      "language": "C",
-      "stars": 20,
-      "forks": 1,
-      "openIssues": 0,
-      "license": "GPL-3.0",
-      "topics": [
-        "c-language",
-        "cross-platform",
-        "daemon",
-        "linux",
-        "muslim-prayer-times",
-        "muslims-prayer",
-        "notification",
-        "systemd",
-        "windows",
-        "windows-app",
-        "windows-desktop"
-      ],
-      "archived": false,
-      "pushedAt": "2026-12-01T10:43:40Z",
-      "createdAt": "2026-02-23T13:59:12Z"
     },
     {
       "slug": "rahmanef63/control-room",
@@ -1523,7 +1523,7 @@
       "language": "Go",
       "stars": 12,
       "forks": 6,
-      "openIssues": 73,
+      "openIssues": 75,
       "license": "Apache-2.0",
       "topics": [
         "linux",
@@ -1541,7 +1541,7 @@
         "system-programming-control-systems"
       ],
       "archived": false,
-      "pushedAt": "2026-12-02T14:31:58Z",
+      "pushedAt": "2026-12-03T18:46:33Z",
       "createdAt": "2026-07-09T15:14:16Z"
     },
     {
@@ -1900,7 +1900,7 @@
       "license": "Apache-2.0",
       "topics": [],
       "archived": false,
-      "pushedAt": "2026-11-30T12:46:41Z",
+      "pushedAt": "2026-12-03T08:01:46Z",
       "createdAt": "2025-11-22T11:52:35Z"
     },
     {
@@ -2184,14 +2184,14 @@
     {
       "name": "IndopenSource/awesome-indonesia",
       "url": "https://github.com/IndopenSource/awesome-indonesia",
-      "syncedAt": "2026-12-02T15:30:29.586Z"
+      "syncedAt": "2026-12-03T20:05:15.425Z"
     },
     {
       "name": "GitHub API",
       "url": "https://docs.github.com/en/rest/repos/repos#get-a-repository",
-      "syncedAt": "2026-12-02T15:30:29.586Z"
+      "syncedAt": "2026-12-03T20:05:15.425Z"
     }
   ],
-  "syncedAt": "2026-12-02T15:30:29.586Z",
+  "syncedAt": "2026-12-03T20:05:15.425Z",
   "count": 80
 }
