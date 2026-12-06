@@ -11,8 +11,8 @@
       "homepage": "https://antislop.ai.id",
       "description": "Rules for an AI coding agent to filter out generic AI-generated UI designs, text, and code.",
       "language": "Python",
-      "stars": 10838,
-      "forks": 731,
+      "stars": 10896,
+      "forks": 733,
       "openIssues": 0,
       "license": "MIT",
       "topics": [
@@ -99,7 +99,7 @@
       "language": "PHP",
       "stars": 1370,
       "forks": 306,
-      "openIssues": 56,
+      "openIssues": 57,
       "license": "GPL-2.0",
       "topics": [
         "blog",
@@ -128,14 +128,14 @@
       "language": "PHP",
       "stars": 1242,
       "forks": 1198,
-      "openIssues": 345,
+      "openIssues": 340,
       "license": null,
       "topics": [
         "opensid",
         "sistem-informasi-desa"
       ],
       "archived": false,
-      "pushedAt": "2026-12-03T03:09:31Z",
+      "pushedAt": "2026-12-05T21:11:06Z",
       "createdAt": "2016-05-21T10:55:38Z"
     },
     {
@@ -149,8 +149,8 @@
       "homepage": null,
       "description": "Windows desktop app that turns long-form YouTube videos into 9:16 short-form clips — AI highlight detection, face-tracking portrait reframe, and word-by-word captions.",
       "language": "TypeScript",
-      "stars": 1127,
-      "forks": 318,
+      "stars": 1128,
+      "forks": 319,
       "openIssues": 3,
       "license": "MIT",
       "topics": [
@@ -187,9 +187,9 @@
       "homepage": "https://bridgeplay.dev",
       "description": "Free fork of NotProton: Windows Steam games in Mac Steam, on CodeWeavers' Wine and Apple's Game Porting Toolkit",
       "language": "Scala",
-      "stars": 1118,
-      "forks": 161,
-      "openIssues": 31,
+      "stars": 1120,
+      "forks": 162,
+      "openIssues": 34,
       "license": "GPL-3.0",
       "topics": [
         "apple-silicon",
@@ -208,7 +208,7 @@
         "winecx"
       ],
       "archived": false,
-      "pushedAt": "2026-12-05T01:26:24Z",
+      "pushedAt": "2026-12-06T00:46:27Z",
       "createdAt": "2026-10-20T03:13:58Z"
     },
     {
@@ -222,9 +222,9 @@
       "homepage": "https://ahmadrosid.github.io/nakama",
       "description": "The AI workspace where teams share agents, skills and automations that the whole company builds on.",
       "language": "TypeScript",
-      "stars": 877,
-      "forks": 152,
-      "openIssues": 40,
+      "stars": 881,
+      "forks": 153,
+      "openIssues": 31,
       "license": "MIT",
       "topics": [
         "agents",
@@ -234,7 +234,7 @@
         "openai"
       ],
       "archived": false,
-      "pushedAt": "2026-12-04T14:49:23Z",
+      "pushedAt": "2026-12-05T19:10:23Z",
       "createdAt": "2026-05-23T06:02:30Z"
     },
     {
@@ -297,7 +297,7 @@
       "language": "Rust",
       "stars": 393,
       "forks": 70,
-      "openIssues": 109,
+      "openIssues": 100,
       "license": "MIT",
       "topics": [
         "cross-platform",
@@ -315,7 +315,7 @@
         "workspace-manager"
       ],
       "archived": false,
-      "pushedAt": "2026-12-05T01:37:01Z",
+      "pushedAt": "2026-12-05T22:35:45Z",
       "createdAt": "2026-01-13T04:36:02Z"
     },
     {
@@ -356,7 +356,7 @@
         "token-optimization"
       ],
       "archived": false,
-      "pushedAt": "2026-12-04T20:32:09Z",
+      "pushedAt": "2026-12-05T11:01:11Z",
       "createdAt": "2026-03-15T03:38:04Z"
     },
     {
@@ -426,7 +426,7 @@
         "vector-database"
       ],
       "archived": false,
-      "pushedAt": "2026-12-03T18:19:21Z",
+      "pushedAt": "2026-12-05T08:08:43Z",
       "createdAt": "2026-05-29T00:27:31Z"
     },
     {
@@ -796,7 +796,7 @@
       "language": "Ruby",
       "stars": 56,
       "forks": 6,
-      "openIssues": 2,
+      "openIssues": 1,
       "license": "MIT",
       "topics": [
         "agent-orchestration",
@@ -806,7 +806,7 @@
         "ruby"
       ],
       "archived": false,
-      "pushedAt": "2026-12-04T18:14:56Z",
+      "pushedAt": "2026-12-06T00:43:54Z",
       "createdAt": "2026-05-23T01:58:17Z"
     },
     {
@@ -1046,7 +1046,7 @@
       "description": "Open-source, self-hostable Notion/Obsidian-style workspace — block editor for notes, docs and lightweight databases, plus a knowledge graph over them. Next.js 16 · React 19 · Convex · Tailwind v4.",
       "language": "TypeScript",
       "stars": 37,
-      "forks": 9,
+      "forks": 10,
       "openIssues": 0,
       "license": "MIT",
       "topics": [
@@ -1198,7 +1198,7 @@
       "license": "MIT",
       "topics": [],
       "archived": false,
-      "pushedAt": "2026-12-03T20:05:25Z",
+      "pushedAt": "2026-12-05T01:37:25Z",
       "createdAt": "2026-06-01T10:04:41Z"
     },
     {
@@ -1232,7 +1232,7 @@
         "vibecoding"
       ],
       "archived": false,
-      "pushedAt": "2026-12-03T08:15:01Z",
+      "pushedAt": "2026-12-05T15:33:43Z",
       "createdAt": "2026-04-21T15:17:02Z"
     },
     {
@@ -1243,12 +1243,12 @@
       "ownerUrl": "https://github.com/muslimtify-org",
       "ownerAvatar": "https://avatars.githubusercontent.com/u/302768915?v=4",
       "url": "https://github.com/muslimtify-org/muslimtify",
-      "homepage": "https://muslimtify.org",
+      "homepage": "https://www.muslimtify.org",
       "description": "A daily prayer notification & reminder for Muslims on Windows and Linux, supporting all global standard calculation methods, all madzhab, all country.",
       "language": "C",
-      "stars": 22,
+      "stars": 23,
       "forks": 1,
-      "openIssues": 1,
+      "openIssues": 0,
       "license": "GPL-3.0",
       "topics": [
         "c-language",
@@ -1264,7 +1264,7 @@
         "windows-desktop"
       ],
       "archived": false,
-      "pushedAt": "2026-12-04T12:43:02Z",
+      "pushedAt": "2026-12-05T05:10:13Z",
       "createdAt": "2026-02-23T13:59:12Z"
     },
     {
@@ -1523,7 +1523,7 @@
       "language": "Go",
       "stars": 12,
       "forks": 6,
-      "openIssues": 80,
+      "openIssues": 83,
       "license": "Apache-2.0",
       "topics": [
         "linux",
@@ -1541,7 +1541,7 @@
         "system-programming-control-systems"
       ],
       "archived": false,
-      "pushedAt": "2026-12-04T16:44:05Z",
+      "pushedAt": "2026-12-05T16:06:43Z",
       "createdAt": "2026-07-09T15:14:16Z"
     },
     {
@@ -2204,14 +2204,14 @@
     {
       "name": "IndopenSource/awesome-indonesia",
       "url": "https://github.com/IndopenSource/awesome-indonesia",
-      "syncedAt": "2026-12-05T01:37:10.540Z"
+      "syncedAt": "2026-12-06T00:49:14.773Z"
     },
     {
       "name": "GitHub API",
       "url": "https://docs.github.com/en/rest/repos/repos#get-a-repository",
-      "syncedAt": "2026-12-05T01:37:10.540Z"
+      "syncedAt": "2026-12-06T00:49:14.773Z"
     }
   ],
-  "syncedAt": "2026-12-05T01:37:10.540Z",
+  "syncedAt": "2026-12-06T00:49:14.773Z",
   "count": 81
 }
