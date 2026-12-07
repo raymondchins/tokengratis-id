@@ -1,4 +1,13 @@
 {
   "version": 1,
-  "entries": {}
+  "entries": {
+    "opencode-zen": {
+      "kind": "churned",
+      "magnitude": 18,
+      "detail": "id churn, overlap 41% (22 -> 18 id)",
+      "streak": 1,
+      "firstSeen": "2026-12-07T01:02:13.287Z",
+      "lastSeen": "2026-12-07T01:02:13.287Z"
+    }
+  }
 }

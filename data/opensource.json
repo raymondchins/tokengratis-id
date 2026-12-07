@@ -11,9 +11,9 @@
       "homepage": "https://antislop.ai.id",
       "description": "Rules for an AI coding agent to filter out generic AI-generated UI designs, text, and code.",
       "language": "Python",
-      "stars": 10896,
-      "forks": 733,
-      "openIssues": 0,
+      "stars": 10957,
+      "forks": 736,
+      "openIssues": 6,
       "license": "MIT",
       "topics": [
         "accessibility",
@@ -28,7 +28,7 @@
         "ui-design"
       ],
       "archived": false,
-      "pushedAt": "2026-12-04T14:32:51Z",
+      "pushedAt": "2026-12-06T10:38:11Z",
       "createdAt": "2026-08-07T10:29:56Z"
     },
     {
@@ -42,7 +42,7 @@
       "homepage": "https://uaparser.dev/",
       "description": "UAParser.js: The Essential Web Development Tool for User-Agent Detection. Detect Browsers, OS, Devices, Bots, Apps, AI Crawlers, and more. Run in Browser or Node",
       "language": "JavaScript",
-      "stars": 10223,
+      "stars": 10222,
       "forks": 1219,
       "openIssues": 19,
       "license": "AGPL-3.0",
@@ -128,7 +128,7 @@
       "language": "PHP",
       "stars": 1242,
       "forks": 1198,
-      "openIssues": 340,
+      "openIssues": 343,
       "license": null,
       "topics": [
         "opensid",
@@ -150,7 +150,7 @@
       "description": "Windows desktop app that turns long-form YouTube videos into 9:16 short-form clips — AI highlight detection, face-tracking portrait reframe, and word-by-word captions.",
       "language": "TypeScript",
       "stars": 1128,
-      "forks": 319,
+      "forks": 320,
       "openIssues": 3,
       "license": "MIT",
       "topics": [
@@ -187,9 +187,9 @@
       "homepage": "https://bridgeplay.dev",
       "description": "Free fork of NotProton: Windows Steam games in Mac Steam, on CodeWeavers' Wine and Apple's Game Porting Toolkit",
       "language": "Scala",
-      "stars": 1120,
+      "stars": 1123,
       "forks": 162,
-      "openIssues": 34,
+      "openIssues": 45,
       "license": "GPL-3.0",
       "topics": [
         "apple-silicon",
@@ -208,7 +208,7 @@
         "winecx"
       ],
       "archived": false,
-      "pushedAt": "2026-12-06T00:46:27Z",
+      "pushedAt": "2026-12-07T01:02:05Z",
       "createdAt": "2026-10-20T03:13:58Z"
     },
     {
@@ -224,7 +224,7 @@
       "language": "TypeScript",
       "stars": 881,
       "forks": 153,
-      "openIssues": 31,
+      "openIssues": 34,
       "license": "MIT",
       "topics": [
         "agents",
@@ -234,7 +234,7 @@
         "openai"
       ],
       "archived": false,
-      "pushedAt": "2026-12-05T19:10:23Z",
+      "pushedAt": "2026-12-06T03:08:03Z",
       "createdAt": "2026-05-23T06:02:30Z"
     },
     {
@@ -295,9 +295,9 @@
       "homepage": "https://usetroupe.dev",
       "description": "Troupe any Agents in one UI for Claude, ChatGPT, Antigravity and 30+ more",
       "language": "Rust",
-      "stars": 393,
+      "stars": 396,
       "forks": 70,
-      "openIssues": 100,
+      "openIssues": 108,
       "license": "MIT",
       "topics": [
         "cross-platform",
@@ -315,7 +315,7 @@
         "workspace-manager"
       ],
       "archived": false,
-      "pushedAt": "2026-12-05T22:35:45Z",
+      "pushedAt": "2026-12-07T01:01:17Z",
       "createdAt": "2026-01-13T04:36:02Z"
     },
     {
@@ -329,7 +329,7 @@
       "homepage": "https://omni.weekndlabs.com/docs",
       "description": "The one place for the skills, keys and memory of every agent you use. Formerly OMNI.",
       "language": "Rust",
-      "stars": 380,
+      "stars": 381,
       "forks": 37,
       "openIssues": 20,
       "license": "Apache-2.0",
@@ -399,7 +399,7 @@
       "homepage": "https://uteke.app",
       "description": "Long-term memory for AI agents (MCP). One Rust binary, offline, 98.2% recall@5 on LongMemEval-S. Works with Claude Code, Cursor, Codex. Self-host free or use Uteke Cloud.",
       "language": "Rust",
-      "stars": 296,
+      "stars": 299,
       "forks": 30,
       "openIssues": 11,
       "license": "Apache-2.0",
@@ -442,7 +442,7 @@
       "language": "TypeScript",
       "stars": 208,
       "forks": 41,
-      "openIssues": 12,
+      "openIssues": 13,
       "license": null,
       "topics": [
         "coding",
@@ -458,7 +458,7 @@
         "tiptap-editor"
       ],
       "archived": false,
-      "pushedAt": "2026-12-03T14:04:08Z",
+      "pushedAt": "2026-12-06T04:29:05Z",
       "createdAt": "2026-03-30T00:18:38Z"
     },
     {
@@ -530,7 +530,7 @@
       "language": "Go",
       "stars": 169,
       "forks": 56,
-      "openIssues": 5,
+      "openIssues": 6,
       "license": "MIT",
       "topics": [
         "ai",
@@ -553,7 +553,7 @@
         "zai"
       ],
       "archived": false,
-      "pushedAt": "2026-11-19T12:50:59Z",
+      "pushedAt": "2026-12-06T04:23:04Z",
       "createdAt": "2026-05-31T09:02:50Z"
     },
     {
@@ -613,11 +613,11 @@
       "language": "Java",
       "stars": 131,
       "forks": 99,
-      "openIssues": 0,
+      "openIssues": 2,
       "license": null,
       "topics": [],
       "archived": false,
-      "pushedAt": "2026-12-04T00:42:57Z",
+      "pushedAt": "2026-12-06T22:46:36Z",
       "createdAt": "2018-08-06T13:38:19Z"
     },
     {
@@ -633,7 +633,7 @@
       "language": "TypeScript",
       "stars": 107,
       "forks": 17,
-      "openIssues": 2,
+      "openIssues": 4,
       "license": null,
       "topics": [
         "browser-shell",
@@ -656,7 +656,7 @@
         "web-terminal"
       ],
       "archived": false,
-      "pushedAt": "2026-12-05T00:32:20Z",
+      "pushedAt": "2026-12-06T23:35:04Z",
       "createdAt": "2026-05-29T17:44:06Z"
     },
     {
@@ -670,7 +670,7 @@
       "homepage": "https://svelte-audio-ui.vercel.app/",
       "description": "A set of accessible and composable Audio UI components.",
       "language": "Svelte",
-      "stars": 106,
+      "stars": 107,
       "forks": 4,
       "openIssues": 16,
       "license": "MIT",
@@ -700,7 +700,7 @@
       "language": "TypeScript",
       "stars": 99,
       "forks": 23,
-      "openIssues": 12,
+      "openIssues": 13,
       "license": "MIT",
       "topics": [
         "hacktoberfest",
@@ -709,7 +709,7 @@
         "hacktoberfest2023"
       ],
       "archived": false,
-      "pushedAt": "2026-11-16T20:43:56Z",
+      "pushedAt": "2026-12-06T08:32:40Z",
       "createdAt": "2023-09-05T12:35:21Z"
     },
     {
@@ -725,7 +725,7 @@
       "language": "Svelte",
       "stars": 75,
       "forks": 19,
-      "openIssues": 3,
+      "openIssues": 4,
       "license": "MIT",
       "topics": [
         "bansos",
@@ -740,7 +740,7 @@
         "sveltekit"
       ],
       "archived": false,
-      "pushedAt": "2026-12-04T09:57:04Z",
+      "pushedAt": "2026-12-06T11:30:27Z",
       "createdAt": "2026-06-11T13:28:54Z"
     },
     {
@@ -760,7 +760,7 @@
       "license": "MIT",
       "topics": [],
       "archived": false,
-      "pushedAt": "2026-12-04T09:31:05Z",
+      "pushedAt": "2026-12-06T21:34:24Z",
       "createdAt": "2026-06-09T15:06:10Z"
     },
     {
@@ -796,7 +796,7 @@
       "language": "Ruby",
       "stars": 56,
       "forks": 6,
-      "openIssues": 1,
+      "openIssues": 2,
       "license": "MIT",
       "topics": [
         "agent-orchestration",
@@ -806,7 +806,7 @@
         "ruby"
       ],
       "archived": false,
-      "pushedAt": "2026-12-06T00:43:54Z",
+      "pushedAt": "2026-12-06T16:36:27Z",
       "createdAt": "2026-05-23T01:58:17Z"
     },
     {
@@ -839,26 +839,6 @@
       "createdAt": "2026-05-23T05:37:35Z"
     },
     {
-      "slug": "maziyank/nats",
-      "fullName": "maziyank/nats",
-      "name": "nats",
-      "owner": "maziyank",
-      "ownerUrl": "https://github.com/maziyank",
-      "ownerAvatar": "https://avatars.githubusercontent.com/u/3317904?v=4",
-      "url": "https://github.com/maziyank/nats",
-      "homepage": "https://maziyank.github.io/nats",
-      "description": "NATS | Open Source Business and Accounting Software",
-      "language": "TypeScript",
-      "stars": 53,
-      "forks": 15,
-      "openIssues": 0,
-      "license": "MIT",
-      "topics": [],
-      "archived": false,
-      "pushedAt": "2026-08-15T04:08:04Z",
-      "createdAt": "2026-03-29T13:58:03Z"
-    },
-    {
       "slug": "rizukirr/no-vibe",
       "fullName": "rizukirr/no-vibe",
       "name": "no-vibe",
@@ -869,7 +849,7 @@
       "homepage": null,
       "description": "Turn your AI coding agent into a tutor. It learns your level and adapts to you",
       "language": "Shell",
-      "stars": 52,
+      "stars": 53,
       "forks": 1,
       "openIssues": 0,
       "license": "MIT",
@@ -890,6 +870,26 @@
       "archived": false,
       "pushedAt": "2026-11-21T17:54:13Z",
       "createdAt": "2026-04-09T16:08:42Z"
+    },
+    {
+      "slug": "maziyank/nats",
+      "fullName": "maziyank/nats",
+      "name": "nats",
+      "owner": "maziyank",
+      "ownerUrl": "https://github.com/maziyank",
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/3317904?v=4",
+      "url": "https://github.com/maziyank/nats",
+      "homepage": "https://maziyank.github.io/nats",
+      "description": "NATS | Open Source Business and Accounting Software",
+      "language": "TypeScript",
+      "stars": 53,
+      "forks": 15,
+      "openIssues": 0,
+      "license": "MIT",
+      "topics": [],
+      "archived": false,
+      "pushedAt": "2026-08-15T04:08:04Z",
+      "createdAt": "2026-03-29T13:58:03Z"
     },
     {
       "slug": "mmenghancurkan/dynaqris",
@@ -1198,7 +1198,7 @@
       "license": "MIT",
       "topics": [],
       "archived": false,
-      "pushedAt": "2026-12-05T01:37:25Z",
+      "pushedAt": "2026-12-06T00:49:24Z",
       "createdAt": "2026-06-01T10:04:41Z"
     },
     {
@@ -1264,7 +1264,7 @@
         "windows-desktop"
       ],
       "archived": false,
-      "pushedAt": "2026-12-05T05:10:13Z",
+      "pushedAt": "2026-12-06T07:00:13Z",
       "createdAt": "2026-02-23T13:59:12Z"
     },
     {
@@ -1523,7 +1523,7 @@
       "language": "Go",
       "stars": 12,
       "forks": 6,
-      "openIssues": 83,
+      "openIssues": 85,
       "license": "Apache-2.0",
       "topics": [
         "linux",
@@ -1541,7 +1541,7 @@
         "system-programming-control-systems"
       ],
       "archived": false,
-      "pushedAt": "2026-12-05T16:06:43Z",
+      "pushedAt": "2026-12-06T19:23:14Z",
       "createdAt": "2026-07-09T15:14:16Z"
     },
     {
@@ -1602,6 +1602,26 @@
       "archived": false,
       "pushedAt": "2026-10-01T04:23:44Z",
       "createdAt": "2026-03-25T12:38:25Z"
+    },
+    {
+      "slug": "rifqiakrm/code-island",
+      "fullName": "rifqiakrm/code-island",
+      "name": "code-island",
+      "owner": "rifqiakrm",
+      "ownerUrl": "https://github.com/rifqiakrm",
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/35358522?v=4",
+      "url": "https://github.com/rifqiakrm/code-island",
+      "homepage": "https://rifqiakrm.github.io/code-island/",
+      "description": "macOS app that turns your MacBook's notch into a live dashboard for Claude Code, Codex, etc",
+      "language": "Swift",
+      "stars": 10,
+      "forks": 2,
+      "openIssues": 0,
+      "license": "GPL-3.0",
+      "topics": [],
+      "archived": false,
+      "pushedAt": "2026-12-06T02:35:42Z",
+      "createdAt": "2026-04-23T06:17:57Z"
     },
     {
       "slug": "codecoradev/trapfall",
@@ -1674,24 +1694,37 @@
       "createdAt": "2026-06-02T04:21:59Z"
     },
     {
-      "slug": "rifqiakrm/code-island",
-      "fullName": "rifqiakrm/code-island",
-      "name": "code-island",
-      "owner": "rifqiakrm",
-      "ownerUrl": "https://github.com/rifqiakrm",
-      "ownerAvatar": "https://avatars.githubusercontent.com/u/35358522?v=4",
-      "url": "https://github.com/rifqiakrm/code-island",
-      "homepage": "https://rifqiakrm.github.io/code-island/",
-      "description": "macOS app that turns your MacBook's notch into a live dashboard for Claude Code, Codex, etc",
-      "language": "Swift",
+      "slug": "wauputr4/agent-proxmox",
+      "fullName": "wauputr4/agent-proxmox",
+      "name": "agent-proxmox",
+      "owner": "wauputr4",
+      "ownerUrl": "https://github.com/wauputr4",
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/103489788?v=4",
+      "url": "https://github.com/wauputr4/agent-proxmox",
+      "homepage": "https://skills.sh/wauputr4/agent-proxmox/proxmox-host-operator",
+      "description": "Reusable AI agent skill for safe Proxmox homelab production operations, LXC activity logging, backups, security, and migration runbooks.",
+      "language": "Python",
       "stars": 9,
-      "forks": 2,
-      "openIssues": 0,
-      "license": "GPL-3.0",
-      "topics": [],
+      "forks": 1,
+      "openIssues": 1,
+      "license": "MIT",
+      "topics": [
+        "ai-agent",
+        "backup",
+        "cloudflare",
+        "codex",
+        "devops",
+        "homelab",
+        "lxc",
+        "proxmox",
+        "proxmox-ve",
+        "skills",
+        "skills-sh",
+        "tailscale"
+      ],
       "archived": false,
-      "pushedAt": "2026-07-30T12:28:13Z",
-      "createdAt": "2026-04-23T06:17:57Z"
+      "pushedAt": "2026-11-25T18:37:23Z",
+      "createdAt": "2026-06-06T16:32:11Z"
     },
     {
       "slug": "rrndev/app-permission-analyzer",
@@ -1717,39 +1750,6 @@
       "archived": false,
       "pushedAt": "2026-05-23T13:14:20Z",
       "createdAt": "2026-05-23T08:12:20Z"
-    },
-    {
-      "slug": "wauputr4/agent-proxmox",
-      "fullName": "wauputr4/agent-proxmox",
-      "name": "agent-proxmox",
-      "owner": "wauputr4",
-      "ownerUrl": "https://github.com/wauputr4",
-      "ownerAvatar": "https://avatars.githubusercontent.com/u/103489788?v=4",
-      "url": "https://github.com/wauputr4/agent-proxmox",
-      "homepage": "https://skills.sh/wauputr4/agent-proxmox/proxmox-host-operator",
-      "description": "Reusable AI agent skill for safe Proxmox homelab production operations, LXC activity logging, backups, security, and migration runbooks.",
-      "language": "Python",
-      "stars": 8,
-      "forks": 1,
-      "openIssues": 1,
-      "license": "MIT",
-      "topics": [
-        "ai-agent",
-        "backup",
-        "cloudflare",
-        "codex",
-        "devops",
-        "homelab",
-        "lxc",
-        "proxmox",
-        "proxmox-ve",
-        "skills",
-        "skills-sh",
-        "tailscale"
-      ],
-      "archived": false,
-      "pushedAt": "2026-11-25T18:37:23Z",
-      "createdAt": "2026-06-06T16:32:11Z"
     },
     {
       "slug": "rahmanef63/framepilot",
@@ -2204,14 +2204,14 @@
     {
       "name": "IndopenSource/awesome-indonesia",
       "url": "https://github.com/IndopenSource/awesome-indonesia",
-      "syncedAt": "2026-12-06T00:49:14.773Z"
+      "syncedAt": "2026-12-07T01:02:20.453Z"
     },
     {
       "name": "GitHub API",
       "url": "https://docs.github.com/en/rest/repos/repos#get-a-repository",
-      "syncedAt": "2026-12-06T00:49:14.773Z"
+      "syncedAt": "2026-12-07T01:02:20.453Z"
     }
   ],
-  "syncedAt": "2026-12-06T00:49:14.773Z",
+  "syncedAt": "2026-12-07T01:02:20.453Z",
   "count": 81
 }
