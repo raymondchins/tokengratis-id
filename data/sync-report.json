@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T01:02:13.287Z",
+  "generatedAt": "2026-12-08T06:22:29.551Z",
   "outcome": "ok-with-warnings",
   "sources": {
     "mnfst/awesome-free-llm-apis": {
@@ -25,18 +25,18 @@
     "freellm.net": {
       "status": "ok",
       "providers": 23,
-      "models": 292,
+      "models": 291,
       "shapeIssues": [
         {
           "severity": "warn",
           "source": "freellm.net",
           "field": "maxOutput",
           "rule": "all-null-collapse",
-          "count": 292,
-          "total": 292,
+          "count": 291,
+          "total": 291,
           "ratio": 1,
           "samples": [],
-          "message": "Field \"maxOutput\": 100% null di 292 model dari sumber \"freellm.net\". Ini BISA legit (sumber emang ga publish kolom ini — persis kasus freellm.net yang Max Output-nya hilang dari layout baru, lihat INCIDENT 2026-07-25) ATAU tanda parser patah gagal narik kolom yang harusnya ada. Manusia perlu cek struktur sumber \"freellm.net\" langsung untuk mutusin."
+          "message": "Field \"maxOutput\": 100% null di 291 model dari sumber \"freellm.net\". Ini BISA legit (sumber emang ga publish kolom ini — persis kasus freellm.net yang Max Output-nya hilang dari layout baru, lihat INCIDENT 2026-07-25) ATAU tanda parser patah gagal narik kolom yang harusnya ada. Manusia perlu cek struktur sumber \"freellm.net\" langsung untuk mutusin."
         },
         {
           "severity": "warn",
@@ -70,7 +70,7 @@
     "openrouter.ai/api/v1/models": {
       "status": "ok",
       "providers": 1,
-      "models": 12,
+      "models": 11,
       "shapeIssues": []
     }
   },
@@ -79,7 +79,7 @@
   ],
   "merged": {
     "providers": 26,
-    "models": 295,
+    "models": 294,
     "shapeIssues": [
       {
         "severity": "warn",
@@ -87,12 +87,12 @@
         "field": "context",
         "rule": "context-shape",
         "count": 1,
-        "total": 276,
-        "ratio": 0.0036231884057971015,
+        "total": 275,
+        "ratio": 0.0036363636363636364,
         "samples": [
           "448"
         ],
-        "message": "Field \"context\": 1/276 (0%) nilai TIDAK berbentuk context window yang wajar (contoh valid: \"128K\", \"1M\", \"8192\"). Sample: 448. Ini pola PERSIS INCIDENT 2026-07-25 (kolom \"Score\" freellm.net kebaca sebagai context — nilai 40-81 telanjang tanpa unit K/M). Cek mapping header kolom di adapter sumber \"merged\" sebelum percaya angka ini."
+        "message": "Field \"context\": 1/275 (0%) nilai TIDAK berbentuk context window yang wajar (contoh valid: \"128K\", \"1M\", \"8192\"). Sample: 448. Ini pola PERSIS INCIDENT 2026-07-25 (kolom \"Score\" freellm.net kebaca sebagai context — nilai 40-81 telanjang tanpa unit K/M). Cek mapping header kolom di adapter sumber \"merged\" sebelum percaya angka ini."
       },
       {
         "severity": "warn",
@@ -120,11 +120,11 @@
     ],
     "warnings": [],
     "stats": {
-      "prevProviders": 25,
+      "prevProviders": 26,
       "nextProviders": 26,
-      "prevModels": 297,
-      "nextModels": 295,
-      "totalDropPct": 0.6734006734006733,
+      "prevModels": 299,
+      "nextModels": 294,
+      "totalDropPct": 1.6722408026755853,
       "disappeared": [],
       "shrunk": [],
       "churned": [
@@ -138,31 +138,25 @@
       "fieldChurn": {
         "model": {
           "context": {
-            "eligible": 264,
+            "eligible": 266,
             "changed": 0,
             "ratioPct": 0,
             "examples": []
           },
           "maxOutput": {
-            "eligible": 117,
+            "eligible": 118,
             "changed": 0,
             "ratioPct": 0,
             "examples": []
           },
           "modality": {
-            "eligible": 226,
-            "changed": 1,
-            "ratioPct": 0.4424778761061947,
-            "examples": [
-              {
-                "label": "llm7-io/codestral-latest",
-                "from": "Text",
-                "to": "text + code"
-              }
-            ]
+            "eligible": 229,
+            "changed": 0,
+            "ratioPct": 0,
+            "examples": []
           },
           "rateLimit": {
-            "eligible": 180,
+            "eligible": 181,
             "changed": 0,
             "ratioPct": 0,
             "examples": []
@@ -170,27 +164,27 @@
         },
         "provider": {
           "description": {
-            "eligible": 16,
+            "eligible": 17,
             "changed": 0,
             "ratioPct": 0,
             "examples": []
           },
           "baseUrl": {
-            "eligible": 16,
+            "eligible": 17,
             "changed": 0,
             "ratioPct": 0,
             "examples": []
           },
           "freeLimit": {
-            "eligible": 9,
+            "eligible": 10,
             "changed": 0,
             "ratioPct": 0,
             "examples": []
           },
           "maxContext": {
-            "eligible": 22,
+            "eligible": 23,
             "changed": 1,
-            "ratioPct": 4.545454545454546,
+            "ratioPct": 4.3478260869565215,
             "examples": [
               {
                 "label": "opencode-zen",
@@ -223,11 +217,11 @@
       "source": "freellm.net",
       "field": "maxOutput",
       "rule": "all-null-collapse",
-      "count": 292,
-      "total": 292,
+      "count": 291,
+      "total": 291,
       "ratio": 1,
       "samples": [],
-      "message": "Field \"maxOutput\": 100% null di 292 model dari sumber \"freellm.net\". Ini BISA legit (sumber emang ga publish kolom ini — persis kasus freellm.net yang Max Output-nya hilang dari layout baru, lihat INCIDENT 2026-07-25) ATAU tanda parser patah gagal narik kolom yang harusnya ada. Manusia perlu cek struktur sumber \"freellm.net\" langsung untuk mutusin."
+      "message": "Field \"maxOutput\": 100% null di 291 model dari sumber \"freellm.net\". Ini BISA legit (sumber emang ga publish kolom ini — persis kasus freellm.net yang Max Output-nya hilang dari layout baru, lihat INCIDENT 2026-07-25) ATAU tanda parser patah gagal narik kolom yang harusnya ada. Manusia perlu cek struktur sumber \"freellm.net\" langsung untuk mutusin."
     },
     {
       "severity": "warn",
@@ -257,12 +251,12 @@
       "field": "context",
       "rule": "context-shape",
       "count": 1,
-      "total": 276,
-      "ratio": 0.0036231884057971015,
+      "total": 275,
+      "ratio": 0.0036363636363636364,
       "samples": [
         "448"
       ],
-      "message": "Field \"context\": 1/276 (0%) nilai TIDAK berbentuk context window yang wajar (contoh valid: \"128K\", \"1M\", \"8192\"). Sample: 448. Ini pola PERSIS INCIDENT 2026-07-25 (kolom \"Score\" freellm.net kebaca sebagai context — nilai 40-81 telanjang tanpa unit K/M). Cek mapping header kolom di adapter sumber \"merged\" sebelum percaya angka ini."
+      "message": "Field \"context\": 1/275 (0%) nilai TIDAK berbentuk context window yang wajar (contoh valid: \"128K\", \"1M\", \"8192\"). Sample: 448. Ini pola PERSIS INCIDENT 2026-07-25 (kolom \"Score\" freellm.net kebaca sebagai context — nilai 40-81 telanjang tanpa unit K/M). Cek mapping header kolom di adapter sumber \"merged\" sebelum percaya angka ini."
     },
     {
       "severity": "warn",
@@ -284,7 +278,7 @@
         "slug": "opencode-zen",
         "kind": "churned",
         "detail": "id churn, overlap 41% (22 -> 18 id)",
-        "streak": 1,
+        "streak": 2,
         "needs": 3
       }
     ],

@@ -11,8 +11,8 @@
       "homepage": "https://antislop.ai.id",
       "description": "Rules for an AI coding agent to filter out generic AI-generated UI designs, text, and code.",
       "language": "Python",
-      "stars": 10957,
-      "forks": 736,
+      "stars": 11040,
+      "forks": 738,
       "openIssues": 6,
       "license": "MIT",
       "topics": [
@@ -42,11 +42,12 @@
       "homepage": "https://uaparser.dev/",
       "description": "UAParser.js: The Essential Web Development Tool for User-Agent Detection. Detect Browsers, OS, Devices, Bots, Apps, AI Crawlers, and more. Run in Browser or Node",
       "language": "JavaScript",
-      "stars": 10222,
-      "forks": 1219,
+      "stars": 10221,
+      "forks": 1218,
       "openIssues": 19,
       "license": "AGPL-3.0",
       "topics": [
+        "ai-detection",
         "analytics",
         "bot-detection",
         "browser-detection",
@@ -57,7 +58,7 @@
         "user-agent-parser"
       ],
       "archived": false,
-      "pushedAt": "2026-12-03T05:46:46Z",
+      "pushedAt": "2026-12-08T05:17:25Z",
       "createdAt": "2012-02-01T01:11:49Z"
     },
     {
@@ -97,7 +98,7 @@
       "homepage": "https://www.htmly.com",
       "description": "Simple and fast databaseless PHP blogging platform, and Flat-File CMS",
       "language": "PHP",
-      "stars": 1370,
+      "stars": 1371,
       "forks": 306,
       "openIssues": 57,
       "license": "GPL-2.0",
@@ -127,8 +128,8 @@
       "description": "Sistem Informasi Desa (SID) yang sengaja dibuat terbuka agar dapat dikembangkan secara bersama-sama oleh komunitas peduli SID",
       "language": "PHP",
       "stars": 1242,
-      "forks": 1198,
-      "openIssues": 343,
+      "forks": 1195,
+      "openIssues": 350,
       "license": null,
       "topics": [
         "opensid",
@@ -137,6 +138,41 @@
       "archived": false,
       "pushedAt": "2026-12-05T21:11:06Z",
       "createdAt": "2016-05-21T10:55:38Z"
+    },
+    {
+      "slug": "raymondchins/bridgeplay",
+      "fullName": "raymondchins/Bridgeplay",
+      "name": "Bridgeplay",
+      "owner": "raymondchins",
+      "ownerUrl": "https://github.com/raymondchins",
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/12913191?v=4",
+      "url": "https://github.com/raymondchins/Bridgeplay",
+      "homepage": "https://bridgeplay.dev",
+      "description": "Free fork of NotProton: Windows Steam games in Mac Steam, on CodeWeavers' Wine and Apple's Game Porting Toolkit",
+      "language": "Scala",
+      "stars": 1132,
+      "forks": 163,
+      "openIssues": 56,
+      "license": "GPL-3.0",
+      "topics": [
+        "apple-silicon",
+        "d3dmetal",
+        "dxmt",
+        "dxvk",
+        "game-porting-toolkit",
+        "gptk",
+        "mac-gaming",
+        "macos",
+        "metalfx",
+        "rosetta-2",
+        "steam",
+        "steam-play",
+        "wine",
+        "winecx"
+      ],
+      "archived": false,
+      "pushedAt": "2026-12-08T05:26:53Z",
+      "createdAt": "2026-10-20T03:13:58Z"
     },
     {
       "slug": "jipraks/yt-short-clipper",
@@ -149,9 +185,9 @@
       "homepage": null,
       "description": "Windows desktop app that turns long-form YouTube videos into 9:16 short-form clips — AI highlight detection, face-tracking portrait reframe, and word-by-word captions.",
       "language": "TypeScript",
-      "stars": 1128,
+      "stars": 1129,
       "forks": 320,
-      "openIssues": 3,
+      "openIssues": 0,
       "license": "MIT",
       "topics": [
         "ai-video",
@@ -177,41 +213,6 @@
       "createdAt": "2026-01-15T09:55:34Z"
     },
     {
-      "slug": "raymondchins/bridgeplay",
-      "fullName": "raymondchins/Bridgeplay",
-      "name": "Bridgeplay",
-      "owner": "raymondchins",
-      "ownerUrl": "https://github.com/raymondchins",
-      "ownerAvatar": "https://avatars.githubusercontent.com/u/12913191?v=4",
-      "url": "https://github.com/raymondchins/Bridgeplay",
-      "homepage": "https://bridgeplay.dev",
-      "description": "Free fork of NotProton: Windows Steam games in Mac Steam, on CodeWeavers' Wine and Apple's Game Porting Toolkit",
-      "language": "Scala",
-      "stars": 1123,
-      "forks": 162,
-      "openIssues": 45,
-      "license": "GPL-3.0",
-      "topics": [
-        "apple-silicon",
-        "d3dmetal",
-        "dxmt",
-        "dxvk",
-        "game-porting-toolkit",
-        "gptk",
-        "mac-gaming",
-        "macos",
-        "metalfx",
-        "rosetta-2",
-        "steam",
-        "steam-play",
-        "wine",
-        "winecx"
-      ],
-      "archived": false,
-      "pushedAt": "2026-12-07T01:02:05Z",
-      "createdAt": "2026-10-20T03:13:58Z"
-    },
-    {
       "slug": "ahmadrosid/nakama",
       "fullName": "ahmadrosid/nakama",
       "name": "nakama",
@@ -224,7 +225,7 @@
       "language": "TypeScript",
       "stars": 881,
       "forks": 153,
-      "openIssues": 34,
+      "openIssues": 33,
       "license": "MIT",
       "topics": [
         "agents",
@@ -234,7 +235,7 @@
         "openai"
       ],
       "archived": false,
-      "pushedAt": "2026-12-06T03:08:03Z",
+      "pushedAt": "2026-12-07T19:25:55Z",
       "createdAt": "2026-05-23T06:02:30Z"
     },
     {
@@ -249,7 +250,7 @@
       "description": "Package Laravel yang berisi data Provinsi, Kabupaten/Kota, dan Kecamatan/Desa di seluruh Indonesia.",
       "language": "PHP",
       "stars": 684,
-      "forks": 210,
+      "forks": 209,
       "openIssues": 1,
       "license": "MIT",
       "topics": [],
@@ -295,9 +296,9 @@
       "homepage": "https://usetroupe.dev",
       "description": "Troupe any Agents in one UI for Claude, ChatGPT, Antigravity and 30+ more",
       "language": "Rust",
-      "stars": 396,
-      "forks": 70,
-      "openIssues": 108,
+      "stars": 399,
+      "forks": 71,
+      "openIssues": 104,
       "license": "MIT",
       "topics": [
         "cross-platform",
@@ -315,8 +316,37 @@
         "workspace-manager"
       ],
       "archived": false,
-      "pushedAt": "2026-12-07T01:01:17Z",
+      "pushedAt": "2026-12-08T06:19:47Z",
       "createdAt": "2026-01-13T04:36:02Z"
+    },
+    {
+      "slug": "drenzzz/adbkit",
+      "fullName": "Drenzzz/ADBKit",
+      "name": "ADBKit",
+      "owner": "Drenzzz",
+      "ownerUrl": "https://github.com/Drenzzz",
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/116653610?v=4",
+      "url": "https://github.com/Drenzzz/ADBKit",
+      "homepage": "https://adbkit.xyz",
+      "description": "All your daily ADB, Fastboot, and scrcpy tools in one native app.",
+      "language": "TypeScript",
+      "stars": 385,
+      "forks": 48,
+      "openIssues": 1,
+      "license": "GPL-3.0",
+      "topics": [
+        "adb",
+        "fastboot",
+        "go",
+        "react",
+        "scrcpy",
+        "typescript",
+        "wails",
+        "wails-app"
+      ],
+      "archived": false,
+      "pushedAt": "2026-12-01T04:19:57Z",
+      "createdAt": "2025-11-04T15:37:00Z"
     },
     {
       "slug": "fajarhide/contexere",
@@ -329,7 +359,7 @@
       "homepage": "https://omni.weekndlabs.com/docs",
       "description": "The one place for the skills, keys and memory of every agent you use. Formerly OMNI.",
       "language": "Rust",
-      "stars": 381,
+      "stars": 382,
       "forks": 37,
       "openIssues": 20,
       "license": "Apache-2.0",
@@ -358,35 +388,6 @@
       "archived": false,
       "pushedAt": "2026-12-05T11:01:11Z",
       "createdAt": "2026-03-15T03:38:04Z"
-    },
-    {
-      "slug": "drenzzz/adbkit",
-      "fullName": "Drenzzz/ADBKit",
-      "name": "ADBKit",
-      "owner": "Drenzzz",
-      "ownerUrl": "https://github.com/Drenzzz",
-      "ownerAvatar": "https://avatars.githubusercontent.com/u/116653610?v=4",
-      "url": "https://github.com/Drenzzz/ADBKit",
-      "homepage": "https://adbkit.xyz",
-      "description": "All your daily ADB, Fastboot, and scrcpy tools in one native app.",
-      "language": "TypeScript",
-      "stars": 380,
-      "forks": 48,
-      "openIssues": 0,
-      "license": "GPL-3.0",
-      "topics": [
-        "adb",
-        "fastboot",
-        "go",
-        "react",
-        "scrcpy",
-        "typescript",
-        "wails",
-        "wails-app"
-      ],
-      "archived": false,
-      "pushedAt": "2026-12-01T04:19:57Z",
-      "createdAt": "2025-11-04T15:37:00Z"
     },
     {
       "slug": "codecoradev/uteke",
@@ -442,7 +443,7 @@
       "language": "TypeScript",
       "stars": 208,
       "forks": 41,
-      "openIssues": 13,
+      "openIssues": 12,
       "license": null,
       "topics": [
         "coding",
@@ -458,7 +459,7 @@
         "tiptap-editor"
       ],
       "archived": false,
-      "pushedAt": "2026-12-06T04:29:05Z",
+      "pushedAt": "2026-12-08T04:44:01Z",
       "createdAt": "2026-03-30T00:18:38Z"
     },
     {
@@ -472,7 +473,7 @@
       "homepage": null,
       "description": null,
       "language": "Python",
-      "stars": 188,
+      "stars": 187,
       "forks": 45,
       "openIssues": 0,
       "license": "MIT",
@@ -613,12 +614,40 @@
       "language": "Java",
       "stars": 131,
       "forks": 99,
-      "openIssues": 2,
+      "openIssues": 0,
       "license": null,
       "topics": [],
       "archived": false,
-      "pushedAt": "2026-12-06T22:46:36Z",
+      "pushedAt": "2026-12-07T04:44:22Z",
       "createdAt": "2018-08-06T13:38:19Z"
+    },
+    {
+      "slug": "ddtamn/svelte-audio-ui",
+      "fullName": "ddtamn/svelte-audio-ui",
+      "name": "svelte-audio-ui",
+      "owner": "ddtamn",
+      "ownerUrl": "https://github.com/ddtamn",
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/102568893?v=4",
+      "url": "https://github.com/ddtamn/svelte-audio-ui",
+      "homepage": "https://svelte-audio-ui.vercel.app/",
+      "description": "A set of accessible and composable Audio UI components.",
+      "language": "Svelte",
+      "stars": 109,
+      "forks": 4,
+      "openIssues": 16,
+      "license": "MIT",
+      "topics": [
+        "audio",
+        "audio-player",
+        "audio-ui",
+        "shadcn-svelte",
+        "svelte-5",
+        "svelte-components",
+        "sveltekit"
+      ],
+      "archived": false,
+      "pushedAt": "2026-09-06T00:39:22Z",
+      "createdAt": "2026-03-17T12:55:21Z"
     },
     {
       "slug": "rahmanef63/mso",
@@ -633,7 +662,7 @@
       "language": "TypeScript",
       "stars": 107,
       "forks": 17,
-      "openIssues": 4,
+      "openIssues": 5,
       "license": null,
       "topics": [
         "browser-shell",
@@ -656,36 +685,8 @@
         "web-terminal"
       ],
       "archived": false,
-      "pushedAt": "2026-12-06T23:35:04Z",
+      "pushedAt": "2026-12-08T03:31:31Z",
       "createdAt": "2026-05-29T17:44:06Z"
-    },
-    {
-      "slug": "ddtamn/svelte-audio-ui",
-      "fullName": "ddtamn/svelte-audio-ui",
-      "name": "svelte-audio-ui",
-      "owner": "ddtamn",
-      "ownerUrl": "https://github.com/ddtamn",
-      "ownerAvatar": "https://avatars.githubusercontent.com/u/102568893?v=4",
-      "url": "https://github.com/ddtamn/svelte-audio-ui",
-      "homepage": "https://svelte-audio-ui.vercel.app/",
-      "description": "A set of accessible and composable Audio UI components.",
-      "language": "Svelte",
-      "stars": 107,
-      "forks": 4,
-      "openIssues": 16,
-      "license": "MIT",
-      "topics": [
-        "audio",
-        "audio-player",
-        "audio-ui",
-        "shadcn-svelte",
-        "svelte-5",
-        "svelte-components",
-        "sveltekit"
-      ],
-      "archived": false,
-      "pushedAt": "2026-09-06T00:39:22Z",
-      "createdAt": "2026-03-17T12:55:21Z"
     },
     {
       "slug": "depapp/indogithubers",
@@ -700,7 +701,7 @@
       "language": "TypeScript",
       "stars": 99,
       "forks": 23,
-      "openIssues": 13,
+      "openIssues": 14,
       "license": "MIT",
       "topics": [
         "hacktoberfest",
@@ -709,7 +710,7 @@
         "hacktoberfest2023"
       ],
       "archived": false,
-      "pushedAt": "2026-12-06T08:32:40Z",
+      "pushedAt": "2026-12-07T06:02:51Z",
       "createdAt": "2023-09-05T12:35:21Z"
     },
     {
@@ -755,12 +756,12 @@
       "description": "An interactive, terminal-based AI coding assistant featuring a cyberpunk style terminal UI, context token tracking, and subagent orchestration.",
       "language": "TypeScript",
       "stars": 73,
-      "forks": 9,
+      "forks": 10,
       "openIssues": 3,
       "license": "MIT",
       "topics": [],
       "archived": false,
-      "pushedAt": "2026-12-06T21:34:24Z",
+      "pushedAt": "2026-12-08T01:02:48Z",
       "createdAt": "2026-06-09T15:06:10Z"
     },
     {
@@ -796,7 +797,7 @@
       "language": "Ruby",
       "stars": 56,
       "forks": 6,
-      "openIssues": 2,
+      "openIssues": 4,
       "license": "MIT",
       "topics": [
         "agent-orchestration",
@@ -806,7 +807,7 @@
         "ruby"
       ],
       "archived": false,
-      "pushedAt": "2026-12-06T16:36:27Z",
+      "pushedAt": "2026-12-08T06:16:36Z",
       "createdAt": "2026-05-23T01:58:17Z"
     },
     {
@@ -868,7 +869,7 @@
         "vibecoding"
       ],
       "archived": false,
-      "pushedAt": "2026-11-21T17:54:13Z",
+      "pushedAt": "2026-12-07T16:28:42Z",
       "createdAt": "2026-04-09T16:08:42Z"
     },
     {
@@ -892,6 +893,26 @@
       "createdAt": "2026-03-29T13:58:03Z"
     },
     {
+      "slug": "giosakti/duragent",
+      "fullName": "giosakti/duragent",
+      "name": "duragent",
+      "owner": "giosakti",
+      "ownerUrl": "https://github.com/giosakti",
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/524078?v=4",
+      "url": "https://github.com/giosakti/duragent",
+      "homepage": "http://docs.duragent.ai/",
+      "description": "Durable agent runtime. Sessions survive crashes. Agents are just files. One binary, zero dependencies.",
+      "language": "Rust",
+      "stars": 51,
+      "forks": 2,
+      "openIssues": 0,
+      "license": "MIT",
+      "topics": [],
+      "archived": false,
+      "pushedAt": "2026-02-18T08:47:11Z",
+      "createdAt": "2026-01-11T07:23:01Z"
+    },
+    {
       "slug": "mmenghancurkan/dynaqris",
       "fullName": "mmenghancurkan/dynaQRIS",
       "name": "dynaQRIS",
@@ -910,26 +931,6 @@
       "archived": false,
       "pushedAt": "2026-06-20T14:24:38Z",
       "createdAt": "2026-06-18T03:59:11Z"
-    },
-    {
-      "slug": "giosakti/duragent",
-      "fullName": "giosakti/duragent",
-      "name": "duragent",
-      "owner": "giosakti",
-      "ownerUrl": "https://github.com/giosakti",
-      "ownerAvatar": "https://avatars.githubusercontent.com/u/524078?v=4",
-      "url": "https://github.com/giosakti/duragent",
-      "homepage": "http://docs.duragent.ai/",
-      "description": "Durable agent runtime. Sessions survive crashes. Agents are just files. One binary, zero dependencies.",
-      "language": "Rust",
-      "stars": 50,
-      "forks": 2,
-      "openIssues": 0,
-      "license": "MIT",
-      "topics": [],
-      "archived": false,
-      "pushedAt": "2026-02-18T08:47:11Z",
-      "createdAt": "2026-01-11T07:23:01Z"
     },
     {
       "slug": "andriawan/andkasir",
@@ -1018,7 +1019,7 @@
       "homepage": "https://rizukirr.github.io/hyprsimple-web/",
       "description": "Minimal aesthetic arch linux + hyprland dotfiles",
       "language": "Shell",
-      "stars": 43,
+      "stars": 44,
       "forks": 4,
       "openIssues": 0,
       "license": null,
@@ -1198,7 +1199,7 @@
       "license": "MIT",
       "topics": [],
       "archived": false,
-      "pushedAt": "2026-12-06T00:49:24Z",
+      "pushedAt": "2026-12-07T01:02:34Z",
       "createdAt": "2026-06-01T10:04:41Z"
     },
     {
@@ -1232,7 +1233,7 @@
         "vibecoding"
       ],
       "archived": false,
-      "pushedAt": "2026-12-05T15:33:43Z",
+      "pushedAt": "2026-12-07T07:59:12Z",
       "createdAt": "2026-04-21T15:17:02Z"
     },
     {
@@ -1264,7 +1265,7 @@
         "windows-desktop"
       ],
       "archived": false,
-      "pushedAt": "2026-12-06T07:00:13Z",
+      "pushedAt": "2026-12-07T16:29:22Z",
       "createdAt": "2026-02-23T13:59:12Z"
     },
     {
@@ -1523,7 +1524,7 @@
       "language": "Go",
       "stars": 12,
       "forks": 6,
-      "openIssues": 85,
+      "openIssues": 86,
       "license": "Apache-2.0",
       "topics": [
         "linux",
@@ -1541,7 +1542,7 @@
         "system-programming-control-systems"
       ],
       "archived": false,
-      "pushedAt": "2026-12-06T19:23:14Z",
+      "pushedAt": "2026-12-07T17:08:54Z",
       "createdAt": "2026-07-09T15:14:16Z"
     },
     {
@@ -2054,7 +2055,7 @@
         "vue"
       ],
       "archived": false,
-      "pushedAt": "2026-11-24T01:40:25Z",
+      "pushedAt": "2026-12-08T04:44:52Z",
       "createdAt": "2026-09-02T02:36:21Z"
     },
     {
@@ -2133,11 +2134,11 @@
       "language": "TypeScript",
       "stars": 0,
       "forks": 0,
-      "openIssues": 1,
+      "openIssues": 0,
       "license": null,
       "topics": [],
       "archived": false,
-      "pushedAt": "2026-12-04T02:05:30Z",
+      "pushedAt": "2026-12-08T04:30:57Z",
       "createdAt": "2026-06-13T11:24:30Z"
     },
     {
@@ -2204,14 +2205,14 @@
     {
       "name": "IndopenSource/awesome-indonesia",
       "url": "https://github.com/IndopenSource/awesome-indonesia",
-      "syncedAt": "2026-12-07T01:02:20.453Z"
+      "syncedAt": "2026-12-08T06:22:37.457Z"
     },
     {
       "name": "GitHub API",
       "url": "https://docs.github.com/en/rest/repos/repos#get-a-repository",
-      "syncedAt": "2026-12-07T01:02:20.453Z"
+      "syncedAt": "2026-12-08T06:22:37.457Z"
     }
   ],
-  "syncedAt": "2026-12-07T01:02:20.453Z",
+  "syncedAt": "2026-12-08T06:22:37.457Z",
   "count": 81
 }

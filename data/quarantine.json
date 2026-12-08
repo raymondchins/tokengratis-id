@@ -5,9 +5,9 @@
       "kind": "churned",
       "magnitude": 18,
       "detail": "id churn, overlap 41% (22 -> 18 id)",
-      "streak": 1,
+      "streak": 2,
       "firstSeen": "2026-12-07T01:02:13.287Z",
-      "lastSeen": "2026-12-07T01:02:13.287Z"
+      "lastSeen": "2026-12-08T06:22:29.551Z"
     }
   }
 }

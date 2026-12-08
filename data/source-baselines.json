@@ -2,16 +2,16 @@
   "mnfst/awesome-free-llm-apis": {
     "providers": 17,
     "models": 77,
-    "updatedAt": "2026-12-07T01:02:15.370Z"
+    "updatedAt": "2026-12-08T06:22:31.543Z"
   },
   "freellm.net": {
     "providers": 23,
-    "models": 292,
-    "updatedAt": "2026-12-07T01:02:15.370Z"
+    "models": 291,
+    "updatedAt": "2026-12-08T06:22:31.543Z"
   },
   "openrouter.ai/api/v1/models": {
     "providers": 1,
-    "models": 12,
-    "updatedAt": "2026-12-07T01:02:15.370Z"
+    "models": 11,
+    "updatedAt": "2026-12-08T06:22:31.543Z"
   }
 }
