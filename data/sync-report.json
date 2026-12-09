@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T06:22:29.551Z",
+  "generatedAt": "2026-12-09T04:01:24.842Z",
   "outcome": "ok-with-warnings",
   "sources": {
     "mnfst/awesome-free-llm-apis": {
@@ -70,7 +70,7 @@
     "openrouter.ai/api/v1/models": {
       "status": "ok",
       "providers": 1,
-      "models": 11,
+      "models": 12,
       "shapeIssues": []
     }
   },
@@ -79,7 +79,7 @@
   ],
   "merged": {
     "providers": 26,
-    "models": 294,
+    "models": 295,
     "shapeIssues": [
       {
         "severity": "warn",
@@ -87,12 +87,12 @@
         "field": "context",
         "rule": "context-shape",
         "count": 1,
-        "total": 275,
-        "ratio": 0.0036363636363636364,
+        "total": 276,
+        "ratio": 0.0036231884057971015,
         "samples": [
           "448"
         ],
-        "message": "Field \"context\": 1/275 (0%) nilai TIDAK berbentuk context window yang wajar (contoh valid: \"128K\", \"1M\", \"8192\"). Sample: 448. Ini pola PERSIS INCIDENT 2026-07-25 (kolom \"Score\" freellm.net kebaca sebagai context — nilai 40-81 telanjang tanpa unit K/M). Cek mapping header kolom di adapter sumber \"merged\" sebelum percaya angka ini."
+        "message": "Field \"context\": 1/276 (0%) nilai TIDAK berbentuk context window yang wajar (contoh valid: \"128K\", \"1M\", \"8192\"). Sample: 448. Ini pola PERSIS INCIDENT 2026-07-25 (kolom \"Score\" freellm.net kebaca sebagai context — nilai 40-81 telanjang tanpa unit K/M). Cek mapping header kolom di adapter sumber \"merged\" sebelum percaya angka ini."
       },
       {
         "severity": "warn",
@@ -100,12 +100,12 @@
         "field": "maxOutput",
         "rule": "maxoutput-shape",
         "count": 1,
-        "total": 124,
-        "ratio": 0.008064516129032258,
+        "total": 125,
+        "ratio": 0.008,
         "samples": [
           "448"
         ],
-        "message": "Field \"maxOutput\": 1/124 (1%) nilai TIDAK berbentuk token output yang wajar (contoh valid: \"8K\", \"Varies\", \"Model-dependent\"). Sample: 448. Cek apakah kolom maxOutput di sumber \"merged\" ketuker dengan kolom lain (currency/tanggal/persentase/prosa bebas bukan bentuk maxOutput yang valid)."
+        "message": "Field \"maxOutput\": 1/125 (1%) nilai TIDAK berbentuk token output yang wajar (contoh valid: \"8K\", \"Varies\", \"Model-dependent\"). Sample: 448. Cek apakah kolom maxOutput di sumber \"merged\" ketuker dengan kolom lain (currency/tanggal/persentase/prosa bebas bukan bentuk maxOutput yang valid)."
       }
     ]
   },
@@ -122,9 +122,9 @@
     "stats": {
       "prevProviders": 26,
       "nextProviders": 26,
-      "prevModels": 299,
-      "nextModels": 294,
-      "totalDropPct": 1.6722408026755853,
+      "prevModels": 298,
+      "nextModels": 295,
+      "totalDropPct": 1.006711409395973,
       "disappeared": [],
       "shrunk": [],
       "churned": [
@@ -144,7 +144,7 @@
             "examples": []
           },
           "maxOutput": {
-            "eligible": 118,
+            "eligible": 119,
             "changed": 0,
             "ratioPct": 0,
             "examples": []
@@ -251,12 +251,12 @@
       "field": "context",
       "rule": "context-shape",
       "count": 1,
-      "total": 275,
-      "ratio": 0.0036363636363636364,
+      "total": 276,
+      "ratio": 0.0036231884057971015,
       "samples": [
         "448"
       ],
-      "message": "Field \"context\": 1/275 (0%) nilai TIDAK berbentuk context window yang wajar (contoh valid: \"128K\", \"1M\", \"8192\"). Sample: 448. Ini pola PERSIS INCIDENT 2026-07-25 (kolom \"Score\" freellm.net kebaca sebagai context — nilai 40-81 telanjang tanpa unit K/M). Cek mapping header kolom di adapter sumber \"merged\" sebelum percaya angka ini."
+      "message": "Field \"context\": 1/276 (0%) nilai TIDAK berbentuk context window yang wajar (contoh valid: \"128K\", \"1M\", \"8192\"). Sample: 448. Ini pola PERSIS INCIDENT 2026-07-25 (kolom \"Score\" freellm.net kebaca sebagai context — nilai 40-81 telanjang tanpa unit K/M). Cek mapping header kolom di adapter sumber \"merged\" sebelum percaya angka ini."
     },
     {
       "severity": "warn",
@@ -264,25 +264,23 @@
       "field": "maxOutput",
       "rule": "maxoutput-shape",
       "count": 1,
-      "total": 124,
-      "ratio": 0.008064516129032258,
+      "total": 125,
+      "ratio": 0.008,
       "samples": [
         "448"
       ],
-      "message": "Field \"maxOutput\": 1/124 (1%) nilai TIDAK berbentuk token output yang wajar (contoh valid: \"8K\", \"Varies\", \"Model-dependent\"). Sample: 448. Cek apakah kolom maxOutput di sumber \"merged\" ketuker dengan kolom lain (currency/tanggal/persentase/prosa bebas bukan bentuk maxOutput yang valid)."
+      "message": "Field \"maxOutput\": 1/125 (1%) nilai TIDAK berbentuk token output yang wajar (contoh valid: \"8K\", \"Varies\", \"Model-dependent\"). Sample: 448. Cek apakah kolom maxOutput di sumber \"merged\" ketuker dengan kolom lain (currency/tanggal/persentase/prosa bebas bukan bentuk maxOutput yang valid)."
     }
   ],
   "quarantine": {
-    "heldProviders": [
+    "heldProviders": [],
+    "accepted": [
       {
         "slug": "opencode-zen",
         "kind": "churned",
-        "detail": "id churn, overlap 41% (22 -> 18 id)",
-        "streak": 2,
-        "needs": 3
+        "detail": "id churn, overlap 41% (22 -> 18 id)"
       }
     ],
-    "accepted": [],
     "cleared": [],
     "confirmRuns": 3
   }

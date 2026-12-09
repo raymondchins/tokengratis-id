@@ -11,8 +11,8 @@
       "homepage": "https://antislop.ai.id",
       "description": "Rules for an AI coding agent to filter out generic AI-generated UI designs, text, and code.",
       "language": "Python",
-      "stars": 11040,
-      "forks": 738,
+      "stars": 11108,
+      "forks": 740,
       "openIssues": 6,
       "license": "MIT",
       "topics": [
@@ -42,9 +42,9 @@
       "homepage": "https://uaparser.dev/",
       "description": "UAParser.js: The Essential Web Development Tool for User-Agent Detection. Detect Browsers, OS, Devices, Bots, Apps, AI Crawlers, and more. Run in Browser or Node",
       "language": "JavaScript",
-      "stars": 10221,
-      "forks": 1218,
-      "openIssues": 19,
+      "stars": 10220,
+      "forks": 1219,
+      "openIssues": 21,
       "license": "AGPL-3.0",
       "topics": [
         "ai-detection",
@@ -74,7 +74,7 @@
       "language": "PHP",
       "stars": 1981,
       "forks": 187,
-      "openIssues": 0,
+      "openIssues": 1,
       "license": "MIT",
       "topics": [
         "avatar",
@@ -99,7 +99,7 @@
       "description": "Simple and fast databaseless PHP blogging platform, and Flat-File CMS",
       "language": "PHP",
       "stars": 1371,
-      "forks": 306,
+      "forks": 307,
       "openIssues": 57,
       "license": "GPL-2.0",
       "topics": [
@@ -128,7 +128,7 @@
       "description": "Sistem Informasi Desa (SID) yang sengaja dibuat terbuka agar dapat dikembangkan secara bersama-sama oleh komunitas peduli SID",
       "language": "PHP",
       "stars": 1242,
-      "forks": 1195,
+      "forks": 1197,
       "openIssues": 350,
       "license": null,
       "topics": [
@@ -150,9 +150,9 @@
       "homepage": "https://bridgeplay.dev",
       "description": "Free fork of NotProton: Windows Steam games in Mac Steam, on CodeWeavers' Wine and Apple's Game Porting Toolkit",
       "language": "Scala",
-      "stars": 1132,
-      "forks": 163,
-      "openIssues": 56,
+      "stars": 1135,
+      "forks": 164,
+      "openIssues": 41,
       "license": "GPL-3.0",
       "topics": [
         "apple-silicon",
@@ -171,7 +171,7 @@
         "winecx"
       ],
       "archived": false,
-      "pushedAt": "2026-12-08T05:26:53Z",
+      "pushedAt": "2026-12-09T03:58:21Z",
       "createdAt": "2026-10-20T03:13:58Z"
     },
     {
@@ -185,7 +185,7 @@
       "homepage": null,
       "description": "Windows desktop app that turns long-form YouTube videos into 9:16 short-form clips — AI highlight detection, face-tracking portrait reframe, and word-by-word captions.",
       "language": "TypeScript",
-      "stars": 1129,
+      "stars": 1133,
       "forks": 320,
       "openIssues": 0,
       "license": "MIT",
@@ -223,9 +223,9 @@
       "homepage": "https://ahmadrosid.github.io/nakama",
       "description": "The AI workspace where teams share agents, skills and automations that the whole company builds on.",
       "language": "TypeScript",
-      "stars": 881,
+      "stars": 880,
       "forks": 153,
-      "openIssues": 33,
+      "openIssues": 51,
       "license": "MIT",
       "topics": [
         "agents",
@@ -235,7 +235,7 @@
         "openai"
       ],
       "archived": false,
-      "pushedAt": "2026-12-07T19:25:55Z",
+      "pushedAt": "2026-12-09T03:56:05Z",
       "createdAt": "2026-05-23T06:02:30Z"
     },
     {
@@ -296,9 +296,9 @@
       "homepage": "https://usetroupe.dev",
       "description": "Troupe any Agents in one UI for Claude, ChatGPT, Antigravity and 30+ more",
       "language": "Rust",
-      "stars": 399,
+      "stars": 401,
       "forks": 71,
-      "openIssues": 104,
+      "openIssues": 121,
       "license": "MIT",
       "topics": [
         "cross-platform",
@@ -316,7 +316,7 @@
         "workspace-manager"
       ],
       "archived": false,
-      "pushedAt": "2026-12-08T06:19:47Z",
+      "pushedAt": "2026-12-09T04:01:19Z",
       "createdAt": "2026-01-13T04:36:02Z"
     },
     {
@@ -332,7 +332,7 @@
       "language": "TypeScript",
       "stars": 385,
       "forks": 48,
-      "openIssues": 1,
+      "openIssues": 2,
       "license": "GPL-3.0",
       "topics": [
         "adb",
@@ -361,7 +361,7 @@
       "language": "Rust",
       "stars": 382,
       "forks": 37,
-      "openIssues": 20,
+      "openIssues": 24,
       "license": "Apache-2.0",
       "topics": [
         "agentic-ai",
@@ -386,7 +386,7 @@
         "token-optimization"
       ],
       "archived": false,
-      "pushedAt": "2026-12-05T11:01:11Z",
+      "pushedAt": "2026-12-08T16:53:07Z",
       "createdAt": "2026-03-15T03:38:04Z"
     },
     {
@@ -427,7 +427,7 @@
         "vector-database"
       ],
       "archived": false,
-      "pushedAt": "2026-12-05T08:08:43Z",
+      "pushedAt": "2026-12-09T03:23:12Z",
       "createdAt": "2026-05-29T00:27:31Z"
     },
     {
@@ -558,6 +558,42 @@
       "createdAt": "2026-05-31T09:02:50Z"
     },
     {
+      "slug": "adenaufal/anti-slop-writing",
+      "fullName": "adenaufal/anti-slop-writing",
+      "name": "anti-slop-writing",
+      "owner": "adenaufal",
+      "ownerUrl": "https://github.com/adenaufal",
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/4465236?v=4",
+      "url": "https://github.com/adenaufal/anti-slop-writing",
+      "homepage": null,
+      "description": "Stop your AI from writing like AI. A universal system prompt eliminating every known LLM style tell — works with Claude Code, Gemini CLI, Codex CLI, Copilot, Cursor, and any web AI.",
+      "language": "Python",
+      "stars": 153,
+      "forks": 12,
+      "openIssues": 0,
+      "license": "MIT",
+      "topics": [
+        "agent-skill",
+        "ai",
+        "ai-detection",
+        "anti-slop",
+        "authentic-writing",
+        "chatgpt",
+        "claude",
+        "content-writing",
+        "copilot",
+        "gemini",
+        "llm",
+        "prompt-engineering",
+        "system-prompt",
+        "writing",
+        "writing-style"
+      ],
+      "archived": false,
+      "pushedAt": "2026-09-27T04:56:07Z",
+      "createdAt": "2026-02-28T19:45:28Z"
+    },
+    {
       "slug": "ilhamrisky/pddikti-kemdikbud-api",
       "fullName": "IlhamriSKY/PDDIKTI-kemdikbud-API",
       "name": "PDDIKTI-kemdikbud-API",
@@ -632,7 +668,7 @@
       "homepage": "https://svelte-audio-ui.vercel.app/",
       "description": "A set of accessible and composable Audio UI components.",
       "language": "Svelte",
-      "stars": 109,
+      "stars": 110,
       "forks": 4,
       "openIssues": 16,
       "license": "MIT",
@@ -662,7 +698,7 @@
       "language": "TypeScript",
       "stars": 107,
       "forks": 17,
-      "openIssues": 5,
+      "openIssues": 2,
       "license": null,
       "topics": [
         "browser-shell",
@@ -685,7 +721,7 @@
         "web-terminal"
       ],
       "archived": false,
-      "pushedAt": "2026-12-08T03:31:31Z",
+      "pushedAt": "2026-12-08T23:56:35Z",
       "createdAt": "2026-05-29T17:44:06Z"
     },
     {
@@ -726,7 +762,7 @@
       "language": "Svelte",
       "stars": 75,
       "forks": 19,
-      "openIssues": 4,
+      "openIssues": 2,
       "license": "MIT",
       "topics": [
         "bansos",
@@ -741,7 +777,7 @@
         "sveltekit"
       ],
       "archived": false,
-      "pushedAt": "2026-12-06T11:30:27Z",
+      "pushedAt": "2026-12-08T10:30:04Z",
       "createdAt": "2026-06-11T13:28:54Z"
     },
     {
@@ -761,7 +797,7 @@
       "license": "MIT",
       "topics": [],
       "archived": false,
-      "pushedAt": "2026-12-08T01:02:48Z",
+      "pushedAt": "2026-12-09T02:26:40Z",
       "createdAt": "2026-06-09T15:06:10Z"
     },
     {
@@ -797,7 +833,7 @@
       "language": "Ruby",
       "stars": 56,
       "forks": 6,
-      "openIssues": 4,
+      "openIssues": 2,
       "license": "MIT",
       "topics": [
         "agent-orchestration",
@@ -807,7 +843,7 @@
         "ruby"
       ],
       "archived": false,
-      "pushedAt": "2026-12-08T06:16:36Z",
+      "pushedAt": "2026-12-08T17:50:54Z",
       "createdAt": "2026-05-23T01:58:17Z"
     },
     {
@@ -869,7 +905,7 @@
         "vibecoding"
       ],
       "archived": false,
-      "pushedAt": "2026-12-07T16:28:42Z",
+      "pushedAt": "2026-12-08T06:37:27Z",
       "createdAt": "2026-04-09T16:08:42Z"
     },
     {
@@ -1046,7 +1082,7 @@
       "homepage": "https://silong-os.vercel.app/",
       "description": "Open-source, self-hostable Notion/Obsidian-style workspace — block editor for notes, docs and lightweight databases, plus a knowledge graph over them. Next.js 16 · React 19 · Convex · Tailwind v4.",
       "language": "TypeScript",
-      "stars": 37,
+      "stars": 38,
       "forks": 10,
       "openIssues": 0,
       "license": "MIT",
@@ -1199,7 +1235,7 @@
       "license": "MIT",
       "topics": [],
       "archived": false,
-      "pushedAt": "2026-12-07T01:02:34Z",
+      "pushedAt": "2026-12-08T06:22:51Z",
       "createdAt": "2026-06-01T10:04:41Z"
     },
     {
@@ -1265,7 +1301,7 @@
         "windows-desktop"
       ],
       "archived": false,
-      "pushedAt": "2026-12-07T16:29:22Z",
+      "pushedAt": "2026-12-09T00:50:35Z",
       "createdAt": "2026-02-23T13:59:12Z"
     },
     {
@@ -1279,7 +1315,7 @@
       "homepage": "https://nusakit.my.id",
       "description": "🇮🇩 Indonesian Data Validation API — NIK, NPWP, Phone, Rupiah, Bank, Wilayah. Live: nusakit.my.id",
       "language": "TypeScript",
-      "stars": 21,
+      "stars": 22,
       "forks": 2,
       "openIssues": 0,
       "license": "MIT",
@@ -1524,7 +1560,7 @@
       "language": "Go",
       "stars": 12,
       "forks": 6,
-      "openIssues": 86,
+      "openIssues": 90,
       "license": "Apache-2.0",
       "topics": [
         "linux",
@@ -1542,7 +1578,7 @@
         "system-programming-control-systems"
       ],
       "archived": false,
-      "pushedAt": "2026-12-07T17:08:54Z",
+      "pushedAt": "2026-12-09T03:44:00Z",
       "createdAt": "2026-07-09T15:14:16Z"
     },
     {
@@ -1764,7 +1800,7 @@
       "description": "Browser-based 3D camera previsualization and shot planner — design scenes, frames, angles, lenses and moves, then export platform-tuned prompts for AI video models. Next.js 16 · React 19 · Three.js · Convex.",
       "language": "TypeScript",
       "stars": 8,
-      "forks": 2,
+      "forks": 3,
       "openIssues": 0,
       "license": "MIT",
       "topics": [
@@ -2134,11 +2170,11 @@
       "language": "TypeScript",
       "stars": 0,
       "forks": 0,
-      "openIssues": 0,
+      "openIssues": 7,
       "license": null,
       "topics": [],
       "archived": false,
-      "pushedAt": "2026-12-08T04:30:57Z",
+      "pushedAt": "2026-12-08T15:05:24Z",
       "createdAt": "2026-06-13T11:24:30Z"
     },
     {
@@ -2205,14 +2241,14 @@
     {
       "name": "IndopenSource/awesome-indonesia",
       "url": "https://github.com/IndopenSource/awesome-indonesia",
-      "syncedAt": "2026-12-08T06:22:37.457Z"
+      "syncedAt": "2026-12-09T04:01:32.375Z"
     },
     {
       "name": "GitHub API",
       "url": "https://docs.github.com/en/rest/repos/repos#get-a-repository",
-      "syncedAt": "2026-12-08T06:22:37.457Z"
+      "syncedAt": "2026-12-09T04:01:32.375Z"
     }
   ],
-  "syncedAt": "2026-12-08T06:22:37.457Z",
-  "count": 81
+  "syncedAt": "2026-12-09T04:01:32.375Z",
+  "count": 82
 }

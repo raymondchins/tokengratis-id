@@ -1,5 +1,48 @@
 [
   {
+    "date": "2026-12-09",
+    "providersAdded": [],
+    "providersRemoved": [],
+    "models": [
+      {
+        "provider": "OpenCode Zen",
+        "added": [
+          "SubQ Savant 1.4 Free",
+          "Hy4 flash Free",
+          "Nemotron 3.5 Super VL Free",
+          "Seaglass Alpha Free",
+          "Tinsel Alpha Free",
+          "Flint 40B Free",
+          "Iceman Free",
+          "DeepSeek V4.1 Flash Free",
+          "MiMo-V2.6-Flash Free"
+        ],
+        "removed": [
+          "DeepSeek V4 Pro",
+          "DeepSeek V4.1 Flash",
+          "GLM-5.3",
+          "GLM-5.3-Flash",
+          "Kimi K3",
+          "MiniMax-M3",
+          "Mistral Large 4",
+          "Qwen3.5 Plus",
+          "Qwen3.6 Plus",
+          "Qwen3.8 Flash",
+          "Qwen3.8 Max",
+          "MiniMax-M2.5",
+          "MiniMax-M2.7"
+        ]
+      },
+      {
+        "provider": "OpenRouter",
+        "added": [
+          "Meta: Muse Ember 1.1 (free)"
+        ],
+        "removed": []
+      }
+    ]
+  },
+  {
     "date": "2026-12-08",
     "providersAdded": [],
     "providersRemoved": [],
@@ -1836,35 +1879,6 @@
           "MiniMax-M2.5",
           "MiniMax-M2.7",
           "GLM-5.1"
-        ],
-        "removed": []
-      }
-    ]
-  },
-  {
-    "date": "2026-09-18",
-    "providersAdded": [],
-    "providersRemoved": [],
-    "models": [
-      {
-        "provider": "Cline",
-        "added": [],
-        "removed": [
-          "Union Alpha"
-        ]
-      },
-      {
-        "provider": "ModelScope",
-        "added": [],
-        "removed": [
-          "GLM-5.3-Flash",
-          "Tencent-Hunyuan/Hy3"
-        ]
-      },
-      {
-        "provider": "OpenRouter",
-        "added": [
-          "DeepSeek: DeepSeek V4 Flash 0731 (free)"
         ],
         "removed": []
       }
