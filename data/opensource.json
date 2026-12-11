@@ -11,8 +11,8 @@
       "homepage": "https://antislop.ai.id",
       "description": "Rules for an AI coding agent to filter out generic AI-generated UI designs, text, and code.",
       "language": "Python",
-      "stars": 11187,
-      "forks": 742,
+      "stars": 11230,
+      "forks": 748,
       "openIssues": 6,
       "license": "MIT",
       "topics": [
@@ -42,7 +42,7 @@
       "homepage": "https://uaparser.dev/",
       "description": "UAParser.js: The Essential Web Development Tool for User-Agent Detection. Detect Browsers, OS, Devices, Bots, Apps, AI Crawlers, and more. Run in Browser or Node",
       "language": "JavaScript",
-      "stars": 10219,
+      "stars": 10220,
       "forks": 1219,
       "openIssues": 21,
       "license": "AGPL-3.0",
@@ -58,7 +58,7 @@
         "user-agent-parser"
       ],
       "archived": false,
-      "pushedAt": "2026-12-08T05:17:25Z",
+      "pushedAt": "2026-12-11T02:59:46Z",
       "createdAt": "2012-02-01T01:11:49Z"
     },
     {
@@ -129,7 +129,7 @@
       "language": "PHP",
       "stars": 1242,
       "forks": 1198,
-      "openIssues": 354,
+      "openIssues": 360,
       "license": null,
       "topics": [
         "opensid",
@@ -150,9 +150,9 @@
       "homepage": "https://bridgeplay.dev",
       "description": "Free fork of NotProton: Windows Steam games in Mac Steam, on CodeWeavers' Wine and Apple's Game Porting Toolkit",
       "language": "Scala",
-      "stars": 1138,
-      "forks": 164,
-      "openIssues": 42,
+      "stars": 1144,
+      "forks": 168,
+      "openIssues": 46,
       "license": "GPL-3.0",
       "topics": [
         "apple-silicon",
@@ -171,7 +171,7 @@
         "winecx"
       ],
       "archived": false,
-      "pushedAt": "2026-12-10T07:32:13Z",
+      "pushedAt": "2026-12-11T09:32:00Z",
       "createdAt": "2026-10-20T03:13:58Z"
     },
     {
@@ -223,9 +223,9 @@
       "homepage": "https://ahmadrosid.github.io/nakama",
       "description": "The AI workspace where teams share agents, skills and automations that the whole company builds on.",
       "language": "TypeScript",
-      "stars": 881,
-      "forks": 153,
-      "openIssues": 58,
+      "stars": 882,
+      "forks": 154,
+      "openIssues": 62,
       "license": "MIT",
       "topics": [
         "agents",
@@ -235,7 +235,7 @@
         "openai"
       ],
       "archived": false,
-      "pushedAt": "2026-12-10T03:53:30Z",
+      "pushedAt": "2026-12-11T04:25:21Z",
       "createdAt": "2026-05-23T06:02:30Z"
     },
     {
@@ -296,9 +296,9 @@
       "homepage": "https://usetroupe.dev",
       "description": "Troupe any Agents in one UI for Claude, ChatGPT, Antigravity and 30+ more",
       "language": "Rust",
-      "stars": 405,
-      "forks": 73,
-      "openIssues": 100,
+      "stars": 410,
+      "forks": 75,
+      "openIssues": 109,
       "license": "MIT",
       "topics": [
         "cross-platform",
@@ -316,7 +316,7 @@
         "workspace-manager"
       ],
       "archived": false,
-      "pushedAt": "2026-12-10T07:47:10Z",
+      "pushedAt": "2026-12-11T08:27:13Z",
       "createdAt": "2026-01-13T04:36:02Z"
     },
     {
@@ -330,7 +330,7 @@
       "homepage": "https://adbkit.xyz",
       "description": "All your daily ADB, Fastboot, and scrcpy tools in one native app.",
       "language": "TypeScript",
-      "stars": 386,
+      "stars": 387,
       "forks": 48,
       "openIssues": 2,
       "license": "GPL-3.0",
@@ -345,7 +345,7 @@
         "wails-app"
       ],
       "archived": false,
-      "pushedAt": "2026-12-01T04:19:57Z",
+      "pushedAt": "2026-12-11T01:17:23Z",
       "createdAt": "2025-11-04T15:37:00Z"
     },
     {
@@ -359,9 +359,9 @@
       "homepage": "https://omni.weekndlabs.com/docs",
       "description": "The one place for the skills, keys and memory of every agent you use. Formerly OMNI.",
       "language": "Rust",
-      "stars": 382,
+      "stars": 383,
       "forks": 37,
-      "openIssues": 22,
+      "openIssues": 12,
       "license": "Apache-2.0",
       "topics": [
         "agentic-ai",
@@ -386,7 +386,7 @@
         "token-optimization"
       ],
       "archived": false,
-      "pushedAt": "2026-12-10T08:01:59Z",
+      "pushedAt": "2026-12-10T11:44:47Z",
       "createdAt": "2026-03-15T03:38:04Z"
     },
     {
@@ -400,9 +400,9 @@
       "homepage": "https://uteke.app",
       "description": "Long-term memory for AI agents (MCP). One Rust binary, offline, 98.2% recall@5 on LongMemEval-S. Works with Claude Code, Cursor, Codex. Self-host free or use Uteke Cloud.",
       "language": "Rust",
-      "stars": 332,
+      "stars": 331,
       "forks": 32,
-      "openIssues": 11,
+      "openIssues": 19,
       "license": "Apache-2.0",
       "topics": [
         "agent-memory",
@@ -427,7 +427,7 @@
         "vector-database"
       ],
       "archived": false,
-      "pushedAt": "2026-12-09T23:47:03Z",
+      "pushedAt": "2026-12-11T09:03:14Z",
       "createdAt": "2026-05-29T00:27:31Z"
     },
     {
@@ -443,7 +443,7 @@
       "language": "TypeScript",
       "stars": 208,
       "forks": 41,
-      "openIssues": 12,
+      "openIssues": 14,
       "license": null,
       "topics": [
         "coding",
@@ -459,7 +459,7 @@
         "tiptap-editor"
       ],
       "archived": false,
-      "pushedAt": "2026-12-08T04:44:01Z",
+      "pushedAt": "2026-12-11T07:33:43Z",
       "createdAt": "2026-03-30T00:18:38Z"
     },
     {
@@ -515,7 +515,7 @@
         "terminal"
       ],
       "archived": false,
-      "pushedAt": "2026-11-11T12:33:52Z",
+      "pushedAt": "2026-12-10T21:50:33Z",
       "createdAt": "2026-05-13T00:00:22Z"
     },
     {
@@ -628,7 +628,7 @@
       "homepage": null,
       "description": "Free, Open Source, Offline Point of Sales Apps",
       "language": "TypeScript",
-      "stars": 144,
+      "stars": 145,
       "forks": 77,
       "openIssues": 12,
       "license": "MIT",
@@ -698,7 +698,7 @@
       "language": "TypeScript",
       "stars": 107,
       "forks": 17,
-      "openIssues": 2,
+      "openIssues": 4,
       "license": null,
       "topics": [
         "browser-shell",
@@ -721,7 +721,7 @@
         "web-terminal"
       ],
       "archived": false,
-      "pushedAt": "2026-12-09T06:18:17Z",
+      "pushedAt": "2026-12-11T09:23:13Z",
       "createdAt": "2026-05-29T17:44:06Z"
     },
     {
@@ -793,11 +793,11 @@
       "language": "TypeScript",
       "stars": 73,
       "forks": 10,
-      "openIssues": 3,
+      "openIssues": 0,
       "license": "MIT",
       "topics": [],
       "archived": false,
-      "pushedAt": "2026-12-10T07:20:27Z",
+      "pushedAt": "2026-12-11T09:35:55Z",
       "createdAt": "2026-06-09T15:06:10Z"
     },
     {
@@ -843,8 +843,41 @@
         "ruby"
       ],
       "archived": false,
-      "pushedAt": "2026-12-10T04:07:00Z",
+      "pushedAt": "2026-12-10T14:06:36Z",
       "createdAt": "2026-05-23T01:58:17Z"
+    },
+    {
+      "slug": "rizukirr/no-vibe",
+      "fullName": "rizukirr/no-vibe",
+      "name": "no-vibe",
+      "owner": "rizukirr",
+      "ownerUrl": "https://github.com/rizukirr",
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/230007457?v=4",
+      "url": "https://github.com/rizukirr/no-vibe",
+      "homepage": null,
+      "description": "Turn your AI coding agent into a tutor. It learns your level and adapts to you",
+      "language": "Shell",
+      "stars": 54,
+      "forks": 1,
+      "openIssues": 0,
+      "license": "MIT",
+      "topics": [
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "learning",
+        "llm",
+        "mentor",
+        "opencode",
+        "plugin",
+        "study",
+        "tutor",
+        "vibe-coding",
+        "vibecoding"
+      ],
+      "archived": false,
+      "pushedAt": "2026-12-08T06:37:27Z",
+      "createdAt": "2026-04-09T16:08:42Z"
     },
     {
       "slug": "ardli-firman/sha-print",
@@ -874,39 +907,6 @@
       "archived": false,
       "pushedAt": "2026-11-20T22:20:13Z",
       "createdAt": "2026-05-23T05:37:35Z"
-    },
-    {
-      "slug": "rizukirr/no-vibe",
-      "fullName": "rizukirr/no-vibe",
-      "name": "no-vibe",
-      "owner": "rizukirr",
-      "ownerUrl": "https://github.com/rizukirr",
-      "ownerAvatar": "https://avatars.githubusercontent.com/u/230007457?v=4",
-      "url": "https://github.com/rizukirr/no-vibe",
-      "homepage": null,
-      "description": "Turn your AI coding agent into a tutor. It learns your level and adapts to you",
-      "language": "Shell",
-      "stars": 53,
-      "forks": 1,
-      "openIssues": 0,
-      "license": "MIT",
-      "topics": [
-        "ai-agents",
-        "claude-code",
-        "codex",
-        "learning",
-        "llm",
-        "mentor",
-        "opencode",
-        "plugin",
-        "study",
-        "tutor",
-        "vibe-coding",
-        "vibecoding"
-      ],
-      "archived": false,
-      "pushedAt": "2026-12-08T06:37:27Z",
-      "createdAt": "2026-04-09T16:08:42Z"
     },
     {
       "slug": "maziyank/nats",
@@ -1083,7 +1083,7 @@
       "description": "Open-source, self-hostable Notion/Obsidian-style workspace — block editor for notes, docs and lightweight databases, plus a knowledge graph over them. Next.js 16 · React 19 · Convex · Tailwind v4.",
       "language": "TypeScript",
       "stars": 38,
-      "forks": 10,
+      "forks": 9,
       "openIssues": 0,
       "license": "MIT",
       "topics": [
@@ -1229,13 +1229,13 @@
       "homepage": "https://tokengratis.id",
       "description": "Directory free AI credits & free tier, Indonesia-first, auto-aggregated dari sumber komunitas. Aggregator transparan (bukan verifier), anti-halusinasi, maintenance nyaris nol.",
       "language": "JavaScript",
-      "stars": 30,
+      "stars": 31,
       "forks": 8,
       "openIssues": 3,
       "license": "MIT",
       "topics": [],
       "archived": false,
-      "pushedAt": "2026-12-09T04:01:47Z",
+      "pushedAt": "2026-12-10T08:06:34Z",
       "createdAt": "2026-06-01T10:04:41Z"
     },
     {
@@ -1249,7 +1249,7 @@
       "homepage": "https://www.muslimtify.org",
       "description": "A daily prayer notification & reminder for Muslims on Windows and Linux, supporting all global standard calculation methods, all madzhab, all country.",
       "language": "C",
-      "stars": 25,
+      "stars": 24,
       "forks": 1,
       "openIssues": 0,
       "license": "GPL-3.0",
@@ -1560,7 +1560,7 @@
       "language": "Go",
       "stars": 12,
       "forks": 6,
-      "openIssues": 90,
+      "openIssues": 93,
       "license": "Apache-2.0",
       "topics": [
         "linux",
@@ -1578,7 +1578,7 @@
         "system-programming-control-systems"
       ],
       "archived": false,
-      "pushedAt": "2026-12-09T04:16:59Z",
+      "pushedAt": "2026-12-11T02:56:09Z",
       "createdAt": "2026-07-09T15:14:16Z"
     },
     {
@@ -1933,11 +1933,11 @@
       "language": "C",
       "stars": 5,
       "forks": 1,
-      "openIssues": 1,
+      "openIssues": 0,
       "license": "Apache-2.0",
       "topics": [],
       "archived": false,
-      "pushedAt": "2026-12-10T07:45:27Z",
+      "pushedAt": "2026-12-11T07:45:34Z",
       "createdAt": "2025-11-22T11:52:35Z"
     },
     {
@@ -2241,14 +2241,14 @@
     {
       "name": "IndopenSource/awesome-indonesia",
       "url": "https://github.com/IndopenSource/awesome-indonesia",
-      "syncedAt": "2026-12-10T08:06:22.685Z"
+      "syncedAt": "2026-12-11T09:36:24.744Z"
     },
     {
       "name": "GitHub API",
       "url": "https://docs.github.com/en/rest/repos/repos#get-a-repository",
-      "syncedAt": "2026-12-10T08:06:22.685Z"
+      "syncedAt": "2026-12-11T09:36:24.744Z"
     }
   ],
-  "syncedAt": "2026-12-10T08:06:22.685Z",
+  "syncedAt": "2026-12-11T09:36:24.744Z",
   "count": 82
 }
