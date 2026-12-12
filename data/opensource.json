@@ -11,7 +11,7 @@
       "homepage": "https://antislop.ai.id",
       "description": "Rules for an AI coding agent to filter out generic AI-generated UI designs, text, and code.",
       "language": "Python",
-      "stars": 11230,
+      "stars": 11268,
       "forks": 748,
       "openIssues": 6,
       "license": "MIT",
@@ -42,9 +42,9 @@
       "homepage": "https://uaparser.dev/",
       "description": "UAParser.js: The Essential Web Development Tool for User-Agent Detection. Detect Browsers, OS, Devices, Bots, Apps, AI Crawlers, and more. Run in Browser or Node",
       "language": "JavaScript",
-      "stars": 10220,
+      "stars": 10221,
       "forks": 1219,
-      "openIssues": 21,
+      "openIssues": 16,
       "license": "AGPL-3.0",
       "topics": [
         "ai-detection",
@@ -58,7 +58,7 @@
         "user-agent-parser"
       ],
       "archived": false,
-      "pushedAt": "2026-12-11T02:59:46Z",
+      "pushedAt": "2026-12-12T04:57:57Z",
       "createdAt": "2012-02-01T01:11:49Z"
     },
     {
@@ -128,8 +128,8 @@
       "description": "Sistem Informasi Desa (SID) yang sengaja dibuat terbuka agar dapat dikembangkan secara bersama-sama oleh komunitas peduli SID",
       "language": "PHP",
       "stars": 1242,
-      "forks": 1198,
-      "openIssues": 360,
+      "forks": 1197,
+      "openIssues": 361,
       "license": null,
       "topics": [
         "opensid",
@@ -150,9 +150,9 @@
       "homepage": "https://bridgeplay.dev",
       "description": "Free fork of NotProton: Windows Steam games in Mac Steam, on CodeWeavers' Wine and Apple's Game Porting Toolkit",
       "language": "Scala",
-      "stars": 1144,
+      "stars": 1148,
       "forks": 168,
-      "openIssues": 46,
+      "openIssues": 48,
       "license": "GPL-3.0",
       "topics": [
         "apple-silicon",
@@ -171,7 +171,7 @@
         "winecx"
       ],
       "archived": false,
-      "pushedAt": "2026-12-11T09:32:00Z",
+      "pushedAt": "2026-12-12T09:29:54Z",
       "createdAt": "2026-10-20T03:13:58Z"
     },
     {
@@ -186,7 +186,7 @@
       "description": "Windows desktop app that turns long-form YouTube videos into 9:16 short-form clips — AI highlight detection, face-tracking portrait reframe, and word-by-word captions.",
       "language": "TypeScript",
       "stars": 1133,
-      "forks": 320,
+      "forks": 319,
       "openIssues": 0,
       "license": "MIT",
       "topics": [
@@ -225,7 +225,7 @@
       "language": "TypeScript",
       "stars": 882,
       "forks": 154,
-      "openIssues": 62,
+      "openIssues": 55,
       "license": "MIT",
       "topics": [
         "agents",
@@ -235,7 +235,7 @@
         "openai"
       ],
       "archived": false,
-      "pushedAt": "2026-12-11T04:25:21Z",
+      "pushedAt": "2026-12-12T05:20:45Z",
       "createdAt": "2026-05-23T06:02:30Z"
     },
     {
@@ -296,9 +296,9 @@
       "homepage": "https://usetroupe.dev",
       "description": "Troupe any Agents in one UI for Claude, ChatGPT, Antigravity and 30+ more",
       "language": "Rust",
-      "stars": 410,
+      "stars": 414,
       "forks": 75,
-      "openIssues": 109,
+      "openIssues": 126,
       "license": "MIT",
       "topics": [
         "cross-platform",
@@ -316,7 +316,7 @@
         "workspace-manager"
       ],
       "archived": false,
-      "pushedAt": "2026-12-11T08:27:13Z",
+      "pushedAt": "2026-12-12T09:54:16Z",
       "createdAt": "2026-01-13T04:36:02Z"
     },
     {
@@ -361,7 +361,7 @@
       "language": "Rust",
       "stars": 383,
       "forks": 37,
-      "openIssues": 12,
+      "openIssues": 17,
       "license": "Apache-2.0",
       "topics": [
         "agentic-ai",
@@ -386,7 +386,7 @@
         "token-optimization"
       ],
       "archived": false,
-      "pushedAt": "2026-12-10T11:44:47Z",
+      "pushedAt": "2026-12-12T02:08:47Z",
       "createdAt": "2026-03-15T03:38:04Z"
     },
     {
@@ -400,7 +400,7 @@
       "homepage": "https://uteke.app",
       "description": "Long-term memory for AI agents (MCP). One Rust binary, offline, 98.2% recall@5 on LongMemEval-S. Works with Claude Code, Cursor, Codex. Self-host free or use Uteke Cloud.",
       "language": "Rust",
-      "stars": 331,
+      "stars": 332,
       "forks": 32,
       "openIssues": 19,
       "license": "Apache-2.0",
@@ -443,7 +443,7 @@
       "language": "TypeScript",
       "stars": 208,
       "forks": 41,
-      "openIssues": 14,
+      "openIssues": 12,
       "license": null,
       "topics": [
         "coding",
@@ -459,7 +459,7 @@
         "tiptap-editor"
       ],
       "archived": false,
-      "pushedAt": "2026-12-11T07:33:43Z",
+      "pushedAt": "2026-12-12T01:27:15Z",
       "createdAt": "2026-03-30T00:18:38Z"
     },
     {
@@ -590,7 +590,7 @@
         "writing-style"
       ],
       "archived": false,
-      "pushedAt": "2026-09-27T04:56:07Z",
+      "pushedAt": "2026-12-11T15:53:58Z",
       "createdAt": "2026-02-28T19:45:28Z"
     },
     {
@@ -696,9 +696,9 @@
       "homepage": "https://manef.dev/mso/demo",
       "description": "Browser-based graphical shell and control plane for a Linux server you own — real terminal, file manager, live metrics and BYOK AI in one mobile-first workspace. Next.js 16 · React 19 · node-pty · Tailwind v4 · shadcn/ui. Public alpha, self-hosted.",
       "language": "TypeScript",
-      "stars": 107,
+      "stars": 106,
       "forks": 17,
-      "openIssues": 4,
+      "openIssues": 2,
       "license": null,
       "topics": [
         "browser-shell",
@@ -721,7 +721,7 @@
         "web-terminal"
       ],
       "archived": false,
-      "pushedAt": "2026-12-11T09:23:13Z",
+      "pushedAt": "2026-12-12T08:50:05Z",
       "createdAt": "2026-05-29T17:44:06Z"
     },
     {
@@ -791,13 +791,13 @@
       "homepage": null,
       "description": "An interactive, terminal-based AI coding assistant featuring a cyberpunk style terminal UI, context token tracking, and subagent orchestration.",
       "language": "TypeScript",
-      "stars": 73,
+      "stars": 74,
       "forks": 10,
       "openIssues": 0,
       "license": "MIT",
       "topics": [],
       "archived": false,
-      "pushedAt": "2026-12-11T09:35:55Z",
+      "pushedAt": "2026-12-11T19:21:45Z",
       "createdAt": "2026-06-09T15:06:10Z"
     },
     {
@@ -843,7 +843,7 @@
         "ruby"
       ],
       "archived": false,
-      "pushedAt": "2026-12-10T14:06:36Z",
+      "pushedAt": "2026-12-12T00:25:04Z",
       "createdAt": "2026-05-23T01:58:17Z"
     },
     {
@@ -1235,8 +1235,42 @@
       "license": "MIT",
       "topics": [],
       "archived": false,
-      "pushedAt": "2026-12-10T08:06:34Z",
+      "pushedAt": "2026-12-11T09:36:36Z",
       "createdAt": "2026-06-01T10:04:41Z"
+    },
+    {
+      "slug": "rizukirr/vibekit",
+      "fullName": "rizukirr/vibekit",
+      "name": "vibekit",
+      "owner": "rizukirr",
+      "ownerUrl": "https://github.com/rizukirr",
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/230007457?v=4",
+      "url": "https://github.com/rizukirr/vibekit",
+      "homepage": null,
+      "description": "Efficient, Evidence-based, Opinionated vibe-coding pipeline for CC / Codex / OpenCode / Antigravity / Pi",
+      "language": "JavaScript",
+      "stars": 24,
+      "forks": 1,
+      "openIssues": 2,
+      "license": "MIT",
+      "topics": [
+        "antigravity",
+        "claude-code",
+        "claude-plugin",
+        "codex",
+        "codex-plugin",
+        "openai",
+        "opencode",
+        "opencode-plugin",
+        "pi-mono",
+        "pi-plugins",
+        "plugin",
+        "vibe-coding",
+        "vibecoding"
+      ],
+      "archived": false,
+      "pushedAt": "2026-12-12T00:11:46Z",
+      "createdAt": "2026-04-21T15:17:02Z"
     },
     {
       "slug": "muslimtify-org/muslimtify",
@@ -1269,40 +1303,6 @@
       "archived": false,
       "pushedAt": "2026-12-09T07:45:07Z",
       "createdAt": "2026-02-23T13:59:12Z"
-    },
-    {
-      "slug": "rizukirr/vibekit",
-      "fullName": "rizukirr/vibekit",
-      "name": "vibekit",
-      "owner": "rizukirr",
-      "ownerUrl": "https://github.com/rizukirr",
-      "ownerAvatar": "https://avatars.githubusercontent.com/u/230007457?v=4",
-      "url": "https://github.com/rizukirr/vibekit",
-      "homepage": null,
-      "description": "Efficient, Evidence-based, Opinionated vibe-coding pipeline for CC / Codex / OpenCode / Antigravity / Pi",
-      "language": "JavaScript",
-      "stars": 24,
-      "forks": 1,
-      "openIssues": 0,
-      "license": "MIT",
-      "topics": [
-        "antigravity",
-        "claude-code",
-        "claude-plugin",
-        "codex",
-        "codex-plugin",
-        "openai",
-        "opencode",
-        "opencode-plugin",
-        "pi-mono",
-        "pi-plugins",
-        "plugin",
-        "vibe-coding",
-        "vibecoding"
-      ],
-      "archived": false,
-      "pushedAt": "2026-12-07T07:59:12Z",
-      "createdAt": "2026-04-21T15:17:02Z"
     },
     {
       "slug": "muhfauziazhar/nusakit-api",
@@ -1428,7 +1428,7 @@
       "homepage": "https://goigniter.semut.dev",
       "description": "Simple MVC web framework golang",
       "language": "Go",
-      "stars": 14,
+      "stars": 15,
       "forks": 2,
       "openIssues": 0,
       "license": null,
@@ -1560,7 +1560,7 @@
       "language": "Go",
       "stars": 12,
       "forks": 6,
-      "openIssues": 93,
+      "openIssues": 94,
       "license": "Apache-2.0",
       "topics": [
         "linux",
@@ -1578,7 +1578,7 @@
         "system-programming-control-systems"
       ],
       "archived": false,
-      "pushedAt": "2026-12-11T02:56:09Z",
+      "pushedAt": "2026-12-11T16:47:21Z",
       "createdAt": "2026-07-09T15:14:16Z"
     },
     {
@@ -1937,7 +1937,7 @@
       "license": "Apache-2.0",
       "topics": [],
       "archived": false,
-      "pushedAt": "2026-12-11T07:45:34Z",
+      "pushedAt": "2026-12-12T08:46:31Z",
       "createdAt": "2025-11-22T11:52:35Z"
     },
     {
@@ -2241,14 +2241,14 @@
     {
       "name": "IndopenSource/awesome-indonesia",
       "url": "https://github.com/IndopenSource/awesome-indonesia",
-      "syncedAt": "2026-12-11T09:36:24.744Z"
+      "syncedAt": "2026-12-12T10:01:21.493Z"
     },
     {
       "name": "GitHub API",
       "url": "https://docs.github.com/en/rest/repos/repos#get-a-repository",
-      "syncedAt": "2026-12-11T09:36:24.744Z"
+      "syncedAt": "2026-12-12T10:01:21.493Z"
     }
   ],
-  "syncedAt": "2026-12-11T09:36:24.744Z",
+  "syncedAt": "2026-12-12T10:01:21.493Z",
   "count": 82
 }

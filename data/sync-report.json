@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T09:36:17.560Z",
+  "generatedAt": "2026-12-12T10:01:14.347Z",
   "outcome": "ok-with-warnings",
   "sources": {
     "mnfst/awesome-free-llm-apis": {
@@ -118,36 +118,36 @@
     "errors": [],
     "warnings": [],
     "stats": {
-      "prevProviders": 26,
+      "prevProviders": 27,
       "nextProviders": 27,
-      "prevModels": 295,
+      "prevModels": 301,
       "nextModels": 301,
-      "totalDropPct": -2.0338983050847457,
+      "totalDropPct": 0,
       "disappeared": [],
       "shrunk": [],
       "churned": [],
       "fieldChurn": {
         "model": {
           "context": {
-            "eligible": 276,
+            "eligible": 282,
             "changed": 0,
             "ratioPct": 0,
             "examples": []
           },
           "maxOutput": {
-            "eligible": 122,
+            "eligible": 126,
             "changed": 0,
             "ratioPct": 0,
             "examples": []
           },
           "modality": {
-            "eligible": 239,
+            "eligible": 245,
             "changed": 0,
             "ratioPct": 0,
             "examples": []
           },
           "rateLimit": {
-            "eligible": 181,
+            "eligible": 185,
             "changed": 0,
             "ratioPct": 0,
             "examples": []
@@ -155,25 +155,25 @@
         },
         "provider": {
           "description": {
-            "eligible": 17,
+            "eligible": 18,
             "changed": 0,
             "ratioPct": 0,
             "examples": []
           },
           "baseUrl": {
-            "eligible": 17,
+            "eligible": 18,
             "changed": 0,
             "ratioPct": 0,
             "examples": []
           },
           "freeLimit": {
-            "eligible": 10,
+            "eligible": 11,
             "changed": 0,
             "ratioPct": 0,
             "examples": []
           },
           "maxContext": {
-            "eligible": 23,
+            "eligible": 24,
             "changed": 0,
             "ratioPct": 0,
             "examples": []
