@@ -11,8 +11,8 @@
       "homepage": "https://antislop.ai.id",
       "description": "Rules for an AI coding agent to filter out generic AI-generated UI designs, text, and code.",
       "language": "Python",
-      "stars": 11268,
-      "forks": 748,
+      "stars": 11316,
+      "forks": 751,
       "openIssues": 6,
       "license": "MIT",
       "topics": [
@@ -28,7 +28,7 @@
         "ui-design"
       ],
       "archived": false,
-      "pushedAt": "2026-12-06T10:38:11Z",
+      "pushedAt": "2026-12-13T01:38:11Z",
       "createdAt": "2026-08-07T10:29:56Z"
     },
     {
@@ -58,7 +58,7 @@
         "user-agent-parser"
       ],
       "archived": false,
-      "pushedAt": "2026-12-12T04:57:57Z",
+      "pushedAt": "2026-12-13T03:47:14Z",
       "createdAt": "2012-02-01T01:11:49Z"
     },
     {
@@ -128,8 +128,8 @@
       "description": "Sistem Informasi Desa (SID) yang sengaja dibuat terbuka agar dapat dikembangkan secara bersama-sama oleh komunitas peduli SID",
       "language": "PHP",
       "stars": 1242,
-      "forks": 1197,
-      "openIssues": 361,
+      "forks": 1198,
+      "openIssues": 363,
       "license": null,
       "topics": [
         "opensid",
@@ -150,7 +150,7 @@
       "homepage": "https://bridgeplay.dev",
       "description": "Free fork of NotProton: Windows Steam games in Mac Steam, on CodeWeavers' Wine and Apple's Game Porting Toolkit",
       "language": "Scala",
-      "stars": 1148,
+      "stars": 1152,
       "forks": 168,
       "openIssues": 48,
       "license": "GPL-3.0",
@@ -171,7 +171,7 @@
         "winecx"
       ],
       "archived": false,
-      "pushedAt": "2026-12-12T09:29:54Z",
+      "pushedAt": "2026-12-13T07:48:47Z",
       "createdAt": "2026-10-20T03:13:58Z"
     },
     {
@@ -223,9 +223,9 @@
       "homepage": "https://ahmadrosid.github.io/nakama",
       "description": "The AI workspace where teams share agents, skills and automations that the whole company builds on.",
       "language": "TypeScript",
-      "stars": 882,
+      "stars": 883,
       "forks": 154,
-      "openIssues": 55,
+      "openIssues": 52,
       "license": "MIT",
       "topics": [
         "agents",
@@ -235,7 +235,7 @@
         "openai"
       ],
       "archived": false,
-      "pushedAt": "2026-12-12T05:20:45Z",
+      "pushedAt": "2026-12-13T07:46:18Z",
       "createdAt": "2026-05-23T06:02:30Z"
     },
     {
@@ -296,9 +296,9 @@
       "homepage": "https://usetroupe.dev",
       "description": "Troupe any Agents in one UI for Claude, ChatGPT, Antigravity and 30+ more",
       "language": "Rust",
-      "stars": 414,
-      "forks": 75,
-      "openIssues": 126,
+      "stars": 419,
+      "forks": 77,
+      "openIssues": 112,
       "license": "MIT",
       "topics": [
         "cross-platform",
@@ -316,7 +316,7 @@
         "workspace-manager"
       ],
       "archived": false,
-      "pushedAt": "2026-12-12T09:54:16Z",
+      "pushedAt": "2026-12-13T05:28:46Z",
       "createdAt": "2026-01-13T04:36:02Z"
     },
     {
@@ -330,7 +330,7 @@
       "homepage": "https://adbkit.xyz",
       "description": "All your daily ADB, Fastboot, and scrcpy tools in one native app.",
       "language": "TypeScript",
-      "stars": 387,
+      "stars": 386,
       "forks": 48,
       "openIssues": 2,
       "license": "GPL-3.0",
@@ -400,7 +400,7 @@
       "homepage": "https://uteke.app",
       "description": "Long-term memory for AI agents (MCP). One Rust binary, offline, 98.2% recall@5 on LongMemEval-S. Works with Claude Code, Cursor, Codex. Self-host free or use Uteke Cloud.",
       "language": "Rust",
-      "stars": 332,
+      "stars": 334,
       "forks": 32,
       "openIssues": 19,
       "license": "Apache-2.0",
@@ -443,7 +443,7 @@
       "language": "TypeScript",
       "stars": 208,
       "forks": 41,
-      "openIssues": 12,
+      "openIssues": 13,
       "license": null,
       "topics": [
         "coding",
@@ -459,7 +459,7 @@
         "tiptap-editor"
       ],
       "archived": false,
-      "pushedAt": "2026-12-12T01:27:15Z",
+      "pushedAt": "2026-12-12T14:20:13Z",
       "createdAt": "2026-03-30T00:18:38Z"
     },
     {
@@ -531,7 +531,7 @@
       "language": "Go",
       "stars": 170,
       "forks": 56,
-      "openIssues": 6,
+      "openIssues": 7,
       "license": "MIT",
       "topics": [
         "ai",
@@ -554,7 +554,7 @@
         "zai"
       ],
       "archived": false,
-      "pushedAt": "2026-12-06T04:23:04Z",
+      "pushedAt": "2026-12-12T21:40:37Z",
       "createdAt": "2026-05-31T09:02:50Z"
     },
     {
@@ -568,7 +568,7 @@
       "homepage": null,
       "description": "Stop your AI from writing like AI. A universal system prompt eliminating every known LLM style tell — works with Claude Code, Gemini CLI, Codex CLI, Copilot, Cursor, and any web AI.",
       "language": "Python",
-      "stars": 153,
+      "stars": 154,
       "forks": 12,
       "openIssues": 0,
       "license": "MIT",
@@ -668,7 +668,7 @@
       "homepage": "https://svelte-audio-ui.vercel.app/",
       "description": "A set of accessible and composable Audio UI components.",
       "language": "Svelte",
-      "stars": 111,
+      "stars": 112,
       "forks": 4,
       "openIssues": 16,
       "license": "MIT",
@@ -721,7 +721,7 @@
         "web-terminal"
       ],
       "archived": false,
-      "pushedAt": "2026-12-12T08:50:05Z",
+      "pushedAt": "2026-12-13T03:24:48Z",
       "createdAt": "2026-05-29T17:44:06Z"
     },
     {
@@ -797,7 +797,7 @@
       "license": "MIT",
       "topics": [],
       "archived": false,
-      "pushedAt": "2026-12-11T19:21:45Z",
+      "pushedAt": "2026-12-12T11:59:55Z",
       "createdAt": "2026-06-09T15:06:10Z"
     },
     {
@@ -1199,6 +1199,26 @@
       "createdAt": "2026-05-05T01:16:45Z"
     },
     {
+      "slug": "raymondchins/tokengratis-id",
+      "fullName": "raymondchins/tokengratis-id",
+      "name": "tokengratis-id",
+      "owner": "raymondchins",
+      "ownerUrl": "https://github.com/raymondchins",
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/12913191?v=4",
+      "url": "https://github.com/raymondchins/tokengratis-id",
+      "homepage": "https://tokengratis.id",
+      "description": "Directory free AI credits & free tier, Indonesia-first, auto-aggregated dari sumber komunitas. Aggregator transparan (bukan verifier), anti-halusinasi, maintenance nyaris nol.",
+      "language": "JavaScript",
+      "stars": 32,
+      "forks": 8,
+      "openIssues": 3,
+      "license": "MIT",
+      "topics": [],
+      "archived": false,
+      "pushedAt": "2026-12-12T10:01:33Z",
+      "createdAt": "2026-06-01T10:04:41Z"
+    },
+    {
       "slug": "galpratama/agent-cli",
       "fullName": "galpratama/agent-cli",
       "name": "agent-cli",
@@ -1217,26 +1237,6 @@
       "archived": false,
       "pushedAt": "2025-12-27T17:13:26Z",
       "createdAt": "2025-12-17T16:19:36Z"
-    },
-    {
-      "slug": "raymondchins/tokengratis-id",
-      "fullName": "raymondchins/tokengratis-id",
-      "name": "tokengratis-id",
-      "owner": "raymondchins",
-      "ownerUrl": "https://github.com/raymondchins",
-      "ownerAvatar": "https://avatars.githubusercontent.com/u/12913191?v=4",
-      "url": "https://github.com/raymondchins/tokengratis-id",
-      "homepage": "https://tokengratis.id",
-      "description": "Directory free AI credits & free tier, Indonesia-first, auto-aggregated dari sumber komunitas. Aggregator transparan (bukan verifier), anti-halusinasi, maintenance nyaris nol.",
-      "language": "JavaScript",
-      "stars": 31,
-      "forks": 8,
-      "openIssues": 3,
-      "license": "MIT",
-      "topics": [],
-      "archived": false,
-      "pushedAt": "2026-12-11T09:36:36Z",
-      "createdAt": "2026-06-01T10:04:41Z"
     },
     {
       "slug": "rizukirr/vibekit",
@@ -1937,7 +1937,7 @@
       "license": "Apache-2.0",
       "topics": [],
       "archived": false,
-      "pushedAt": "2026-12-12T08:46:31Z",
+      "pushedAt": "2026-12-12T17:06:56Z",
       "createdAt": "2025-11-22T11:52:35Z"
     },
     {
@@ -2241,14 +2241,14 @@
     {
       "name": "IndopenSource/awesome-indonesia",
       "url": "https://github.com/IndopenSource/awesome-indonesia",
-      "syncedAt": "2026-12-12T10:01:21.493Z"
+      "syncedAt": "2026-12-13T07:53:53.938Z"
     },
     {
       "name": "GitHub API",
       "url": "https://docs.github.com/en/rest/repos/repos#get-a-repository",
-      "syncedAt": "2026-12-12T10:01:21.493Z"
+      "syncedAt": "2026-12-13T07:53:53.938Z"
     }
   ],
-  "syncedAt": "2026-12-12T10:01:21.493Z",
+  "syncedAt": "2026-12-13T07:53:53.938Z",
   "count": 82
 }
