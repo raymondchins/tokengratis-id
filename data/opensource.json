@@ -11,8 +11,8 @@
       "homepage": "https://antislop.ai.id",
       "description": "Rules for an AI coding agent to filter out generic AI-generated UI designs, text, and code.",
       "language": "Python",
-      "stars": 11316,
-      "forks": 751,
+      "stars": 11378,
+      "forks": 753,
       "openIssues": 6,
       "license": "MIT",
       "topics": [
@@ -42,7 +42,7 @@
       "homepage": "https://uaparser.dev/",
       "description": "UAParser.js: The Essential Web Development Tool for User-Agent Detection. Detect Browsers, OS, Devices, Bots, Apps, AI Crawlers, and more. Run in Browser or Node",
       "language": "JavaScript",
-      "stars": 10221,
+      "stars": 10222,
       "forks": 1219,
       "openIssues": 16,
       "license": "AGPL-3.0",
@@ -72,7 +72,7 @@
       "homepage": null,
       "description": "Plug n play avatar, turn name, email, and any other string into beautiful avatar (or gravatar), effortless.",
       "language": "PHP",
-      "stars": 1981,
+      "stars": 1980,
       "forks": 187,
       "openIssues": 1,
       "license": "MIT",
@@ -128,8 +128,8 @@
       "description": "Sistem Informasi Desa (SID) yang sengaja dibuat terbuka agar dapat dikembangkan secara bersama-sama oleh komunitas peduli SID",
       "language": "PHP",
       "stars": 1242,
-      "forks": 1198,
-      "openIssues": 363,
+      "forks": 1199,
+      "openIssues": 344,
       "license": null,
       "topics": [
         "opensid",
@@ -150,7 +150,7 @@
       "homepage": "https://bridgeplay.dev",
       "description": "Free fork of NotProton: Windows Steam games in Mac Steam, on CodeWeavers' Wine and Apple's Game Porting Toolkit",
       "language": "Scala",
-      "stars": 1152,
+      "stars": 1153,
       "forks": 168,
       "openIssues": 48,
       "license": "GPL-3.0",
@@ -171,7 +171,7 @@
         "winecx"
       ],
       "archived": false,
-      "pushedAt": "2026-12-13T07:48:47Z",
+      "pushedAt": "2026-12-14T07:41:58Z",
       "createdAt": "2026-10-20T03:13:58Z"
     },
     {
@@ -185,7 +185,7 @@
       "homepage": null,
       "description": "Windows desktop app that turns long-form YouTube videos into 9:16 short-form clips — AI highlight detection, face-tracking portrait reframe, and word-by-word captions.",
       "language": "TypeScript",
-      "stars": 1133,
+      "stars": 1135,
       "forks": 319,
       "openIssues": 0,
       "license": "MIT",
@@ -225,7 +225,7 @@
       "language": "TypeScript",
       "stars": 883,
       "forks": 154,
-      "openIssues": 52,
+      "openIssues": 60,
       "license": "MIT",
       "topics": [
         "agents",
@@ -235,7 +235,7 @@
         "openai"
       ],
       "archived": false,
-      "pushedAt": "2026-12-13T07:46:18Z",
+      "pushedAt": "2026-12-13T09:00:34Z",
       "createdAt": "2026-05-23T06:02:30Z"
     },
     {
@@ -249,7 +249,7 @@
       "homepage": null,
       "description": "Package Laravel yang berisi data Provinsi, Kabupaten/Kota, dan Kecamatan/Desa di seluruh Indonesia.",
       "language": "PHP",
-      "stars": 684,
+      "stars": 685,
       "forks": 209,
       "openIssues": 1,
       "license": "MIT",
@@ -257,6 +257,40 @@
       "archived": false,
       "pushedAt": "2026-11-07T17:32:51Z",
       "createdAt": "2016-07-15T09:39:20Z"
+    },
+    {
+      "slug": "gnoviawan/troupe",
+      "fullName": "gnoviawan/troupe",
+      "name": "troupe",
+      "owner": "gnoviawan",
+      "ownerUrl": "https://github.com/gnoviawan",
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/72639723?v=4",
+      "url": "https://github.com/gnoviawan/troupe",
+      "homepage": "https://usetroupe.dev",
+      "description": "Troupe any Agents in one UI for Claude, ChatGPT, Antigravity and 30+ more",
+      "language": "Rust",
+      "stars": 420,
+      "forks": 77,
+      "openIssues": 138,
+      "license": "MIT",
+      "topics": [
+        "cross-platform",
+        "desktop-app",
+        "developer-tools",
+        "open-source",
+        "productivity",
+        "react",
+        "rust",
+        "shell",
+        "tauri",
+        "tauri-app",
+        "terminal",
+        "terminal-emulator",
+        "workspace-manager"
+      ],
+      "archived": false,
+      "pushedAt": "2026-12-14T08:24:33Z",
+      "createdAt": "2026-01-13T04:36:02Z"
     },
     {
       "slug": "rayasabari/joko-ui",
@@ -286,40 +320,6 @@
       "createdAt": "2026-01-04T12:18:23Z"
     },
     {
-      "slug": "gnoviawan/troupe",
-      "fullName": "gnoviawan/troupe",
-      "name": "troupe",
-      "owner": "gnoviawan",
-      "ownerUrl": "https://github.com/gnoviawan",
-      "ownerAvatar": "https://avatars.githubusercontent.com/u/72639723?v=4",
-      "url": "https://github.com/gnoviawan/troupe",
-      "homepage": "https://usetroupe.dev",
-      "description": "Troupe any Agents in one UI for Claude, ChatGPT, Antigravity and 30+ more",
-      "language": "Rust",
-      "stars": 419,
-      "forks": 77,
-      "openIssues": 112,
-      "license": "MIT",
-      "topics": [
-        "cross-platform",
-        "desktop-app",
-        "developer-tools",
-        "open-source",
-        "productivity",
-        "react",
-        "rust",
-        "shell",
-        "tauri",
-        "tauri-app",
-        "terminal",
-        "terminal-emulator",
-        "workspace-manager"
-      ],
-      "archived": false,
-      "pushedAt": "2026-12-13T05:28:46Z",
-      "createdAt": "2026-01-13T04:36:02Z"
-    },
-    {
       "slug": "drenzzz/adbkit",
       "fullName": "Drenzzz/ADBKit",
       "name": "ADBKit",
@@ -330,7 +330,7 @@
       "homepage": "https://adbkit.xyz",
       "description": "All your daily ADB, Fastboot, and scrcpy tools in one native app.",
       "language": "TypeScript",
-      "stars": 386,
+      "stars": 387,
       "forks": 48,
       "openIssues": 2,
       "license": "GPL-3.0",
@@ -361,7 +361,7 @@
       "language": "Rust",
       "stars": 383,
       "forks": 37,
-      "openIssues": 17,
+      "openIssues": 15,
       "license": "Apache-2.0",
       "topics": [
         "agentic-ai",
@@ -386,7 +386,7 @@
         "token-optimization"
       ],
       "archived": false,
-      "pushedAt": "2026-12-12T02:08:47Z",
+      "pushedAt": "2026-12-14T06:42:13Z",
       "createdAt": "2026-03-15T03:38:04Z"
     },
     {
@@ -400,7 +400,7 @@
       "homepage": "https://uteke.app",
       "description": "Long-term memory for AI agents (MCP). One Rust binary, offline, 98.2% recall@5 on LongMemEval-S. Works with Claude Code, Cursor, Codex. Self-host free or use Uteke Cloud.",
       "language": "Rust",
-      "stars": 334,
+      "stars": 335,
       "forks": 32,
       "openIssues": 19,
       "license": "Apache-2.0",
@@ -427,7 +427,7 @@
         "vector-database"
       ],
       "archived": false,
-      "pushedAt": "2026-12-11T09:03:14Z",
+      "pushedAt": "2026-12-14T08:04:03Z",
       "createdAt": "2026-05-29T00:27:31Z"
     },
     {
@@ -443,7 +443,7 @@
       "language": "TypeScript",
       "stars": 208,
       "forks": 41,
-      "openIssues": 13,
+      "openIssues": 12,
       "license": null,
       "topics": [
         "coding",
@@ -459,7 +459,7 @@
         "tiptap-editor"
       ],
       "archived": false,
-      "pushedAt": "2026-12-12T14:20:13Z",
+      "pushedAt": "2026-12-13T14:36:19Z",
       "createdAt": "2026-03-30T00:18:38Z"
     },
     {
@@ -721,7 +721,7 @@
         "web-terminal"
       ],
       "archived": false,
-      "pushedAt": "2026-12-13T03:24:48Z",
+      "pushedAt": "2026-12-13T16:21:22Z",
       "createdAt": "2026-05-29T17:44:06Z"
     },
     {
@@ -843,7 +843,7 @@
         "ruby"
       ],
       "archived": false,
-      "pushedAt": "2026-12-12T00:25:04Z",
+      "pushedAt": "2026-12-14T01:36:23Z",
       "createdAt": "2026-05-23T01:58:17Z"
     },
     {
@@ -1116,8 +1116,8 @@
       "homepage": "https://diskus.pages.dev",
       "description": "An ultra-lightweight, privacy-first, and self-hosted Disqus alternative",
       "language": "TypeScript",
-      "stars": 36,
-      "forks": 0,
+      "stars": 37,
+      "forks": 1,
       "openIssues": 0,
       "license": "GPL-3.0",
       "topics": [
@@ -1215,7 +1215,7 @@
       "license": "MIT",
       "topics": [],
       "archived": false,
-      "pushedAt": "2026-12-12T10:01:33Z",
+      "pushedAt": "2026-12-13T07:54:09Z",
       "createdAt": "2026-06-01T10:04:41Z"
     },
     {
@@ -1558,8 +1558,8 @@
       "homepage": "https://naeos.dev",
       "description": "The Enterprise AI Engineering Framework for building production-ready software with AI coding agents.",
       "language": "Go",
-      "stars": 12,
-      "forks": 6,
+      "stars": 11,
+      "forks": 5,
       "openIssues": 94,
       "license": "Apache-2.0",
       "topics": [
@@ -1578,7 +1578,7 @@
         "system-programming-control-systems"
       ],
       "archived": false,
-      "pushedAt": "2026-12-11T16:47:21Z",
+      "pushedAt": "2026-12-13T18:12:05Z",
       "createdAt": "2026-07-09T15:14:16Z"
     },
     {
@@ -1652,8 +1652,8 @@
       "description": "macOS app that turns your MacBook's notch into a live dashboard for Claude Code, Codex, etc",
       "language": "Swift",
       "stars": 10,
-      "forks": 2,
-      "openIssues": 0,
+      "forks": 3,
+      "openIssues": 1,
       "license": "GPL-3.0",
       "topics": [],
       "archived": false,
@@ -2241,14 +2241,14 @@
     {
       "name": "IndopenSource/awesome-indonesia",
       "url": "https://github.com/IndopenSource/awesome-indonesia",
-      "syncedAt": "2026-12-13T07:53:53.938Z"
+      "syncedAt": "2026-12-14T08:30:51.215Z"
     },
     {
       "name": "GitHub API",
       "url": "https://docs.github.com/en/rest/repos/repos#get-a-repository",
-      "syncedAt": "2026-12-13T07:53:53.938Z"
+      "syncedAt": "2026-12-14T08:30:51.215Z"
     }
   ],
-  "syncedAt": "2026-12-13T07:53:53.938Z",
+  "syncedAt": "2026-12-14T08:30:51.215Z",
   "count": 82
 }
