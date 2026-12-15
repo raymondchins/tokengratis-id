@@ -11,8 +11,8 @@
       "homepage": "https://antislop.ai.id",
       "description": "Rules for an AI coding agent to filter out generic AI-generated UI designs, text, and code.",
       "language": "Python",
-      "stars": 11378,
-      "forks": 753,
+      "stars": 11461,
+      "forks": 759,
       "openIssues": 6,
       "license": "MIT",
       "topics": [
@@ -42,7 +42,7 @@
       "homepage": "https://uaparser.dev/",
       "description": "UAParser.js: The Essential Web Development Tool for User-Agent Detection. Detect Browsers, OS, Devices, Bots, Apps, AI Crawlers, and more. Run in Browser or Node",
       "language": "JavaScript",
-      "stars": 10222,
+      "stars": 10220,
       "forks": 1219,
       "openIssues": 16,
       "license": "AGPL-3.0",
@@ -58,7 +58,7 @@
         "user-agent-parser"
       ],
       "archived": false,
-      "pushedAt": "2026-12-13T03:47:14Z",
+      "pushedAt": "2026-12-14T09:45:05Z",
       "createdAt": "2012-02-01T01:11:49Z"
     },
     {
@@ -127,9 +127,9 @@
       "homepage": null,
       "description": "Sistem Informasi Desa (SID) yang sengaja dibuat terbuka agar dapat dikembangkan secara bersama-sama oleh komunitas peduli SID",
       "language": "PHP",
-      "stars": 1242,
+      "stars": 1243,
       "forks": 1199,
-      "openIssues": 344,
+      "openIssues": 347,
       "license": null,
       "topics": [
         "opensid",
@@ -150,9 +150,9 @@
       "homepage": "https://bridgeplay.dev",
       "description": "Free fork of NotProton: Windows Steam games in Mac Steam, on CodeWeavers' Wine and Apple's Game Porting Toolkit",
       "language": "Scala",
-      "stars": 1153,
-      "forks": 168,
-      "openIssues": 48,
+      "stars": 1157,
+      "forks": 169,
+      "openIssues": 49,
       "license": "GPL-3.0",
       "topics": [
         "apple-silicon",
@@ -171,7 +171,7 @@
         "winecx"
       ],
       "archived": false,
-      "pushedAt": "2026-12-14T07:41:58Z",
+      "pushedAt": "2026-12-15T13:30:59Z",
       "createdAt": "2026-10-20T03:13:58Z"
     },
     {
@@ -223,9 +223,9 @@
       "homepage": "https://ahmadrosid.github.io/nakama",
       "description": "The AI workspace where teams share agents, skills and automations that the whole company builds on.",
       "language": "TypeScript",
-      "stars": 883,
-      "forks": 154,
-      "openIssues": 60,
+      "stars": 884,
+      "forks": 158,
+      "openIssues": 54,
       "license": "MIT",
       "topics": [
         "agents",
@@ -235,7 +235,7 @@
         "openai"
       ],
       "archived": false,
-      "pushedAt": "2026-12-13T09:00:34Z",
+      "pushedAt": "2026-12-15T14:32:05Z",
       "createdAt": "2026-05-23T06:02:30Z"
     },
     {
@@ -269,9 +269,9 @@
       "homepage": "https://usetroupe.dev",
       "description": "Troupe any Agents in one UI for Claude, ChatGPT, Antigravity and 30+ more",
       "language": "Rust",
-      "stars": 420,
+      "stars": 421,
       "forks": 77,
-      "openIssues": 138,
+      "openIssues": 111,
       "license": "MIT",
       "topics": [
         "cross-platform",
@@ -289,7 +289,7 @@
         "workspace-manager"
       ],
       "archived": false,
-      "pushedAt": "2026-12-14T08:24:33Z",
+      "pushedAt": "2026-12-15T13:54:44Z",
       "createdAt": "2026-01-13T04:36:02Z"
     },
     {
@@ -303,7 +303,7 @@
       "homepage": "https://jokoui.web.id",
       "description": "Free Open Source Tailwind CSS Component for Sat-set Developers with Zero Configuration, Installation, and Setup",
       "language": "TypeScript",
-      "stars": 420,
+      "stars": 421,
       "forks": 28,
       "openIssues": 8,
       "license": "MIT",
@@ -331,7 +331,7 @@
       "description": "All your daily ADB, Fastboot, and scrcpy tools in one native app.",
       "language": "TypeScript",
       "stars": 387,
-      "forks": 48,
+      "forks": 49,
       "openIssues": 2,
       "license": "GPL-3.0",
       "topics": [
@@ -361,7 +361,7 @@
       "language": "Rust",
       "stars": 383,
       "forks": 37,
-      "openIssues": 15,
+      "openIssues": 9,
       "license": "Apache-2.0",
       "topics": [
         "agentic-ai",
@@ -386,7 +386,7 @@
         "token-optimization"
       ],
       "archived": false,
-      "pushedAt": "2026-12-14T06:42:13Z",
+      "pushedAt": "2026-12-15T14:10:25Z",
       "createdAt": "2026-03-15T03:38:04Z"
     },
     {
@@ -400,9 +400,9 @@
       "homepage": "https://uteke.app",
       "description": "Long-term memory for AI agents (MCP). One Rust binary, offline, 98.2% recall@5 on LongMemEval-S. Works with Claude Code, Cursor, Codex. Self-host free or use Uteke Cloud.",
       "language": "Rust",
-      "stars": 335,
-      "forks": 32,
-      "openIssues": 19,
+      "stars": 336,
+      "forks": 33,
+      "openIssues": 16,
       "license": "Apache-2.0",
       "topics": [
         "agent-memory",
@@ -427,7 +427,7 @@
         "vector-database"
       ],
       "archived": false,
-      "pushedAt": "2026-12-14T08:04:03Z",
+      "pushedAt": "2026-12-15T11:25:24Z",
       "createdAt": "2026-05-29T00:27:31Z"
     },
     {
@@ -443,7 +443,7 @@
       "language": "TypeScript",
       "stars": 208,
       "forks": 41,
-      "openIssues": 12,
+      "openIssues": 13,
       "license": null,
       "topics": [
         "coding",
@@ -459,7 +459,7 @@
         "tiptap-editor"
       ],
       "archived": false,
-      "pushedAt": "2026-12-13T14:36:19Z",
+      "pushedAt": "2026-12-15T14:19:29Z",
       "createdAt": "2026-03-30T00:18:38Z"
     },
     {
@@ -529,7 +529,7 @@
       "homepage": "https://keirouter.app",
       "description": "Your friendly, blazing-fast, self-hostable AI gateway",
       "language": "Go",
-      "stars": 170,
+      "stars": 171,
       "forks": 56,
       "openIssues": 7,
       "license": "MIT",
@@ -698,7 +698,7 @@
       "language": "TypeScript",
       "stars": 106,
       "forks": 17,
-      "openIssues": 2,
+      "openIssues": 0,
       "license": null,
       "topics": [
         "browser-shell",
@@ -721,7 +721,7 @@
         "web-terminal"
       ],
       "archived": false,
-      "pushedAt": "2026-12-13T16:21:22Z",
+      "pushedAt": "2026-12-15T14:03:48Z",
       "createdAt": "2026-05-29T17:44:06Z"
     },
     {
@@ -843,7 +843,7 @@
         "ruby"
       ],
       "archived": false,
-      "pushedAt": "2026-12-14T01:36:23Z",
+      "pushedAt": "2026-12-15T14:22:00Z",
       "createdAt": "2026-05-23T01:58:17Z"
     },
     {
@@ -1018,33 +1018,6 @@
       "createdAt": "2017-05-22T15:52:00Z"
     },
     {
-      "slug": "akbxr/dns",
-      "fullName": "akbxr/dns",
-      "name": "dns",
-      "owner": "akbxr",
-      "ownerUrl": "https://github.com/akbxr",
-      "ownerAvatar": "https://avatars.githubusercontent.com/u/119819574?v=4",
-      "url": "https://github.com/akbxr/dns",
-      "homepage": "https://dns.akbxr.com",
-      "description": "DNS Pemblokir Judol, Iklan & Tracker",
-      "language": null,
-      "stars": 45,
-      "forks": 5,
-      "openIssues": 20,
-      "license": "MIT",
-      "topics": [
-        "adblock",
-        "dns",
-        "dns-over-https",
-        "dns-over-tls",
-        "doh",
-        "judol"
-      ],
-      "archived": false,
-      "pushedAt": "2026-09-25T03:09:23Z",
-      "createdAt": "2025-05-26T04:42:45Z"
-    },
-    {
       "slug": "rizukirr/hyprsimple",
       "fullName": "rizukirr/hyprsimple",
       "name": "hyprsimple",
@@ -1055,7 +1028,7 @@
       "homepage": "https://rizukirr.github.io/hyprsimple-web/",
       "description": "Minimal aesthetic arch linux + hyprland dotfiles",
       "language": "Shell",
-      "stars": 44,
+      "stars": 45,
       "forks": 4,
       "openIssues": 0,
       "license": null,
@@ -1070,6 +1043,33 @@
       "archived": false,
       "pushedAt": "2026-12-09T05:39:08Z",
       "createdAt": "2025-10-04T10:27:45Z"
+    },
+    {
+      "slug": "akbxr/dns",
+      "fullName": "akbxr/dns",
+      "name": "dns",
+      "owner": "akbxr",
+      "ownerUrl": "https://github.com/akbxr",
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/119819574?v=4",
+      "url": "https://github.com/akbxr/dns",
+      "homepage": "https://dns.akbxr.com",
+      "description": "DNS Pemblokir Judol, Iklan & Tracker",
+      "language": null,
+      "stars": 45,
+      "forks": 5,
+      "openIssues": 21,
+      "license": "MIT",
+      "topics": [
+        "adblock",
+        "dns",
+        "dns-over-https",
+        "dns-over-tls",
+        "doh",
+        "judol"
+      ],
+      "archived": false,
+      "pushedAt": "2026-09-25T03:09:23Z",
+      "createdAt": "2025-05-26T04:42:45Z"
     },
     {
       "slug": "rahmanef63/open-silong",
@@ -1215,7 +1215,7 @@
       "license": "MIT",
       "topics": [],
       "archived": false,
-      "pushedAt": "2026-12-13T07:54:09Z",
+      "pushedAt": "2026-12-14T08:31:05Z",
       "createdAt": "2026-06-01T10:04:41Z"
     },
     {
@@ -1247,11 +1247,11 @@
       "ownerAvatar": "https://avatars.githubusercontent.com/u/230007457?v=4",
       "url": "https://github.com/rizukirr/vibekit",
       "homepage": null,
-      "description": "Efficient, Evidence-based, Opinionated vibe-coding pipeline for CC / Codex / OpenCode / Antigravity / Pi",
+      "description": "Efficient, Evidence-based vibe-coding pipeline for CC / Codex / OpenCode / Antigravity / Pi",
       "language": "JavaScript",
       "stars": 24,
       "forks": 1,
-      "openIssues": 2,
+      "openIssues": 0,
       "license": "MIT",
       "topics": [
         "antigravity",
@@ -1269,7 +1269,7 @@
         "vibecoding"
       ],
       "archived": false,
-      "pushedAt": "2026-12-12T00:11:46Z",
+      "pushedAt": "2026-12-15T13:34:10Z",
       "createdAt": "2026-04-21T15:17:02Z"
     },
     {
@@ -1560,7 +1560,7 @@
       "language": "Go",
       "stars": 11,
       "forks": 5,
-      "openIssues": 94,
+      "openIssues": 101,
       "license": "Apache-2.0",
       "topics": [
         "linux",
@@ -1578,7 +1578,7 @@
         "system-programming-control-systems"
       ],
       "archived": false,
-      "pushedAt": "2026-12-13T18:12:05Z",
+      "pushedAt": "2026-12-15T06:20:26Z",
       "createdAt": "2026-07-09T15:14:16Z"
     },
     {
@@ -1937,7 +1937,7 @@
       "license": "Apache-2.0",
       "topics": [],
       "archived": false,
-      "pushedAt": "2026-12-12T17:06:56Z",
+      "pushedAt": "2026-12-15T08:10:28Z",
       "createdAt": "2025-11-22T11:52:35Z"
     },
     {
@@ -2241,14 +2241,14 @@
     {
       "name": "IndopenSource/awesome-indonesia",
       "url": "https://github.com/IndopenSource/awesome-indonesia",
-      "syncedAt": "2026-12-14T08:30:51.215Z"
+      "syncedAt": "2026-12-15T14:35:08.093Z"
     },
     {
       "name": "GitHub API",
       "url": "https://docs.github.com/en/rest/repos/repos#get-a-repository",
-      "syncedAt": "2026-12-14T08:30:51.215Z"
+      "syncedAt": "2026-12-15T14:35:08.093Z"
     }
   ],
-  "syncedAt": "2026-12-14T08:30:51.215Z",
+  "syncedAt": "2026-12-15T14:35:08.093Z",
   "count": 82
 }
