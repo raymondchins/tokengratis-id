@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T14:35:00.449Z",
+  "generatedAt": "2026-12-16T08:53:46.972Z",
   "outcome": "ok-with-warnings",
   "sources": {
     "mnfst/awesome-free-llm-apis": {
@@ -87,12 +87,12 @@
         "field": "context",
         "rule": "context-shape",
         "count": 1,
-        "total": 284,
-        "ratio": 0.0035211267605633804,
+        "total": 285,
+        "ratio": 0.0035087719298245615,
         "samples": [
           "448"
         ],
-        "message": "Field \"context\": 1/284 (0%) nilai TIDAK berbentuk context window yang wajar (contoh valid: \"128K\", \"1M\", \"8192\"). Sample: 448. Ini pola PERSIS INCIDENT 2026-07-25 (kolom \"Score\" freellm.net kebaca sebagai context — nilai 40-81 telanjang tanpa unit K/M). Cek mapping header kolom di adapter sumber \"merged\" sebelum percaya angka ini."
+        "message": "Field \"context\": 1/285 (0%) nilai TIDAK berbentuk context window yang wajar (contoh valid: \"128K\", \"1M\", \"8192\"). Sample: 448. Ini pola PERSIS INCIDENT 2026-07-25 (kolom \"Score\" freellm.net kebaca sebagai context — nilai 40-81 telanjang tanpa unit K/M). Cek mapping header kolom di adapter sumber \"merged\" sebelum percaya angka ini."
       },
       {
         "severity": "warn",
@@ -120,53 +120,43 @@
     "stats": {
       "prevProviders": 27,
       "nextProviders": 27,
-      "prevModels": 301,
+      "prevModels": 303,
       "nextModels": 303,
-      "totalDropPct": -0.6644518272425249,
+      "totalDropPct": 0,
       "disappeared": [],
       "shrunk": [],
       "churned": [],
       "fieldChurn": {
         "model": {
           "context": {
-            "eligible": 282,
+            "eligible": 283,
             "changed": 0,
             "ratioPct": 0,
             "examples": []
           },
           "maxOutput": {
-            "eligible": 125,
-            "changed": 0,
-            "ratioPct": 0,
-            "examples": []
+            "eligible": 126,
+            "changed": 1,
+            "ratioPct": 0.7936507936507936,
+            "examples": [
+              {
+                "label": "cloudflare-workers-ai/cf-deepseek-ai-deepseek-v4-1-flash-1017",
+                "from": "1M",
+                "to": "384K"
+              }
+            ]
           },
           "modality": {
-            "eligible": 245,
+            "eligible": 246,
             "changed": 0,
             "ratioPct": 0,
             "examples": []
           },
           "rateLimit": {
-            "eligible": 185,
-            "changed": 3,
-            "ratioPct": 1.6216216216216217,
-            "examples": [
-              {
-                "label": "groq/openai/gpt-oss-120b",
-                "from": "30 RPM, 1,000 RPD, 8,000 TPM, 200,000 TPD",
-                "to": "10 RPM, 100 RPD, 8,000 TPM, 200,000 TPD"
-              },
-              {
-                "label": "groq/openai/gpt-oss-20b",
-                "from": "30 RPM, 1,000 RPD, 8,000 TPM, 200,000 TPD",
-                "to": "10 RPM, 100 RPD, 8,000 TPM, 200,000 TPD"
-              },
-              {
-                "label": "groq/qwen/qwen3.8-27b",
-                "from": "30 RPM, 1,000 RPD, 8,000 TPM, 200,000 TPD",
-                "to": "10 RPM, 100 RPD, 8,000 TPM, 200,000 TPD"
-              }
-            ]
+            "eligible": 186,
+            "changed": 0,
+            "ratioPct": 0,
+            "examples": []
           }
         },
         "provider": {
@@ -252,12 +242,12 @@
       "field": "context",
       "rule": "context-shape",
       "count": 1,
-      "total": 284,
-      "ratio": 0.0035211267605633804,
+      "total": 285,
+      "ratio": 0.0035087719298245615,
       "samples": [
         "448"
       ],
-      "message": "Field \"context\": 1/284 (0%) nilai TIDAK berbentuk context window yang wajar (contoh valid: \"128K\", \"1M\", \"8192\"). Sample: 448. Ini pola PERSIS INCIDENT 2026-07-25 (kolom \"Score\" freellm.net kebaca sebagai context — nilai 40-81 telanjang tanpa unit K/M). Cek mapping header kolom di adapter sumber \"merged\" sebelum percaya angka ini."
+      "message": "Field \"context\": 1/285 (0%) nilai TIDAK berbentuk context window yang wajar (contoh valid: \"128K\", \"1M\", \"8192\"). Sample: 448. Ini pola PERSIS INCIDENT 2026-07-25 (kolom \"Score\" freellm.net kebaca sebagai context — nilai 40-81 telanjang tanpa unit K/M). Cek mapping header kolom di adapter sumber \"merged\" sebelum percaya angka ini."
     },
     {
       "severity": "warn",

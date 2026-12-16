@@ -73,15 +73,15 @@
       {
         "name": "freellm.net",
         "url": "https://freellm.net",
-        "syncedAt": "2026-12-15T14:35:00.918Z"
+        "syncedAt": "2026-12-16T08:53:47.171Z"
       },
       {
         "name": "models.dev",
         "url": "https://models.dev",
-        "syncedAt": "2026-12-15T14:35:00.951Z"
+        "syncedAt": "2026-12-16T08:53:47.192Z"
       }
     ],
-    "syncedAt": "2026-12-15T14:35:00.918Z",
+    "syncedAt": "2026-12-16T08:53:47.171Z",
     "sourceUpdatedAt": null
   },
   {
@@ -140,15 +140,15 @@
       {
         "name": "mnfst/awesome-free-llm-apis",
         "url": "https://github.com/mnfst/awesome-free-llm-apis",
-        "syncedAt": "2026-12-15T14:35:00.578Z"
+        "syncedAt": "2026-12-16T08:53:47.141Z"
       },
       {
         "name": "freellm.net",
         "url": "https://freellm.net",
-        "syncedAt": "2026-12-15T14:35:00.918Z"
+        "syncedAt": "2026-12-16T08:53:47.171Z"
       }
     ],
-    "syncedAt": "2026-12-15T14:35:00.918Z",
+    "syncedAt": "2026-12-16T08:53:47.171Z",
     "sourceUpdatedAt": "2026-11-15"
   },
   {
@@ -208,10 +208,10 @@
       {
         "name": "mnfst/awesome-free-llm-apis",
         "url": "https://github.com/mnfst/awesome-free-llm-apis",
-        "syncedAt": "2026-12-15T14:35:00.578Z"
+        "syncedAt": "2026-12-16T08:53:47.141Z"
       }
     ],
-    "syncedAt": "2026-12-15T14:35:00.578Z",
+    "syncedAt": "2026-12-16T08:53:47.141Z",
     "sourceUpdatedAt": "2026-11-15"
   },
   {
@@ -253,10 +253,10 @@
       {
         "name": "freellm.net",
         "url": "https://freellm.net",
-        "syncedAt": "2026-12-15T14:35:00.918Z"
+        "syncedAt": "2026-12-16T08:53:47.171Z"
       }
     ],
-    "syncedAt": "2026-12-15T14:35:00.918Z",
+    "syncedAt": "2026-12-16T08:53:47.171Z",
     "sourceUpdatedAt": null
   },
   {
@@ -289,8 +289,8 @@
       {
         "id": "nemotron-3-5-lightning",
         "name": "Nemotron 3.5 Lightning",
-        "context": null,
-        "maxOutput": null,
+        "context": "256K",
+        "maxOutput": "256K",
         "modality": "text",
         "rateLimit": null
       }
@@ -299,10 +299,15 @@
       {
         "name": "freellm.net",
         "url": "https://freellm.net",
-        "syncedAt": "2026-12-15T14:35:00.918Z"
+        "syncedAt": "2026-12-16T08:53:47.171Z"
+      },
+      {
+        "name": "models.dev",
+        "url": "https://models.dev",
+        "syncedAt": "2026-12-16T08:53:47.192Z"
       }
     ],
-    "syncedAt": "2026-12-15T14:35:00.918Z",
+    "syncedAt": "2026-12-16T08:53:47.171Z",
     "sourceUpdatedAt": null
   },
   {
@@ -426,7 +431,7 @@
         "id": "cf-deepseek-ai-deepseek-v4-1-flash-1017",
         "name": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
         "context": "8K",
-        "maxOutput": "1M",
+        "maxOutput": "384K",
         "modality": null,
         "rateLimit": null
       },
@@ -523,20 +528,20 @@
       {
         "name": "mnfst/awesome-free-llm-apis",
         "url": "https://github.com/mnfst/awesome-free-llm-apis",
-        "syncedAt": "2026-12-15T14:35:00.578Z"
+        "syncedAt": "2026-12-16T08:53:47.141Z"
       },
       {
         "name": "freellm.net",
         "url": "https://freellm.net",
-        "syncedAt": "2026-12-15T14:35:00.918Z"
+        "syncedAt": "2026-12-16T08:53:47.171Z"
       },
       {
         "name": "models.dev",
         "url": "https://models.dev",
-        "syncedAt": "2026-12-15T14:35:00.951Z"
+        "syncedAt": "2026-12-16T08:53:47.192Z"
       }
     ],
-    "syncedAt": "2026-12-15T14:35:00.918Z",
+    "syncedAt": "2026-12-16T08:53:47.171Z",
     "sourceUpdatedAt": "2026-11-15"
   },
   {
@@ -644,15 +649,15 @@
       {
         "name": "mnfst/awesome-free-llm-apis",
         "url": "https://github.com/mnfst/awesome-free-llm-apis",
-        "syncedAt": "2026-12-15T14:35:00.578Z"
+        "syncedAt": "2026-12-16T08:53:47.141Z"
       },
       {
         "name": "freellm.net",
         "url": "https://freellm.net",
-        "syncedAt": "2026-12-15T14:35:00.918Z"
+        "syncedAt": "2026-12-16T08:53:47.171Z"
       }
     ],
-    "syncedAt": "2026-12-15T14:35:00.918Z",
+    "syncedAt": "2026-12-16T08:53:47.171Z",
     "sourceUpdatedAt": "2026-11-15"
   },
   {
@@ -694,10 +699,10 @@
       {
         "name": "freellm.net",
         "url": "https://freellm.net",
-        "syncedAt": "2026-12-15T14:35:00.918Z"
+        "syncedAt": "2026-12-16T08:53:47.171Z"
       }
     ],
-    "syncedAt": "2026-12-15T14:35:00.918Z",
+    "syncedAt": "2026-12-16T08:53:47.171Z",
     "sourceUpdatedAt": null
   },
   {
@@ -757,20 +762,20 @@
       {
         "name": "mnfst/awesome-free-llm-apis",
         "url": "https://github.com/mnfst/awesome-free-llm-apis",
-        "syncedAt": "2026-12-15T14:35:00.578Z"
+        "syncedAt": "2026-12-16T08:53:47.141Z"
       },
       {
         "name": "freellm.net",
         "url": "https://freellm.net",
-        "syncedAt": "2026-12-15T14:35:00.918Z"
+        "syncedAt": "2026-12-16T08:53:47.171Z"
       },
       {
         "name": "models.dev",
         "url": "https://models.dev",
-        "syncedAt": "2026-12-15T14:35:00.951Z"
+        "syncedAt": "2026-12-16T08:53:47.192Z"
       }
     ],
-    "syncedAt": "2026-12-15T14:35:00.918Z",
+    "syncedAt": "2026-12-16T08:53:47.171Z",
     "sourceUpdatedAt": "2026-11-15"
   },
   {
@@ -914,20 +919,20 @@
       {
         "name": "mnfst/awesome-free-llm-apis",
         "url": "https://github.com/mnfst/awesome-free-llm-apis",
-        "syncedAt": "2026-12-15T14:35:00.578Z"
+        "syncedAt": "2026-12-16T08:53:47.141Z"
       },
       {
         "name": "freellm.net",
         "url": "https://freellm.net",
-        "syncedAt": "2026-12-15T14:35:00.918Z"
+        "syncedAt": "2026-12-16T08:53:47.171Z"
       },
       {
         "name": "models.dev",
         "url": "https://models.dev",
-        "syncedAt": "2026-12-15T14:35:00.951Z"
+        "syncedAt": "2026-12-16T08:53:47.192Z"
       }
     ],
-    "syncedAt": "2026-12-15T14:35:00.918Z",
+    "syncedAt": "2026-12-16T08:53:47.171Z",
     "sourceUpdatedAt": "2026-11-15"
   },
   {
@@ -1027,20 +1032,20 @@
       {
         "name": "mnfst/awesome-free-llm-apis",
         "url": "https://github.com/mnfst/awesome-free-llm-apis",
-        "syncedAt": "2026-12-15T14:35:00.578Z"
+        "syncedAt": "2026-12-16T08:53:47.141Z"
       },
       {
         "name": "freellm.net",
         "url": "https://freellm.net",
-        "syncedAt": "2026-12-15T14:35:00.918Z"
+        "syncedAt": "2026-12-16T08:53:47.171Z"
       },
       {
         "name": "models.dev",
         "url": "https://models.dev",
-        "syncedAt": "2026-12-15T14:35:00.951Z"
+        "syncedAt": "2026-12-16T08:53:47.192Z"
       }
     ],
-    "syncedAt": "2026-12-15T14:35:00.918Z",
+    "syncedAt": "2026-12-16T08:53:47.171Z",
     "sourceUpdatedAt": "2026-11-15"
   },
   {
@@ -1084,10 +1089,10 @@
       {
         "name": "mnfst/awesome-free-llm-apis",
         "url": "https://github.com/mnfst/awesome-free-llm-apis",
-        "syncedAt": "2026-12-15T14:35:00.578Z"
+        "syncedAt": "2026-12-16T08:53:47.141Z"
       }
     ],
-    "syncedAt": "2026-12-15T14:35:00.578Z",
+    "syncedAt": "2026-12-16T08:53:47.141Z",
     "sourceUpdatedAt": "2026-11-15"
   },
   {
@@ -1252,20 +1257,20 @@
       {
         "name": "mnfst/awesome-free-llm-apis",
         "url": "https://github.com/mnfst/awesome-free-llm-apis",
-        "syncedAt": "2026-12-15T14:35:00.578Z"
+        "syncedAt": "2026-12-16T08:53:47.141Z"
       },
       {
         "name": "freellm.net",
         "url": "https://freellm.net",
-        "syncedAt": "2026-12-15T14:35:00.918Z"
+        "syncedAt": "2026-12-16T08:53:47.171Z"
       },
       {
         "name": "models.dev",
         "url": "https://models.dev",
-        "syncedAt": "2026-12-15T14:35:00.951Z"
+        "syncedAt": "2026-12-16T08:53:47.192Z"
       }
     ],
-    "syncedAt": "2026-12-15T14:35:00.918Z",
+    "syncedAt": "2026-12-16T08:53:47.171Z",
     "sourceUpdatedAt": "2026-11-15"
   },
   {
@@ -1382,20 +1387,20 @@
       {
         "name": "mnfst/awesome-free-llm-apis",
         "url": "https://github.com/mnfst/awesome-free-llm-apis",
-        "syncedAt": "2026-12-15T14:35:00.578Z"
+        "syncedAt": "2026-12-16T08:53:47.141Z"
       },
       {
         "name": "freellm.net",
         "url": "https://freellm.net",
-        "syncedAt": "2026-12-15T14:35:00.918Z"
+        "syncedAt": "2026-12-16T08:53:47.171Z"
       },
       {
         "name": "models.dev",
         "url": "https://models.dev",
-        "syncedAt": "2026-12-15T14:35:00.951Z"
+        "syncedAt": "2026-12-16T08:53:47.192Z"
       }
     ],
-    "syncedAt": "2026-12-15T14:35:00.918Z",
+    "syncedAt": "2026-12-16T08:53:47.171Z",
     "sourceUpdatedAt": "2026-11-15"
   },
   {
@@ -1446,7 +1451,7 @@
         "id": "mistral-large-3",
         "name": "Mistral Large 3",
         "context": "256K",
-        "maxOutput": "256K",
+        "maxOutput": null,
         "modality": "text + pdf",
         "rateLimit": "~1 RPS, 500K TPM"
       },
@@ -1503,15 +1508,15 @@
       {
         "name": "freellm.net",
         "url": "https://freellm.net",
-        "syncedAt": "2026-12-15T14:35:00.918Z"
+        "syncedAt": "2026-12-16T08:53:47.171Z"
       },
       {
         "name": "models.dev",
         "url": "https://models.dev",
-        "syncedAt": "2026-12-15T14:35:00.951Z"
+        "syncedAt": "2026-12-16T08:53:47.192Z"
       }
     ],
-    "syncedAt": "2026-12-15T14:35:00.918Z",
+    "syncedAt": "2026-12-16T08:53:47.171Z",
     "sourceUpdatedAt": null
   },
   {
@@ -1811,20 +1816,20 @@
       {
         "name": "mnfst/awesome-free-llm-apis",
         "url": "https://github.com/mnfst/awesome-free-llm-apis",
-        "syncedAt": "2026-12-15T14:35:00.578Z"
+        "syncedAt": "2026-12-16T08:53:47.141Z"
       },
       {
         "name": "freellm.net",
         "url": "https://freellm.net",
-        "syncedAt": "2026-12-15T14:35:00.918Z"
+        "syncedAt": "2026-12-16T08:53:47.171Z"
       },
       {
         "name": "models.dev",
         "url": "https://models.dev",
-        "syncedAt": "2026-12-15T14:35:00.951Z"
+        "syncedAt": "2026-12-16T08:53:47.192Z"
       }
     ],
-    "syncedAt": "2026-12-15T14:35:00.918Z",
+    "syncedAt": "2026-12-16T08:53:47.171Z",
     "sourceUpdatedAt": "2026-11-15"
   },
   {
@@ -2529,20 +2534,20 @@
       {
         "name": "mnfst/awesome-free-llm-apis",
         "url": "https://github.com/mnfst/awesome-free-llm-apis",
-        "syncedAt": "2026-12-15T14:35:00.578Z"
+        "syncedAt": "2026-12-16T08:53:47.141Z"
       },
       {
         "name": "freellm.net",
         "url": "https://freellm.net",
-        "syncedAt": "2026-12-15T14:35:00.918Z"
+        "syncedAt": "2026-12-16T08:53:47.171Z"
       },
       {
         "name": "models.dev",
         "url": "https://models.dev",
-        "syncedAt": "2026-12-15T14:35:00.951Z"
+        "syncedAt": "2026-12-16T08:53:47.192Z"
       }
     ],
-    "syncedAt": "2026-12-15T14:35:00.918Z",
+    "syncedAt": "2026-12-16T08:53:47.171Z",
     "sourceUpdatedAt": "2026-11-15"
   },
   {
@@ -2586,10 +2591,10 @@
       {
         "name": "freellm.net",
         "url": "https://freellm.net",
-        "syncedAt": "2026-12-15T14:35:00.918Z"
+        "syncedAt": "2026-12-16T08:53:47.171Z"
       }
     ],
-    "syncedAt": "2026-12-15T14:35:00.918Z",
+    "syncedAt": "2026-12-16T08:53:47.171Z",
     "sourceUpdatedAt": null
   },
   {
@@ -2776,15 +2781,15 @@
       {
         "name": "freellm.net",
         "url": "https://freellm.net",
-        "syncedAt": "2026-12-15T14:35:00.918Z"
+        "syncedAt": "2026-12-16T08:53:47.171Z"
       },
       {
         "name": "models.dev",
         "url": "https://models.dev",
-        "syncedAt": "2026-12-15T14:35:00.951Z"
+        "syncedAt": "2026-12-16T08:53:47.192Z"
       }
     ],
-    "syncedAt": "2026-12-15T14:35:00.918Z",
+    "syncedAt": "2026-12-16T08:53:47.171Z",
     "sourceUpdatedAt": null
   },
   {
@@ -2811,14 +2816,6 @@
     "freeLimit": "17 model free",
     "moreModels": null,
     "models": [
-      {
-        "id": "meta/muse-ember-1.1:free",
-        "name": "Meta: Muse Ember 1.1 (free)",
-        "context": "1.049M",
-        "maxOutput": "524K",
-        "modality": "Text + Vision + Audio + Video",
-        "rateLimit": "200 req/day (free tier)"
-      },
       {
         "id": "z-ai/glm-5.3:free",
         "name": "Z.ai: GLM 5.3 (free)",
@@ -2914,26 +2911,34 @@
         "maxOutput": "66K",
         "modality": "Text + Vision + Audio + Video",
         "rateLimit": "20 RPM, 50 RPD"
+      },
+      {
+        "id": "scaledown/toolcall-fast:free",
+        "name": "ScaleDown: Toolcall Fast (free)",
+        "context": "100K",
+        "maxOutput": "90K",
+        "modality": "Text",
+        "rateLimit": null
       }
     ],
     "sources": [
       {
         "name": "openrouter.ai/api/v1/models",
         "url": "https://openrouter.ai/api/v1/models",
-        "syncedAt": "2026-12-15T14:35:00.569Z"
+        "syncedAt": "2026-12-16T08:53:47.103Z"
       },
       {
         "name": "mnfst/awesome-free-llm-apis",
         "url": "https://github.com/mnfst/awesome-free-llm-apis",
-        "syncedAt": "2026-12-15T14:35:00.578Z"
+        "syncedAt": "2026-12-16T08:53:47.141Z"
       },
       {
         "name": "freellm.net",
         "url": "https://freellm.net",
-        "syncedAt": "2026-12-15T14:35:00.918Z"
+        "syncedAt": "2026-12-16T08:53:47.171Z"
       }
     ],
-    "syncedAt": "2026-12-15T14:35:00.918Z",
+    "syncedAt": "2026-12-16T08:53:47.171Z",
     "sourceUpdatedAt": "2026-11-15"
   },
   {
@@ -3033,15 +3038,15 @@
       {
         "name": "mnfst/awesome-free-llm-apis",
         "url": "https://github.com/mnfst/awesome-free-llm-apis",
-        "syncedAt": "2026-12-15T14:35:00.578Z"
+        "syncedAt": "2026-12-16T08:53:47.141Z"
       },
       {
         "name": "freellm.net",
         "url": "https://freellm.net",
-        "syncedAt": "2026-12-15T14:35:00.918Z"
+        "syncedAt": "2026-12-16T08:53:47.171Z"
       }
     ],
-    "syncedAt": "2026-12-15T14:35:00.918Z",
+    "syncedAt": "2026-12-16T08:53:47.171Z",
     "sourceUpdatedAt": "2026-11-15"
   },
   {
@@ -3091,15 +3096,15 @@
       {
         "name": "freellm.net",
         "url": "https://freellm.net",
-        "syncedAt": "2026-12-15T14:35:00.918Z"
+        "syncedAt": "2026-12-16T08:53:47.171Z"
       },
       {
         "name": "models.dev",
         "url": "https://models.dev",
-        "syncedAt": "2026-12-15T14:35:00.951Z"
+        "syncedAt": "2026-12-16T08:53:47.192Z"
       }
     ],
-    "syncedAt": "2026-12-15T14:35:00.918Z",
+    "syncedAt": "2026-12-16T08:53:47.171Z",
     "sourceUpdatedAt": null
   },
   {
@@ -3167,10 +3172,10 @@
       {
         "name": "mnfst/awesome-free-llm-apis",
         "url": "https://github.com/mnfst/awesome-free-llm-apis",
-        "syncedAt": "2026-12-15T14:35:00.578Z"
+        "syncedAt": "2026-12-16T08:53:47.141Z"
       }
     ],
-    "syncedAt": "2026-12-15T14:35:00.578Z",
+    "syncedAt": "2026-12-16T08:53:47.141Z",
     "sourceUpdatedAt": "2026-11-15"
   },
   {
@@ -3213,15 +3218,15 @@
       {
         "name": "mnfst/awesome-free-llm-apis",
         "url": "https://github.com/mnfst/awesome-free-llm-apis",
-        "syncedAt": "2026-12-15T14:35:00.578Z"
+        "syncedAt": "2026-12-16T08:53:47.141Z"
       },
       {
         "name": "freellm.net",
         "url": "https://freellm.net",
-        "syncedAt": "2026-12-15T14:35:00.918Z"
+        "syncedAt": "2026-12-16T08:53:47.171Z"
       }
     ],
-    "syncedAt": "2026-12-15T14:35:00.918Z",
+    "syncedAt": "2026-12-16T08:53:47.171Z",
     "sourceUpdatedAt": "2026-11-15"
   },
   {
@@ -3281,10 +3286,10 @@
       {
         "name": "mnfst/awesome-free-llm-apis",
         "url": "https://github.com/mnfst/awesome-free-llm-apis",
-        "syncedAt": "2026-12-15T14:35:00.578Z"
+        "syncedAt": "2026-12-16T08:53:47.141Z"
       }
     ],
-    "syncedAt": "2026-12-15T14:35:00.578Z",
+    "syncedAt": "2026-12-16T08:53:47.141Z",
     "sourceUpdatedAt": "2026-11-15"
   },
   {
@@ -3326,10 +3331,10 @@
       {
         "name": "freellm.net",
         "url": "https://freellm.net",
-        "syncedAt": "2026-12-15T14:35:00.918Z"
+        "syncedAt": "2026-12-16T08:53:47.171Z"
       }
     ],
-    "syncedAt": "2026-12-15T14:35:00.918Z",
+    "syncedAt": "2026-12-16T08:53:47.171Z",
     "sourceUpdatedAt": null
   },
   {
@@ -3388,15 +3393,15 @@
       {
         "name": "mnfst/awesome-free-llm-apis",
         "url": "https://github.com/mnfst/awesome-free-llm-apis",
-        "syncedAt": "2026-12-15T14:35:00.578Z"
+        "syncedAt": "2026-12-16T08:53:47.141Z"
       },
       {
         "name": "freellm.net",
         "url": "https://freellm.net",
-        "syncedAt": "2026-12-15T14:35:00.918Z"
+        "syncedAt": "2026-12-16T08:53:47.171Z"
       }
     ],
-    "syncedAt": "2026-12-15T14:35:00.918Z",
+    "syncedAt": "2026-12-16T08:53:47.171Z",
     "sourceUpdatedAt": "2026-11-15"
   }
 ]

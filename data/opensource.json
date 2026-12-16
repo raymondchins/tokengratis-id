@@ -11,7 +11,7 @@
       "homepage": "https://antislop.ai.id",
       "description": "Rules for an AI coding agent to filter out generic AI-generated UI designs, text, and code.",
       "language": "Python",
-      "stars": 11461,
+      "stars": 11502,
       "forks": 759,
       "openIssues": 6,
       "license": "MIT",
@@ -42,8 +42,8 @@
       "homepage": "https://uaparser.dev/",
       "description": "UAParser.js: The Essential Web Development Tool for User-Agent Detection. Detect Browsers, OS, Devices, Bots, Apps, AI Crawlers, and more. Run in Browser or Node",
       "language": "JavaScript",
-      "stars": 10220,
-      "forks": 1219,
+      "stars": 10219,
+      "forks": 1217,
       "openIssues": 16,
       "license": "AGPL-3.0",
       "topics": [
@@ -129,7 +129,7 @@
       "language": "PHP",
       "stars": 1243,
       "forks": 1199,
-      "openIssues": 347,
+      "openIssues": 346,
       "license": null,
       "topics": [
         "opensid",
@@ -150,7 +150,7 @@
       "homepage": "https://bridgeplay.dev",
       "description": "Free fork of NotProton: Windows Steam games in Mac Steam, on CodeWeavers' Wine and Apple's Game Porting Toolkit",
       "language": "Scala",
-      "stars": 1157,
+      "stars": 1158,
       "forks": 169,
       "openIssues": 49,
       "license": "GPL-3.0",
@@ -171,7 +171,7 @@
         "winecx"
       ],
       "archived": false,
-      "pushedAt": "2026-12-15T13:30:59Z",
+      "pushedAt": "2026-12-16T08:30:02Z",
       "createdAt": "2026-10-20T03:13:58Z"
     },
     {
@@ -185,8 +185,8 @@
       "homepage": null,
       "description": "Windows desktop app that turns long-form YouTube videos into 9:16 short-form clips — AI highlight detection, face-tracking portrait reframe, and word-by-word captions.",
       "language": "TypeScript",
-      "stars": 1135,
-      "forks": 319,
+      "stars": 1138,
+      "forks": 321,
       "openIssues": 0,
       "license": "MIT",
       "topics": [
@@ -223,9 +223,9 @@
       "homepage": "https://ahmadrosid.github.io/nakama",
       "description": "The AI workspace where teams share agents, skills and automations that the whole company builds on.",
       "language": "TypeScript",
-      "stars": 884,
-      "forks": 158,
-      "openIssues": 54,
+      "stars": 887,
+      "forks": 160,
+      "openIssues": 49,
       "license": "MIT",
       "topics": [
         "agents",
@@ -235,7 +235,7 @@
         "openai"
       ],
       "archived": false,
-      "pushedAt": "2026-12-15T14:32:05Z",
+      "pushedAt": "2026-12-16T08:05:05Z",
       "createdAt": "2026-05-23T06:02:30Z"
     },
     {
@@ -270,8 +270,8 @@
       "description": "Troupe any Agents in one UI for Claude, ChatGPT, Antigravity and 30+ more",
       "language": "Rust",
       "stars": 421,
-      "forks": 77,
-      "openIssues": 111,
+      "forks": 78,
+      "openIssues": 135,
       "license": "MIT",
       "topics": [
         "cross-platform",
@@ -289,7 +289,7 @@
         "workspace-manager"
       ],
       "archived": false,
-      "pushedAt": "2026-12-15T13:54:44Z",
+      "pushedAt": "2026-12-16T08:46:13Z",
       "createdAt": "2026-01-13T04:36:02Z"
     },
     {
@@ -361,7 +361,7 @@
       "language": "Rust",
       "stars": 383,
       "forks": 37,
-      "openIssues": 9,
+      "openIssues": 11,
       "license": "Apache-2.0",
       "topics": [
         "agentic-ai",
@@ -386,7 +386,7 @@
         "token-optimization"
       ],
       "archived": false,
-      "pushedAt": "2026-12-15T14:10:25Z",
+      "pushedAt": "2026-12-16T06:41:49Z",
       "createdAt": "2026-03-15T03:38:04Z"
     },
     {
@@ -401,8 +401,8 @@
       "description": "Long-term memory for AI agents (MCP). One Rust binary, offline, 98.2% recall@5 on LongMemEval-S. Works with Claude Code, Cursor, Codex. Self-host free or use Uteke Cloud.",
       "language": "Rust",
       "stars": 336,
-      "forks": 33,
-      "openIssues": 16,
+      "forks": 34,
+      "openIssues": 17,
       "license": "Apache-2.0",
       "topics": [
         "agent-memory",
@@ -427,7 +427,7 @@
         "vector-database"
       ],
       "archived": false,
-      "pushedAt": "2026-12-15T11:25:24Z",
+      "pushedAt": "2026-12-15T18:53:36Z",
       "createdAt": "2026-05-29T00:27:31Z"
     },
     {
@@ -441,7 +441,7 @@
       "homepage": "https://www.erdbuilderpro.com",
       "description": "ERD Builder Pro is a database design and documentation tool for developers. Build ERDs, flowcharts, notes, and drawings — all in one workspace",
       "language": "TypeScript",
-      "stars": 208,
+      "stars": 209,
       "forks": 41,
       "openIssues": 13,
       "license": null,
@@ -459,7 +459,7 @@
         "tiptap-editor"
       ],
       "archived": false,
-      "pushedAt": "2026-12-15T14:19:29Z",
+      "pushedAt": "2026-12-16T08:07:48Z",
       "createdAt": "2026-03-30T00:18:38Z"
     },
     {
@@ -628,7 +628,7 @@
       "homepage": null,
       "description": "Free, Open Source, Offline Point of Sales Apps",
       "language": "TypeScript",
-      "stars": 145,
+      "stars": 146,
       "forks": 77,
       "openIssues": 12,
       "license": "MIT",
@@ -668,7 +668,7 @@
       "homepage": "https://svelte-audio-ui.vercel.app/",
       "description": "A set of accessible and composable Audio UI components.",
       "language": "Svelte",
-      "stars": 112,
+      "stars": 113,
       "forks": 4,
       "openIssues": 16,
       "license": "MIT",
@@ -721,7 +721,7 @@
         "web-terminal"
       ],
       "archived": false,
-      "pushedAt": "2026-12-15T14:03:48Z",
+      "pushedAt": "2026-12-16T07:49:12Z",
       "createdAt": "2026-05-29T17:44:06Z"
     },
     {
@@ -797,7 +797,7 @@
       "license": "MIT",
       "topics": [],
       "archived": false,
-      "pushedAt": "2026-12-12T11:59:55Z",
+      "pushedAt": "2026-12-16T08:49:39Z",
       "createdAt": "2026-06-09T15:06:10Z"
     },
     {
@@ -843,8 +843,37 @@
         "ruby"
       ],
       "archived": false,
-      "pushedAt": "2026-12-15T14:22:00Z",
+      "pushedAt": "2026-12-16T07:22:05Z",
       "createdAt": "2026-05-23T01:58:17Z"
+    },
+    {
+      "slug": "ardli-firman/sha-print",
+      "fullName": "ardli-firman/sha-print",
+      "name": "sha-print",
+      "owner": "ardli-firman",
+      "ownerUrl": "https://github.com/ardli-firman",
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/48121202?v=4",
+      "url": "https://github.com/ardli-firman/sha-print",
+      "homepage": "https://sha-print.pages.dev",
+      "description": "The Simplest & Most Reliable LAN / Cross-VLAN Virtual Printer Sharing Solution for Windows",
+      "language": "Rust",
+      "stars": 55,
+      "forks": 19,
+      "openIssues": 0,
+      "license": null,
+      "topics": [
+        "android",
+        "desktop-app",
+        "linux",
+        "linux-desktop",
+        "printer",
+        "sharing",
+        "sharing-printer",
+        "windows"
+      ],
+      "archived": false,
+      "pushedAt": "2026-11-20T22:20:13Z",
+      "createdAt": "2026-05-23T05:37:35Z"
     },
     {
       "slug": "rizukirr/no-vibe",
@@ -876,37 +905,8 @@
         "vibecoding"
       ],
       "archived": false,
-      "pushedAt": "2026-12-08T06:37:27Z",
+      "pushedAt": "2026-12-16T06:25:54Z",
       "createdAt": "2026-04-09T16:08:42Z"
-    },
-    {
-      "slug": "ardli-firman/sha-print",
-      "fullName": "ardli-firman/sha-print",
-      "name": "sha-print",
-      "owner": "ardli-firman",
-      "ownerUrl": "https://github.com/ardli-firman",
-      "ownerAvatar": "https://avatars.githubusercontent.com/u/48121202?v=4",
-      "url": "https://github.com/ardli-firman/sha-print",
-      "homepage": "https://sha-print.pages.dev",
-      "description": "The Simplest & Most Reliable LAN / Cross-VLAN Virtual Printer Sharing Solution for Windows",
-      "language": "Rust",
-      "stars": 54,
-      "forks": 19,
-      "openIssues": 0,
-      "license": null,
-      "topics": [
-        "android",
-        "desktop-app",
-        "linux",
-        "linux-desktop",
-        "printer",
-        "sharing",
-        "sharing-printer",
-        "windows"
-      ],
-      "archived": false,
-      "pushedAt": "2026-11-20T22:20:13Z",
-      "createdAt": "2026-05-23T05:37:35Z"
     },
     {
       "slug": "maziyank/nats",
@@ -1215,7 +1215,7 @@
       "license": "MIT",
       "topics": [],
       "archived": false,
-      "pushedAt": "2026-12-14T08:31:05Z",
+      "pushedAt": "2026-12-15T14:35:22Z",
       "createdAt": "2026-06-01T10:04:41Z"
     },
     {
@@ -1455,8 +1455,8 @@
       "description": "Zero-human full-stack deployment as a bundle of /sc-* Claude Code slash commands — GitHub + Convex (self-hosted & Cloud) + Dokploy + Vercel + Hostinger DNS, source to verified live URL. Node ≥18, no runtime dependencies. 8 skills implemented, 5 stubs.",
       "language": "JavaScript",
       "stars": 13,
-      "forks": 2,
-      "openIssues": 0,
+      "forks": 3,
+      "openIssues": 1,
       "license": "MIT",
       "topics": [
         "ai-agent",
@@ -1548,40 +1548,6 @@
       "createdAt": "2026-05-31T14:34:04Z"
     },
     {
-      "slug": "naeos-foundation/naeos",
-      "fullName": "NAEOS-foundation/naeos",
-      "name": "naeos",
-      "owner": "NAEOS-foundation",
-      "ownerUrl": "https://github.com/NAEOS-foundation",
-      "ownerAvatar": "https://avatars.githubusercontent.com/u/301789713?v=4",
-      "url": "https://github.com/NAEOS-foundation/naeos",
-      "homepage": "https://naeos.dev",
-      "description": "The Enterprise AI Engineering Framework for building production-ready software with AI coding agents.",
-      "language": "Go",
-      "stars": 11,
-      "forks": 5,
-      "openIssues": 101,
-      "license": "Apache-2.0",
-      "topics": [
-        "linux",
-        "linux-kernel",
-        "naeos",
-        "open-source",
-        "open-source-ai",
-        "open-source-intelligence",
-        "open-source-project",
-        "operating-system",
-        "operating-system-kernel",
-        "operating-systems-project",
-        "os-development",
-        "system-programming",
-        "system-programming-control-systems"
-      ],
-      "archived": false,
-      "pushedAt": "2026-12-15T06:20:26Z",
-      "createdAt": "2026-07-09T15:14:16Z"
-    },
-    {
       "slug": "rizukirr/apic",
       "fullName": "rizukirr/apic",
       "name": "apic",
@@ -1606,8 +1572,42 @@
         "rust"
       ],
       "archived": false,
-      "pushedAt": "2026-11-30T12:10:35Z",
+      "pushedAt": "2026-12-16T08:48:13Z",
       "createdAt": "2026-06-04T12:15:07Z"
+    },
+    {
+      "slug": "naeos-foundation/naeos",
+      "fullName": "NAEOS-foundation/naeos",
+      "name": "naeos",
+      "owner": "NAEOS-foundation",
+      "ownerUrl": "https://github.com/NAEOS-foundation",
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/301789713?v=4",
+      "url": "https://github.com/NAEOS-foundation/naeos",
+      "homepage": "https://naeos.dev",
+      "description": "The Enterprise AI Engineering Framework for building production-ready software with AI coding agents.",
+      "language": "Go",
+      "stars": 11,
+      "forks": 6,
+      "openIssues": 102,
+      "license": "Apache-2.0",
+      "topics": [
+        "linux",
+        "linux-kernel",
+        "naeos",
+        "open-source",
+        "open-source-ai",
+        "open-source-intelligence",
+        "open-source-project",
+        "operating-system",
+        "operating-system-kernel",
+        "operating-systems-project",
+        "os-development",
+        "system-programming",
+        "system-programming-control-systems"
+      ],
+      "archived": false,
+      "pushedAt": "2026-12-15T06:20:26Z",
+      "createdAt": "2026-07-09T15:14:16Z"
     },
     {
       "slug": "fajarhide/heimsense",
@@ -1937,7 +1937,7 @@
       "license": "Apache-2.0",
       "topics": [],
       "archived": false,
-      "pushedAt": "2026-12-15T08:10:28Z",
+      "pushedAt": "2026-12-16T07:43:03Z",
       "createdAt": "2025-11-22T11:52:35Z"
     },
     {
@@ -2241,14 +2241,14 @@
     {
       "name": "IndopenSource/awesome-indonesia",
       "url": "https://github.com/IndopenSource/awesome-indonesia",
-      "syncedAt": "2026-12-15T14:35:08.093Z"
+      "syncedAt": "2026-12-16T08:53:54.242Z"
     },
     {
       "name": "GitHub API",
       "url": "https://docs.github.com/en/rest/repos/repos#get-a-repository",
-      "syncedAt": "2026-12-15T14:35:08.093Z"
+      "syncedAt": "2026-12-16T08:53:54.242Z"
     }
   ],
-  "syncedAt": "2026-12-15T14:35:08.093Z",
+  "syncedAt": "2026-12-16T08:53:54.242Z",
   "count": 82
 }
