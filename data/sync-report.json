@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T00:46:38.460Z",
+  "generatedAt": "2026-12-17T22:41:13.993Z",
   "outcome": "ok-with-warnings",
   "sources": {
     "mnfst/awesome-free-llm-apis": {
@@ -120,22 +120,22 @@
     "stats": {
       "prevProviders": 27,
       "nextProviders": 27,
-      "prevModels": 303,
+      "prevModels": 305,
       "nextModels": 305,
-      "totalDropPct": -0.6600660066006601,
+      "totalDropPct": 0,
       "disappeared": [],
       "shrunk": [],
       "churned": [],
       "fieldChurn": {
         "model": {
           "context": {
-            "eligible": 285,
+            "eligible": 287,
             "changed": 0,
             "ratioPct": 0,
             "examples": []
           },
           "maxOutput": {
-            "eligible": 127,
+            "eligible": 128,
             "changed": 0,
             "ratioPct": 0,
             "examples": []
@@ -147,7 +147,7 @@
             "examples": []
           },
           "rateLimit": {
-            "eligible": 186,
+            "eligible": 187,
             "changed": 0,
             "ratioPct": 0,
             "examples": []

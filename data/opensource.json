@@ -11,8 +11,8 @@
       "homepage": "https://antislop.ai.id",
       "description": "Rules for an AI coding agent to filter out generic AI-generated UI designs, text, and code.",
       "language": "Python",
-      "stars": 11534,
-      "forks": 761,
+      "stars": 11582,
+      "forks": 764,
       "openIssues": 6,
       "license": "MIT",
       "topics": [
@@ -42,9 +42,9 @@
       "homepage": "https://uaparser.dev/",
       "description": "UAParser.js: The Essential Web Development Tool for User-Agent Detection. Detect Browsers, OS, Devices, Bots, Apps, AI Crawlers, and more. Run in Browser or Node",
       "language": "JavaScript",
-      "stars": 10219,
+      "stars": 10220,
       "forks": 1218,
-      "openIssues": 16,
+      "openIssues": 17,
       "license": "AGPL-3.0",
       "topics": [
         "ai-detection",
@@ -129,14 +129,14 @@
       "language": "PHP",
       "stars": 1243,
       "forks": 1199,
-      "openIssues": 347,
+      "openIssues": 352,
       "license": null,
       "topics": [
         "opensid",
         "sistem-informasi-desa"
       ],
       "archived": false,
-      "pushedAt": "2026-12-05T21:11:06Z",
+      "pushedAt": "2026-12-17T06:46:10Z",
       "createdAt": "2016-05-21T10:55:38Z"
     },
     {
@@ -150,9 +150,9 @@
       "homepage": "https://bridgeplay.dev",
       "description": "Free fork of NotProton: Windows Steam games in Mac Steam, on CodeWeavers' Wine and Apple's Game Porting Toolkit",
       "language": "Scala",
-      "stars": 1161,
+      "stars": 1166,
       "forks": 169,
-      "openIssues": 44,
+      "openIssues": 47,
       "license": "GPL-3.0",
       "topics": [
         "apple-silicon",
@@ -171,7 +171,7 @@
         "winecx"
       ],
       "archived": false,
-      "pushedAt": "2026-12-17T00:40:14Z",
+      "pushedAt": "2026-12-17T22:25:26Z",
       "createdAt": "2026-10-20T03:13:58Z"
     },
     {
@@ -185,7 +185,7 @@
       "homepage": null,
       "description": "Windows desktop app that turns long-form YouTube videos into 9:16 short-form clips — AI highlight detection, face-tracking portrait reframe, and word-by-word captions.",
       "language": "TypeScript",
-      "stars": 1138,
+      "stars": 1141,
       "forks": 321,
       "openIssues": 1,
       "license": "MIT",
@@ -223,9 +223,9 @@
       "homepage": "https://ahmadrosid.github.io/nakama",
       "description": "The AI workspace where teams share agents, skills and automations that the whole company builds on.",
       "language": "TypeScript",
-      "stars": 888,
-      "forks": 160,
-      "openIssues": 43,
+      "stars": 889,
+      "forks": 161,
+      "openIssues": 54,
       "license": "MIT",
       "topics": [
         "agents",
@@ -235,7 +235,7 @@
         "openai"
       ],
       "archived": false,
-      "pushedAt": "2026-12-17T00:27:57Z",
+      "pushedAt": "2026-12-17T18:13:36Z",
       "createdAt": "2026-05-23T06:02:30Z"
     },
     {
@@ -269,9 +269,9 @@
       "homepage": "https://usetroupe.dev",
       "description": "Troupe any Agents in one UI for Claude, ChatGPT, Antigravity and 30+ more",
       "language": "Rust",
-      "stars": 421,
+      "stars": 422,
       "forks": 78,
-      "openIssues": 153,
+      "openIssues": 144,
       "license": "MIT",
       "topics": [
         "cross-platform",
@@ -289,7 +289,7 @@
         "workspace-manager"
       ],
       "archived": false,
-      "pushedAt": "2026-12-17T00:42:01Z",
+      "pushedAt": "2026-12-17T22:27:18Z",
       "createdAt": "2026-01-13T04:36:02Z"
     },
     {
@@ -330,7 +330,7 @@
       "homepage": "https://adbkit.xyz",
       "description": "All your daily ADB, Fastboot, and scrcpy tools in one native app.",
       "language": "TypeScript",
-      "stars": 388,
+      "stars": 390,
       "forks": 49,
       "openIssues": 2,
       "license": "GPL-3.0",
@@ -361,7 +361,7 @@
       "language": "Rust",
       "stars": 383,
       "forks": 38,
-      "openIssues": 8,
+      "openIssues": 13,
       "license": "Apache-2.0",
       "topics": [
         "agentic-ai",
@@ -386,7 +386,7 @@
         "token-optimization"
       ],
       "archived": false,
-      "pushedAt": "2026-12-16T16:49:38Z",
+      "pushedAt": "2026-12-17T03:13:52Z",
       "createdAt": "2026-03-15T03:38:04Z"
     },
     {
@@ -400,7 +400,7 @@
       "homepage": "https://uteke.app",
       "description": "Long-term memory for AI agents (MCP). One Rust binary, offline, 98.2% recall@5 on LongMemEval-S. Works with Claude Code, Cursor, Codex. Self-host free or use Uteke Cloud.",
       "language": "Rust",
-      "stars": 336,
+      "stars": 339,
       "forks": 34,
       "openIssues": 17,
       "license": "Apache-2.0",
@@ -443,7 +443,7 @@
       "language": "TypeScript",
       "stars": 209,
       "forks": 41,
-      "openIssues": 13,
+      "openIssues": 10,
       "license": null,
       "topics": [
         "coding",
@@ -459,7 +459,7 @@
         "tiptap-editor"
       ],
       "archived": false,
-      "pushedAt": "2026-12-17T00:09:51Z",
+      "pushedAt": "2026-12-17T14:56:13Z",
       "createdAt": "2026-03-30T00:18:38Z"
     },
     {
@@ -696,7 +696,7 @@
       "homepage": "https://manef.dev/mso/demo",
       "description": "Browser-based graphical shell and control plane for a Linux server you own — real terminal, file manager, live metrics and BYOK AI in one mobile-first workspace. Next.js 16 · React 19 · node-pty · Tailwind v4 · shadcn/ui. Public alpha, self-hosted.",
       "language": "TypeScript",
-      "stars": 106,
+      "stars": 107,
       "forks": 17,
       "openIssues": 0,
       "license": null,
@@ -721,7 +721,7 @@
         "web-terminal"
       ],
       "archived": false,
-      "pushedAt": "2026-12-16T22:44:25Z",
+      "pushedAt": "2026-12-17T06:24:53Z",
       "createdAt": "2026-05-29T17:44:06Z"
     },
     {
@@ -833,7 +833,7 @@
       "language": "Ruby",
       "stars": 56,
       "forks": 6,
-      "openIssues": 3,
+      "openIssues": 1,
       "license": "MIT",
       "topics": [
         "agent-orchestration",
@@ -843,7 +843,7 @@
         "ruby"
       ],
       "archived": false,
-      "pushedAt": "2026-12-16T09:42:46Z",
+      "pushedAt": "2026-12-17T06:08:06Z",
       "createdAt": "2026-05-23T01:58:17Z"
     },
     {
@@ -1215,7 +1215,7 @@
       "license": "MIT",
       "topics": [],
       "archived": false,
-      "pushedAt": "2026-12-16T08:54:07Z",
+      "pushedAt": "2026-12-17T00:46:57Z",
       "createdAt": "2026-06-01T10:04:41Z"
     },
     {
@@ -1548,34 +1548,6 @@
       "createdAt": "2026-05-31T14:34:04Z"
     },
     {
-      "slug": "rizukirr/apic",
-      "fullName": "rizukirr/apic",
-      "name": "apic",
-      "owner": "rizukirr",
-      "ownerUrl": "https://github.com/rizukirr",
-      "ownerAvatar": "https://avatars.githubusercontent.com/u/230007457?v=4",
-      "url": "https://github.com/rizukirr/apic",
-      "homepage": "https://rizukirr.github.io/apic-web",
-      "description": "A lightweight, Git-native tool for designing and collaborating on API contracts",
-      "language": "Rust",
-      "stars": 11,
-      "forks": 1,
-      "openIssues": 0,
-      "license": "GPL-3.0",
-      "topics": [
-        "api",
-        "api-contract",
-        "cli-tool",
-        "colaboration",
-        "contracts",
-        "rest-api",
-        "rust"
-      ],
-      "archived": false,
-      "pushedAt": "2026-12-16T12:58:07Z",
-      "createdAt": "2026-06-04T12:15:07Z"
-    },
-    {
       "slug": "naeos-foundation/naeos",
       "fullName": "NAEOS-foundation/naeos",
       "name": "naeos",
@@ -1587,7 +1559,7 @@
       "description": "The Enterprise AI Engineering Framework for building production-ready software with AI coding agents.",
       "language": "Go",
       "stars": 11,
-      "forks": 6,
+      "forks": 5,
       "openIssues": 102,
       "license": "Apache-2.0",
       "topics": [
@@ -1606,8 +1578,36 @@
         "system-programming-control-systems"
       ],
       "archived": false,
-      "pushedAt": "2026-12-15T06:20:26Z",
+      "pushedAt": "2026-12-17T18:23:17Z",
       "createdAt": "2026-07-09T15:14:16Z"
+    },
+    {
+      "slug": "rizukirr/apic",
+      "fullName": "rizukirr/apic",
+      "name": "apic",
+      "owner": "rizukirr",
+      "ownerUrl": "https://github.com/rizukirr",
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/230007457?v=4",
+      "url": "https://github.com/rizukirr/apic",
+      "homepage": "https://rizukirr.github.io/apic-web",
+      "description": "A lightweight, Git-native tool for designing and collaborating on API contracts",
+      "language": "Rust",
+      "stars": 11,
+      "forks": 1,
+      "openIssues": 1,
+      "license": "GPL-3.0",
+      "topics": [
+        "api",
+        "api-contract",
+        "cli-tool",
+        "colaboration",
+        "contracts",
+        "rest-api",
+        "rust"
+      ],
+      "archived": false,
+      "pushedAt": "2026-12-17T10:22:54Z",
+      "createdAt": "2026-06-04T12:15:07Z"
     },
     {
       "slug": "fajarhide/heimsense",
@@ -2241,14 +2241,14 @@
     {
       "name": "IndopenSource/awesome-indonesia",
       "url": "https://github.com/IndopenSource/awesome-indonesia",
-      "syncedAt": "2026-12-17T00:46:45.537Z"
+      "syncedAt": "2026-12-17T22:41:20.485Z"
     },
     {
       "name": "GitHub API",
       "url": "https://docs.github.com/en/rest/repos/repos#get-a-repository",
-      "syncedAt": "2026-12-17T00:46:45.537Z"
+      "syncedAt": "2026-12-17T22:41:20.485Z"
     }
   ],
-  "syncedAt": "2026-12-17T00:46:45.537Z",
+  "syncedAt": "2026-12-17T22:41:20.485Z",
   "count": 82
 }
