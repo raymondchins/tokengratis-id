@@ -11,8 +11,8 @@
       "homepage": "https://antislop.ai.id",
       "description": "Rules for an AI coding agent to filter out generic AI-generated UI designs, text, and code.",
       "language": "Python",
-      "stars": 11502,
-      "forks": 759,
+      "stars": 11534,
+      "forks": 761,
       "openIssues": 6,
       "license": "MIT",
       "topics": [
@@ -43,7 +43,7 @@
       "description": "UAParser.js: The Essential Web Development Tool for User-Agent Detection. Detect Browsers, OS, Devices, Bots, Apps, AI Crawlers, and more. Run in Browser or Node",
       "language": "JavaScript",
       "stars": 10219,
-      "forks": 1217,
+      "forks": 1218,
       "openIssues": 16,
       "license": "AGPL-3.0",
       "topics": [
@@ -58,7 +58,7 @@
         "user-agent-parser"
       ],
       "archived": false,
-      "pushedAt": "2026-12-14T09:45:05Z",
+      "pushedAt": "2026-12-16T12:15:44Z",
       "createdAt": "2012-02-01T01:11:49Z"
     },
     {
@@ -129,7 +129,7 @@
       "language": "PHP",
       "stars": 1243,
       "forks": 1199,
-      "openIssues": 346,
+      "openIssues": 347,
       "license": null,
       "topics": [
         "opensid",
@@ -150,9 +150,9 @@
       "homepage": "https://bridgeplay.dev",
       "description": "Free fork of NotProton: Windows Steam games in Mac Steam, on CodeWeavers' Wine and Apple's Game Porting Toolkit",
       "language": "Scala",
-      "stars": 1158,
+      "stars": 1161,
       "forks": 169,
-      "openIssues": 49,
+      "openIssues": 44,
       "license": "GPL-3.0",
       "topics": [
         "apple-silicon",
@@ -171,7 +171,7 @@
         "winecx"
       ],
       "archived": false,
-      "pushedAt": "2026-12-16T08:30:02Z",
+      "pushedAt": "2026-12-17T00:40:14Z",
       "createdAt": "2026-10-20T03:13:58Z"
     },
     {
@@ -187,7 +187,7 @@
       "language": "TypeScript",
       "stars": 1138,
       "forks": 321,
-      "openIssues": 0,
+      "openIssues": 1,
       "license": "MIT",
       "topics": [
         "ai-video",
@@ -223,9 +223,9 @@
       "homepage": "https://ahmadrosid.github.io/nakama",
       "description": "The AI workspace where teams share agents, skills and automations that the whole company builds on.",
       "language": "TypeScript",
-      "stars": 887,
+      "stars": 888,
       "forks": 160,
-      "openIssues": 49,
+      "openIssues": 43,
       "license": "MIT",
       "topics": [
         "agents",
@@ -235,7 +235,7 @@
         "openai"
       ],
       "archived": false,
-      "pushedAt": "2026-12-16T08:05:05Z",
+      "pushedAt": "2026-12-17T00:27:57Z",
       "createdAt": "2026-05-23T06:02:30Z"
     },
     {
@@ -271,7 +271,7 @@
       "language": "Rust",
       "stars": 421,
       "forks": 78,
-      "openIssues": 135,
+      "openIssues": 153,
       "license": "MIT",
       "topics": [
         "cross-platform",
@@ -289,7 +289,7 @@
         "workspace-manager"
       ],
       "archived": false,
-      "pushedAt": "2026-12-16T08:46:13Z",
+      "pushedAt": "2026-12-17T00:42:01Z",
       "createdAt": "2026-01-13T04:36:02Z"
     },
     {
@@ -330,7 +330,7 @@
       "homepage": "https://adbkit.xyz",
       "description": "All your daily ADB, Fastboot, and scrcpy tools in one native app.",
       "language": "TypeScript",
-      "stars": 387,
+      "stars": 388,
       "forks": 49,
       "openIssues": 2,
       "license": "GPL-3.0",
@@ -360,8 +360,8 @@
       "description": "The one place for the skills, keys and memory of every agent you use. Formerly OMNI.",
       "language": "Rust",
       "stars": 383,
-      "forks": 37,
-      "openIssues": 11,
+      "forks": 38,
+      "openIssues": 8,
       "license": "Apache-2.0",
       "topics": [
         "agentic-ai",
@@ -386,7 +386,7 @@
         "token-optimization"
       ],
       "archived": false,
-      "pushedAt": "2026-12-16T06:41:49Z",
+      "pushedAt": "2026-12-16T16:49:38Z",
       "createdAt": "2026-03-15T03:38:04Z"
     },
     {
@@ -459,7 +459,7 @@
         "tiptap-editor"
       ],
       "archived": false,
-      "pushedAt": "2026-12-16T08:07:48Z",
+      "pushedAt": "2026-12-17T00:09:51Z",
       "createdAt": "2026-03-30T00:18:38Z"
     },
     {
@@ -531,7 +531,7 @@
       "language": "Go",
       "stars": 171,
       "forks": 56,
-      "openIssues": 7,
+      "openIssues": 8,
       "license": "MIT",
       "topics": [
         "ai",
@@ -554,7 +554,7 @@
         "zai"
       ],
       "archived": false,
-      "pushedAt": "2026-12-12T21:40:37Z",
+      "pushedAt": "2026-12-16T21:03:34Z",
       "createdAt": "2026-05-31T09:02:50Z"
     },
     {
@@ -650,11 +650,11 @@
       "language": "Java",
       "stars": 131,
       "forks": 100,
-      "openIssues": 0,
+      "openIssues": 1,
       "license": null,
       "topics": [],
       "archived": false,
-      "pushedAt": "2026-12-07T04:44:22Z",
+      "pushedAt": "2026-12-16T22:21:54Z",
       "createdAt": "2018-08-06T13:38:19Z"
     },
     {
@@ -721,7 +721,7 @@
         "web-terminal"
       ],
       "archived": false,
-      "pushedAt": "2026-12-16T07:49:12Z",
+      "pushedAt": "2026-12-16T22:44:25Z",
       "createdAt": "2026-05-29T17:44:06Z"
     },
     {
@@ -797,7 +797,7 @@
       "license": "MIT",
       "topics": [],
       "archived": false,
-      "pushedAt": "2026-12-16T08:49:39Z",
+      "pushedAt": "2026-12-16T09:18:05Z",
       "createdAt": "2026-06-09T15:06:10Z"
     },
     {
@@ -833,7 +833,7 @@
       "language": "Ruby",
       "stars": 56,
       "forks": 6,
-      "openIssues": 1,
+      "openIssues": 3,
       "license": "MIT",
       "topics": [
         "agent-orchestration",
@@ -843,7 +843,7 @@
         "ruby"
       ],
       "archived": false,
-      "pushedAt": "2026-12-16T07:22:05Z",
+      "pushedAt": "2026-12-16T09:42:46Z",
       "createdAt": "2026-05-23T01:58:17Z"
     },
     {
@@ -905,7 +905,7 @@
         "vibecoding"
       ],
       "archived": false,
-      "pushedAt": "2026-12-16T06:25:54Z",
+      "pushedAt": "2026-12-16T13:42:51Z",
       "createdAt": "2026-04-09T16:08:42Z"
     },
     {
@@ -1215,7 +1215,7 @@
       "license": "MIT",
       "topics": [],
       "archived": false,
-      "pushedAt": "2026-12-15T14:35:22Z",
+      "pushedAt": "2026-12-16T08:54:07Z",
       "createdAt": "2026-06-01T10:04:41Z"
     },
     {
@@ -1572,7 +1572,7 @@
         "rust"
       ],
       "archived": false,
-      "pushedAt": "2026-12-16T08:48:13Z",
+      "pushedAt": "2026-12-16T12:58:07Z",
       "createdAt": "2026-06-04T12:15:07Z"
     },
     {
@@ -2241,14 +2241,14 @@
     {
       "name": "IndopenSource/awesome-indonesia",
       "url": "https://github.com/IndopenSource/awesome-indonesia",
-      "syncedAt": "2026-12-16T08:53:54.242Z"
+      "syncedAt": "2026-12-17T00:46:45.537Z"
     },
     {
       "name": "GitHub API",
       "url": "https://docs.github.com/en/rest/repos/repos#get-a-repository",
-      "syncedAt": "2026-12-16T08:53:54.242Z"
+      "syncedAt": "2026-12-17T00:46:45.537Z"
     }
   ],
-  "syncedAt": "2026-12-16T08:53:54.242Z",
+  "syncedAt": "2026-12-17T00:46:45.537Z",
   "count": 82
 }

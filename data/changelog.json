@@ -1,5 +1,26 @@
 [
   {
+    "date": "2026-12-17",
+    "providersAdded": [],
+    "providersRemoved": [],
+    "models": [
+      {
+        "provider": "Cloudflare Workers AI",
+        "added": [
+          "@cf/deepseek-ai/deepseek-v4.1-flash-1214"
+        ],
+        "removed": []
+      },
+      {
+        "provider": "NVIDIA NIM",
+        "added": [
+          "qwen/qwen4-35b-a3b"
+        ],
+        "removed": []
+      }
+    ]
+  },
+  {
     "date": "2026-12-16",
     "providersAdded": [],
     "providersRemoved": [],
@@ -1771,23 +1792,6 @@
           "Nex AGI: Nex-N2.5-Mini (free)",
           "Nex AGI: Nex-N2.5-Pro (free)",
           "Z.ai: GLM 5.2 (free)"
-        ]
-      }
-    ]
-  },
-  {
-    "date": "2026-09-24",
-    "providersAdded": [],
-    "providersRemoved": [],
-    "models": [
-      {
-        "provider": "Cline",
-        "added": [
-          "space-bunny-alpha"
-        ],
-        "removed": [
-          "laguna-s-2.1:free",
-          "Solar Pro 4"
         ]
       }
     ]
