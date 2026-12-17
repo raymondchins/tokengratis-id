@@ -379,6 +379,39 @@
     ]
   },
   {
+    "slug": "sandscale-free",
+    "name": "Free",
+    "vendor": "Sandscale",
+    "domain": "sandscale.dev",
+    "category": "devtool",
+    "kind": "free_tier",
+    "url": "https://sandscale.dev/pricing",
+    "description": "Memindahkan kerja coding agent (Claude Code, Codex, Cursor) dari laptop ke environment cloud. Paket Free ditujukan buat nyoba, tetap dengan agent dan alur kerja yang sudah dipakai.",
+    "limits": [
+      "100 awake vCPU-hour/bulan",
+      "3 box jalan bersamaan",
+      "5 GB storage",
+      "1 workspace",
+      "Box terbesar sampai 2 vCPU (maks 4 GiB per box, 8 GiB untuk semua box yang jalan)",
+      "Sesi sampai 4 jam"
+    ],
+    "creditValue": null,
+    "requirements": [],
+    "traps": [
+      "Workspace di paket Free tidur setelah 30 menit idle.",
+      "Pemakaian di atas jam bulanan tidak tersedia di paket Free (tidak ada tambahan berbayar)."
+    ],
+    "facets": ["auto_pause"],
+    "idIndie": "bisa",
+    "sources": [
+      {
+        "name": "Sandscale — Pricing",
+        "url": "https://sandscale.dev/pricing",
+        "checkedAt": "2026-12-03"
+      }
+    ]
+  },
+  {
     "slug": "midtrans-sandbox",
     "name": "Sandbox",
     "vendor": "Midtrans",
