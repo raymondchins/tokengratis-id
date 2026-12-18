@@ -11,7 +11,7 @@
       "homepage": "https://antislop.ai.id",
       "description": "Rules for an AI coding agent to filter out generic AI-generated UI designs, text, and code.",
       "language": "Python",
-      "stars": 11582,
+      "stars": 11620,
       "forks": 764,
       "openIssues": 6,
       "license": "MIT",
@@ -127,9 +127,9 @@
       "homepage": null,
       "description": "Sistem Informasi Desa (SID) yang sengaja dibuat terbuka agar dapat dikembangkan secara bersama-sama oleh komunitas peduli SID",
       "language": "PHP",
-      "stars": 1243,
+      "stars": 1244,
       "forks": 1199,
-      "openIssues": 352,
+      "openIssues": 351,
       "license": null,
       "topics": [
         "opensid",
@@ -150,9 +150,9 @@
       "homepage": "https://bridgeplay.dev",
       "description": "Free fork of NotProton: Windows Steam games in Mac Steam, on CodeWeavers' Wine and Apple's Game Porting Toolkit",
       "language": "Scala",
-      "stars": 1166,
-      "forks": 169,
-      "openIssues": 47,
+      "stars": 1172,
+      "forks": 172,
+      "openIssues": 49,
       "license": "GPL-3.0",
       "topics": [
         "apple-silicon",
@@ -171,7 +171,7 @@
         "winecx"
       ],
       "archived": false,
-      "pushedAt": "2026-12-17T22:25:26Z",
+      "pushedAt": "2026-12-18T22:25:24Z",
       "createdAt": "2026-10-20T03:13:58Z"
     },
     {
@@ -185,7 +185,7 @@
       "homepage": null,
       "description": "Windows desktop app that turns long-form YouTube videos into 9:16 short-form clips — AI highlight detection, face-tracking portrait reframe, and word-by-word captions.",
       "language": "TypeScript",
-      "stars": 1141,
+      "stars": 1143,
       "forks": 321,
       "openIssues": 1,
       "license": "MIT",
@@ -224,8 +224,8 @@
       "description": "The AI workspace where teams share agents, skills and automations that the whole company builds on.",
       "language": "TypeScript",
       "stars": 889,
-      "forks": 161,
-      "openIssues": 54,
+      "forks": 162,
+      "openIssues": 46,
       "license": "MIT",
       "topics": [
         "agents",
@@ -235,7 +235,7 @@
         "openai"
       ],
       "archived": false,
-      "pushedAt": "2026-12-17T18:13:36Z",
+      "pushedAt": "2026-12-18T20:59:57Z",
       "createdAt": "2026-05-23T06:02:30Z"
     },
     {
@@ -270,8 +270,8 @@
       "description": "Troupe any Agents in one UI for Claude, ChatGPT, Antigravity and 30+ more",
       "language": "Rust",
       "stars": 422,
-      "forks": 78,
-      "openIssues": 144,
+      "forks": 77,
+      "openIssues": 154,
       "license": "MIT",
       "topics": [
         "cross-platform",
@@ -289,7 +289,7 @@
         "workspace-manager"
       ],
       "archived": false,
-      "pushedAt": "2026-12-17T22:27:18Z",
+      "pushedAt": "2026-12-18T22:35:48Z",
       "createdAt": "2026-01-13T04:36:02Z"
     },
     {
@@ -400,7 +400,7 @@
       "homepage": "https://uteke.app",
       "description": "Long-term memory for AI agents (MCP). One Rust binary, offline, 98.2% recall@5 on LongMemEval-S. Works with Claude Code, Cursor, Codex. Self-host free or use Uteke Cloud.",
       "language": "Rust",
-      "stars": 339,
+      "stars": 340,
       "forks": 34,
       "openIssues": 17,
       "license": "Apache-2.0",
@@ -443,7 +443,7 @@
       "language": "TypeScript",
       "stars": 209,
       "forks": 41,
-      "openIssues": 10,
+      "openIssues": 11,
       "license": null,
       "topics": [
         "coding",
@@ -459,7 +459,7 @@
         "tiptap-editor"
       ],
       "archived": false,
-      "pushedAt": "2026-12-17T14:56:13Z",
+      "pushedAt": "2026-12-18T12:46:15Z",
       "createdAt": "2026-03-30T00:18:38Z"
     },
     {
@@ -530,8 +530,8 @@
       "description": "Your friendly, blazing-fast, self-hostable AI gateway",
       "language": "Go",
       "stars": 171,
-      "forks": 56,
-      "openIssues": 8,
+      "forks": 57,
+      "openIssues": 9,
       "license": "MIT",
       "topics": [
         "ai",
@@ -568,7 +568,7 @@
       "homepage": null,
       "description": "Stop your AI from writing like AI. A universal system prompt eliminating every known LLM style tell — works with Claude Code, Gemini CLI, Codex CLI, Copilot, Cursor, and any web AI.",
       "language": "Python",
-      "stars": 154,
+      "stars": 155,
       "forks": 12,
       "openIssues": 0,
       "license": "MIT",
@@ -668,7 +668,7 @@
       "homepage": "https://svelte-audio-ui.vercel.app/",
       "description": "A set of accessible and composable Audio UI components.",
       "language": "Svelte",
-      "stars": 113,
+      "stars": 114,
       "forks": 4,
       "openIssues": 16,
       "license": "MIT",
@@ -791,13 +791,13 @@
       "homepage": null,
       "description": "An interactive, terminal-based AI coding assistant featuring a cyberpunk style terminal UI, context token tracking, and subagent orchestration.",
       "language": "TypeScript",
-      "stars": 74,
+      "stars": 73,
       "forks": 10,
       "openIssues": 0,
       "license": "MIT",
       "topics": [],
       "archived": false,
-      "pushedAt": "2026-12-16T09:18:05Z",
+      "pushedAt": "2026-12-18T03:40:42Z",
       "createdAt": "2026-06-09T15:06:10Z"
     },
     {
@@ -847,6 +847,39 @@
       "createdAt": "2026-05-23T01:58:17Z"
     },
     {
+      "slug": "rizukirr/no-vibe",
+      "fullName": "rizukirr/no-vibe",
+      "name": "no-vibe",
+      "owner": "rizukirr",
+      "ownerUrl": "https://github.com/rizukirr",
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/230007457?v=4",
+      "url": "https://github.com/rizukirr/no-vibe",
+      "homepage": null,
+      "description": "Turn your AI coding agent into a tutor. It learns your level and adapts to you",
+      "language": "Shell",
+      "stars": 55,
+      "forks": 1,
+      "openIssues": 0,
+      "license": "MIT",
+      "topics": [
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "learning",
+        "llm",
+        "mentor",
+        "opencode",
+        "plugin",
+        "study",
+        "tutor",
+        "vibe-coding",
+        "vibecoding"
+      ],
+      "archived": false,
+      "pushedAt": "2026-12-16T13:42:51Z",
+      "createdAt": "2026-04-09T16:08:42Z"
+    },
+    {
       "slug": "ardli-firman/sha-print",
       "fullName": "ardli-firman/sha-print",
       "name": "sha-print",
@@ -874,39 +907,6 @@
       "archived": false,
       "pushedAt": "2026-11-20T22:20:13Z",
       "createdAt": "2026-05-23T05:37:35Z"
-    },
-    {
-      "slug": "rizukirr/no-vibe",
-      "fullName": "rizukirr/no-vibe",
-      "name": "no-vibe",
-      "owner": "rizukirr",
-      "ownerUrl": "https://github.com/rizukirr",
-      "ownerAvatar": "https://avatars.githubusercontent.com/u/230007457?v=4",
-      "url": "https://github.com/rizukirr/no-vibe",
-      "homepage": null,
-      "description": "Turn your AI coding agent into a tutor. It learns your level and adapts to you",
-      "language": "Shell",
-      "stars": 54,
-      "forks": 1,
-      "openIssues": 0,
-      "license": "MIT",
-      "topics": [
-        "ai-agents",
-        "claude-code",
-        "codex",
-        "learning",
-        "llm",
-        "mentor",
-        "opencode",
-        "plugin",
-        "study",
-        "tutor",
-        "vibe-coding",
-        "vibecoding"
-      ],
-      "archived": false,
-      "pushedAt": "2026-12-16T13:42:51Z",
-      "createdAt": "2026-04-09T16:08:42Z"
     },
     {
       "slug": "maziyank/nats",
@@ -1029,7 +1029,7 @@
       "description": "Minimal aesthetic arch linux + hyprland dotfiles",
       "language": "Shell",
       "stars": 45,
-      "forks": 4,
+      "forks": 5,
       "openIssues": 0,
       "license": null,
       "topics": [
@@ -1215,7 +1215,7 @@
       "license": "MIT",
       "topics": [],
       "archived": false,
-      "pushedAt": "2026-12-17T00:46:57Z",
+      "pushedAt": "2026-12-17T22:41:36Z",
       "createdAt": "2026-06-01T10:04:41Z"
     },
     {
@@ -1661,6 +1661,39 @@
       "createdAt": "2026-04-23T06:17:57Z"
     },
     {
+      "slug": "wauputr4/agent-proxmox",
+      "fullName": "wauputr4/agent-proxmox",
+      "name": "agent-proxmox",
+      "owner": "wauputr4",
+      "ownerUrl": "https://github.com/wauputr4",
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/103489788?v=4",
+      "url": "https://github.com/wauputr4/agent-proxmox",
+      "homepage": "https://skills.sh/wauputr4/agent-proxmox/proxmox-host-operator",
+      "description": "Reusable AI agent skill for safe Proxmox homelab production operations, LXC activity logging, backups, security, and migration runbooks.",
+      "language": "Python",
+      "stars": 10,
+      "forks": 1,
+      "openIssues": 1,
+      "license": "MIT",
+      "topics": [
+        "ai-agent",
+        "backup",
+        "cloudflare",
+        "codex",
+        "devops",
+        "homelab",
+        "lxc",
+        "proxmox",
+        "proxmox-ve",
+        "skills",
+        "skills-sh",
+        "tailscale"
+      ],
+      "archived": false,
+      "pushedAt": "2026-11-25T18:37:23Z",
+      "createdAt": "2026-06-06T16:32:11Z"
+    },
+    {
       "slug": "codecoradev/trapfall",
       "fullName": "codecoradev/trapfall",
       "name": "trapfall",
@@ -1729,39 +1762,6 @@
       "archived": false,
       "pushedAt": "2026-09-15T06:58:18Z",
       "createdAt": "2026-06-02T04:21:59Z"
-    },
-    {
-      "slug": "wauputr4/agent-proxmox",
-      "fullName": "wauputr4/agent-proxmox",
-      "name": "agent-proxmox",
-      "owner": "wauputr4",
-      "ownerUrl": "https://github.com/wauputr4",
-      "ownerAvatar": "https://avatars.githubusercontent.com/u/103489788?v=4",
-      "url": "https://github.com/wauputr4/agent-proxmox",
-      "homepage": "https://skills.sh/wauputr4/agent-proxmox/proxmox-host-operator",
-      "description": "Reusable AI agent skill for safe Proxmox homelab production operations, LXC activity logging, backups, security, and migration runbooks.",
-      "language": "Python",
-      "stars": 9,
-      "forks": 1,
-      "openIssues": 1,
-      "license": "MIT",
-      "topics": [
-        "ai-agent",
-        "backup",
-        "cloudflare",
-        "codex",
-        "devops",
-        "homelab",
-        "lxc",
-        "proxmox",
-        "proxmox-ve",
-        "skills",
-        "skills-sh",
-        "tailscale"
-      ],
-      "archived": false,
-      "pushedAt": "2026-11-25T18:37:23Z",
-      "createdAt": "2026-06-06T16:32:11Z"
     },
     {
       "slug": "rrndev/app-permission-analyzer",
@@ -2241,14 +2241,14 @@
     {
       "name": "IndopenSource/awesome-indonesia",
       "url": "https://github.com/IndopenSource/awesome-indonesia",
-      "syncedAt": "2026-12-17T22:41:20.485Z"
+      "syncedAt": "2026-12-18T22:39:50.244Z"
     },
     {
       "name": "GitHub API",
       "url": "https://docs.github.com/en/rest/repos/repos#get-a-repository",
-      "syncedAt": "2026-12-17T22:41:20.485Z"
+      "syncedAt": "2026-12-18T22:39:50.244Z"
     }
   ],
-  "syncedAt": "2026-12-17T22:41:20.485Z",
+  "syncedAt": "2026-12-18T22:39:50.244Z",
   "count": 82
 }

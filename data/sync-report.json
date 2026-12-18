@@ -1,42 +1,43 @@
 {
-  "generatedAt": "2026-12-17T22:41:13.993Z",
+  "generatedAt": "2026-12-18T22:39:42.592Z",
   "outcome": "ok-with-warnings",
   "sources": {
     "mnfst/awesome-free-llm-apis": {
       "status": "ok",
-      "providers": 18,
-      "models": 81,
+      "providers": 19,
+      "models": 85,
       "shapeIssues": [
         {
           "severity": "warn",
           "source": "mnfst/awesome-free-llm-apis",
           "field": "maxOutput",
           "rule": "maxoutput-shape",
-          "count": 1,
-          "total": 75,
-          "ratio": 0.013333333333333334,
+          "count": 2,
+          "total": 79,
+          "ratio": 0.02531645569620253,
           "samples": [
-            "300"
+            "600",
+            "400"
           ],
-          "message": "Field \"maxOutput\": 1/75 (1%) nilai TIDAK berbentuk token output yang wajar (contoh valid: \"8K\", \"Varies\", \"Model-dependent\"). Sample: 300. Cek apakah kolom maxOutput di sumber \"mnfst/awesome-free-llm-apis\" ketuker dengan kolom lain (currency/tanggal/persentase/prosa bebas bukan bentuk maxOutput yang valid)."
+          "message": "Field \"maxOutput\": 2/79 (3%) nilai TIDAK berbentuk token output yang wajar (contoh valid: \"8K\", \"Varies\", \"Model-dependent\"). Sample: 600, 400. Cek apakah kolom maxOutput di sumber \"mnfst/awesome-free-llm-apis\" ketuker dengan kolom lain (currency/tanggal/persentase/prosa bebas bukan bentuk maxOutput yang valid)."
         }
       ]
     },
     "freellm.net": {
       "status": "ok",
       "providers": 23,
-      "models": 299,
+      "models": 301,
       "shapeIssues": [
         {
           "severity": "warn",
           "source": "freellm.net",
           "field": "maxOutput",
           "rule": "all-null-collapse",
-          "count": 299,
-          "total": 299,
+          "count": 301,
+          "total": 301,
           "ratio": 1,
           "samples": [],
-          "message": "Field \"maxOutput\": 100% null di 299 model dari sumber \"freellm.net\". Ini BISA legit (sumber emang ga publish kolom ini — persis kasus freellm.net yang Max Output-nya hilang dari layout baru, lihat INCIDENT 2026-07-25) ATAU tanda parser patah gagal narik kolom yang harusnya ada. Manusia perlu cek struktur sumber \"freellm.net\" langsung untuk mutusin."
+          "message": "Field \"maxOutput\": 100% null di 301 model dari sumber \"freellm.net\". Ini BISA legit (sumber emang ga publish kolom ini — persis kasus freellm.net yang Max Output-nya hilang dari layout baru, lihat INCIDENT 2026-07-25) ATAU tanda parser patah gagal narik kolom yang harusnya ada. Manusia perlu cek struktur sumber \"freellm.net\" langsung untuk mutusin."
         },
         {
           "severity": "warn",
@@ -78,8 +79,8 @@
     "cheahjs/free-llm-api-resources"
   ],
   "merged": {
-    "providers": 27,
-    "models": 305,
+    "providers": 28,
+    "models": 309,
     "shapeIssues": [
       {
         "severity": "warn",
@@ -87,25 +88,26 @@
         "field": "context",
         "rule": "context-shape",
         "count": 1,
-        "total": 287,
-        "ratio": 0.003484320557491289,
+        "total": 291,
+        "ratio": 0.003436426116838488,
         "samples": [
           "448"
         ],
-        "message": "Field \"context\": 1/287 (0%) nilai TIDAK berbentuk context window yang wajar (contoh valid: \"128K\", \"1M\", \"8192\"). Sample: 448. Ini pola PERSIS INCIDENT 2026-07-25 (kolom \"Score\" freellm.net kebaca sebagai context — nilai 40-81 telanjang tanpa unit K/M). Cek mapping header kolom di adapter sumber \"merged\" sebelum percaya angka ini."
+        "message": "Field \"context\": 1/291 (0%) nilai TIDAK berbentuk context window yang wajar (contoh valid: \"128K\", \"1M\", \"8192\"). Sample: 448. Ini pola PERSIS INCIDENT 2026-07-25 (kolom \"Score\" freellm.net kebaca sebagai context — nilai 40-81 telanjang tanpa unit K/M). Cek mapping header kolom di adapter sumber \"merged\" sebelum percaya angka ini."
       },
       {
         "severity": "warn",
         "source": "merged",
         "field": "maxOutput",
         "rule": "maxoutput-shape",
-        "count": 1,
-        "total": 128,
-        "ratio": 0.0078125,
+        "count": 2,
+        "total": 132,
+        "ratio": 0.015151515151515152,
         "samples": [
-          "448"
+          "448",
+          "600"
         ],
-        "message": "Field \"maxOutput\": 1/128 (1%) nilai TIDAK berbentuk token output yang wajar (contoh valid: \"8K\", \"Varies\", \"Model-dependent\"). Sample: 448. Cek apakah kolom maxOutput di sumber \"merged\" ketuker dengan kolom lain (currency/tanggal/persentase/prosa bebas bukan bentuk maxOutput yang valid)."
+        "message": "Field \"maxOutput\": 2/132 (2%) nilai TIDAK berbentuk token output yang wajar (contoh valid: \"8K\", \"Varies\", \"Model-dependent\"). Sample: 448, 600. Cek apakah kolom maxOutput di sumber \"merged\" ketuker dengan kolom lain (currency/tanggal/persentase/prosa bebas bukan bentuk maxOutput yang valid)."
       }
     ]
   },
@@ -119,10 +121,10 @@
     "warnings": [],
     "stats": {
       "prevProviders": 27,
-      "nextProviders": 27,
+      "nextProviders": 28,
       "prevModels": 305,
-      "nextModels": 305,
-      "totalDropPct": 0,
+      "nextModels": 309,
+      "totalDropPct": -1.3114754098360655,
       "disappeared": [],
       "shrunk": [],
       "churned": [],
@@ -136,9 +138,15 @@
           },
           "maxOutput": {
             "eligible": 128,
-            "changed": 0,
-            "ratioPct": 0,
-            "examples": []
+            "changed": 1,
+            "ratioPct": 0.78125,
+            "examples": [
+              {
+                "label": "inpherio/qwen3.5:0.8b",
+                "from": "1K",
+                "to": "600"
+              }
+            ]
           },
           "modality": {
             "eligible": 247,
@@ -148,17 +156,34 @@
           },
           "rateLimit": {
             "eligible": 187,
-            "changed": 0,
-            "ratioPct": 0,
-            "examples": []
+            "changed": 2,
+            "ratioPct": 1.06951871657754,
+            "examples": [
+              {
+                "label": "inpherio/qwen3.5:0.8b",
+                "from": "30 requests/hour, 100 RPD (shared)",
+                "to": "10 requests/hour, 25 RPD (shared)"
+              },
+              {
+                "label": "inpherio/qwen3.5:2b",
+                "from": "30 requests/hour, 100 RPD (shared)",
+                "to": "8 requests/hour, 25 RPD (shared)"
+              }
+            ]
           }
         },
         "provider": {
           "description": {
             "eligible": 18,
-            "changed": 0,
-            "ratioPct": 0,
-            "examples": []
+            "changed": 1,
+            "ratioPct": 5.555555555555555,
+            "examples": [
+              {
+                "label": "inpherio",
+                "from": "Permanent free tier, no credit card: any account with a verified email can call the models marked Free*, up to 100 free calls a day across them. A UK marketplace where independent hosts serve open models on their own GPUs and Macs. OpenAI SDK-compatible.",
+                "to": "Permanent free tier, no credit card: an account with a verified email and two-factor sign-in (2FA) can call the models marked Free*, up to 25 free calls a day across them. A UK marketplace where independent hosts serve open models on their own GPUs and Macs. OpenAI SDK-compatible."
+              }
+            ]
           },
           "baseUrl": {
             "eligible": 18,
@@ -189,24 +214,25 @@
       "source": "mnfst/awesome-free-llm-apis",
       "field": "maxOutput",
       "rule": "maxoutput-shape",
-      "count": 1,
-      "total": 75,
-      "ratio": 0.013333333333333334,
+      "count": 2,
+      "total": 79,
+      "ratio": 0.02531645569620253,
       "samples": [
-        "300"
+        "600",
+        "400"
       ],
-      "message": "Field \"maxOutput\": 1/75 (1%) nilai TIDAK berbentuk token output yang wajar (contoh valid: \"8K\", \"Varies\", \"Model-dependent\"). Sample: 300. Cek apakah kolom maxOutput di sumber \"mnfst/awesome-free-llm-apis\" ketuker dengan kolom lain (currency/tanggal/persentase/prosa bebas bukan bentuk maxOutput yang valid)."
+      "message": "Field \"maxOutput\": 2/79 (3%) nilai TIDAK berbentuk token output yang wajar (contoh valid: \"8K\", \"Varies\", \"Model-dependent\"). Sample: 600, 400. Cek apakah kolom maxOutput di sumber \"mnfst/awesome-free-llm-apis\" ketuker dengan kolom lain (currency/tanggal/persentase/prosa bebas bukan bentuk maxOutput yang valid)."
     },
     {
       "severity": "warn",
       "source": "freellm.net",
       "field": "maxOutput",
       "rule": "all-null-collapse",
-      "count": 299,
-      "total": 299,
+      "count": 301,
+      "total": 301,
       "ratio": 1,
       "samples": [],
-      "message": "Field \"maxOutput\": 100% null di 299 model dari sumber \"freellm.net\". Ini BISA legit (sumber emang ga publish kolom ini — persis kasus freellm.net yang Max Output-nya hilang dari layout baru, lihat INCIDENT 2026-07-25) ATAU tanda parser patah gagal narik kolom yang harusnya ada. Manusia perlu cek struktur sumber \"freellm.net\" langsung untuk mutusin."
+      "message": "Field \"maxOutput\": 100% null di 301 model dari sumber \"freellm.net\". Ini BISA legit (sumber emang ga publish kolom ini — persis kasus freellm.net yang Max Output-nya hilang dari layout baru, lihat INCIDENT 2026-07-25) ATAU tanda parser patah gagal narik kolom yang harusnya ada. Manusia perlu cek struktur sumber \"freellm.net\" langsung untuk mutusin."
     },
     {
       "severity": "warn",
@@ -236,25 +262,26 @@
       "field": "context",
       "rule": "context-shape",
       "count": 1,
-      "total": 287,
-      "ratio": 0.003484320557491289,
+      "total": 291,
+      "ratio": 0.003436426116838488,
       "samples": [
         "448"
       ],
-      "message": "Field \"context\": 1/287 (0%) nilai TIDAK berbentuk context window yang wajar (contoh valid: \"128K\", \"1M\", \"8192\"). Sample: 448. Ini pola PERSIS INCIDENT 2026-07-25 (kolom \"Score\" freellm.net kebaca sebagai context — nilai 40-81 telanjang tanpa unit K/M). Cek mapping header kolom di adapter sumber \"merged\" sebelum percaya angka ini."
+      "message": "Field \"context\": 1/291 (0%) nilai TIDAK berbentuk context window yang wajar (contoh valid: \"128K\", \"1M\", \"8192\"). Sample: 448. Ini pola PERSIS INCIDENT 2026-07-25 (kolom \"Score\" freellm.net kebaca sebagai context — nilai 40-81 telanjang tanpa unit K/M). Cek mapping header kolom di adapter sumber \"merged\" sebelum percaya angka ini."
     },
     {
       "severity": "warn",
       "source": "merged",
       "field": "maxOutput",
       "rule": "maxoutput-shape",
-      "count": 1,
-      "total": 128,
-      "ratio": 0.0078125,
+      "count": 2,
+      "total": 132,
+      "ratio": 0.015151515151515152,
       "samples": [
-        "448"
+        "448",
+        "600"
       ],
-      "message": "Field \"maxOutput\": 1/128 (1%) nilai TIDAK berbentuk token output yang wajar (contoh valid: \"8K\", \"Varies\", \"Model-dependent\"). Sample: 448. Cek apakah kolom maxOutput di sumber \"merged\" ketuker dengan kolom lain (currency/tanggal/persentase/prosa bebas bukan bentuk maxOutput yang valid)."
+      "message": "Field \"maxOutput\": 2/132 (2%) nilai TIDAK berbentuk token output yang wajar (contoh valid: \"8K\", \"Varies\", \"Model-dependent\"). Sample: 448, 600. Cek apakah kolom maxOutput di sumber \"merged\" ketuker dengan kolom lain (currency/tanggal/persentase/prosa bebas bukan bentuk maxOutput yang valid)."
     }
   ],
   "quarantine": {
