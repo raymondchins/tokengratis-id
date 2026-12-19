@@ -11,8 +11,8 @@
       "homepage": "https://antislop.ai.id",
       "description": "Rules for an AI coding agent to filter out generic AI-generated UI designs, text, and code.",
       "language": "Python",
-      "stars": 11620,
-      "forks": 764,
+      "stars": 11647,
+      "forks": 765,
       "openIssues": 6,
       "license": "MIT",
       "topics": [
@@ -28,7 +28,7 @@
         "ui-design"
       ],
       "archived": false,
-      "pushedAt": "2026-12-13T01:38:11Z",
+      "pushedAt": "2026-12-19T06:41:11Z",
       "createdAt": "2026-08-07T10:29:56Z"
     },
     {
@@ -42,8 +42,8 @@
       "homepage": "https://uaparser.dev/",
       "description": "UAParser.js: The Essential Web Development Tool for User-Agent Detection. Detect Browsers, OS, Devices, Bots, Apps, AI Crawlers, and more. Run in Browser or Node",
       "language": "JavaScript",
-      "stars": 10220,
-      "forks": 1218,
+      "stars": 10221,
+      "forks": 1219,
       "openIssues": 17,
       "license": "AGPL-3.0",
       "topics": [
@@ -113,7 +113,7 @@
         "website"
       ],
       "archived": false,
-      "pushedAt": "2026-01-25T01:00:57Z",
+      "pushedAt": "2026-12-19T00:47:02Z",
       "createdAt": "2013-12-25T01:35:51Z"
     },
     {
@@ -127,9 +127,9 @@
       "homepage": null,
       "description": "Sistem Informasi Desa (SID) yang sengaja dibuat terbuka agar dapat dikembangkan secara bersama-sama oleh komunitas peduli SID",
       "language": "PHP",
-      "stars": 1244,
-      "forks": 1199,
-      "openIssues": 351,
+      "stars": 1243,
+      "forks": 1200,
+      "openIssues": 350,
       "license": null,
       "topics": [
         "opensid",
@@ -150,7 +150,7 @@
       "homepage": "https://bridgeplay.dev",
       "description": "Free fork of NotProton: Windows Steam games in Mac Steam, on CodeWeavers' Wine and Apple's Game Porting Toolkit",
       "language": "Scala",
-      "stars": 1172,
+      "stars": 1173,
       "forks": 172,
       "openIssues": 49,
       "license": "GPL-3.0",
@@ -171,7 +171,7 @@
         "winecx"
       ],
       "archived": false,
-      "pushedAt": "2026-12-18T22:25:24Z",
+      "pushedAt": "2026-12-19T21:25:02Z",
       "createdAt": "2026-10-20T03:13:58Z"
     },
     {
@@ -186,7 +186,7 @@
       "description": "Windows desktop app that turns long-form YouTube videos into 9:16 short-form clips — AI highlight detection, face-tracking portrait reframe, and word-by-word captions.",
       "language": "TypeScript",
       "stars": 1143,
-      "forks": 321,
+      "forks": 322,
       "openIssues": 1,
       "license": "MIT",
       "topics": [
@@ -235,7 +235,7 @@
         "openai"
       ],
       "archived": false,
-      "pushedAt": "2026-12-18T20:59:57Z",
+      "pushedAt": "2026-12-19T16:42:41Z",
       "createdAt": "2026-05-23T06:02:30Z"
     },
     {
@@ -269,9 +269,9 @@
       "homepage": "https://usetroupe.dev",
       "description": "Troupe any Agents in one UI for Claude, ChatGPT, Antigravity and 30+ more",
       "language": "Rust",
-      "stars": 422,
+      "stars": 424,
       "forks": 77,
-      "openIssues": 154,
+      "openIssues": 166,
       "license": "MIT",
       "topics": [
         "cross-platform",
@@ -289,7 +289,7 @@
         "workspace-manager"
       ],
       "archived": false,
-      "pushedAt": "2026-12-18T22:35:48Z",
+      "pushedAt": "2026-12-19T21:55:41Z",
       "createdAt": "2026-01-13T04:36:02Z"
     },
     {
@@ -330,7 +330,7 @@
       "homepage": "https://adbkit.xyz",
       "description": "All your daily ADB, Fastboot, and scrcpy tools in one native app.",
       "language": "TypeScript",
-      "stars": 390,
+      "stars": 391,
       "forks": 49,
       "openIssues": 2,
       "license": "GPL-3.0",
@@ -402,7 +402,7 @@
       "language": "Rust",
       "stars": 340,
       "forks": 34,
-      "openIssues": 17,
+      "openIssues": 19,
       "license": "Apache-2.0",
       "topics": [
         "agent-memory",
@@ -427,7 +427,7 @@
         "vector-database"
       ],
       "archived": false,
-      "pushedAt": "2026-12-15T18:53:36Z",
+      "pushedAt": "2026-12-19T18:47:20Z",
       "createdAt": "2026-05-29T00:27:31Z"
     },
     {
@@ -443,7 +443,7 @@
       "language": "TypeScript",
       "stars": 209,
       "forks": 41,
-      "openIssues": 11,
+      "openIssues": 14,
       "license": null,
       "topics": [
         "coding",
@@ -459,7 +459,7 @@
         "tiptap-editor"
       ],
       "archived": false,
-      "pushedAt": "2026-12-18T12:46:15Z",
+      "pushedAt": "2026-12-19T12:32:07Z",
       "createdAt": "2026-03-30T00:18:38Z"
     },
     {
@@ -721,7 +721,7 @@
         "web-terminal"
       ],
       "archived": false,
-      "pushedAt": "2026-12-17T06:24:53Z",
+      "pushedAt": "2026-12-19T15:34:55Z",
       "createdAt": "2026-05-29T17:44:06Z"
     },
     {
@@ -797,7 +797,7 @@
       "license": "MIT",
       "topics": [],
       "archived": false,
-      "pushedAt": "2026-12-18T03:40:42Z",
+      "pushedAt": "2026-12-19T05:18:08Z",
       "createdAt": "2026-06-09T15:06:10Z"
     },
     {
@@ -1041,7 +1041,7 @@
         "omarchy"
       ],
       "archived": false,
-      "pushedAt": "2026-12-09T05:39:08Z",
+      "pushedAt": "2026-12-19T19:53:40Z",
       "createdAt": "2025-10-04T10:27:45Z"
     },
     {
@@ -1215,7 +1215,7 @@
       "license": "MIT",
       "topics": [],
       "archived": false,
-      "pushedAt": "2026-12-17T22:41:36Z",
+      "pushedAt": "2026-12-18T22:40:01Z",
       "createdAt": "2026-06-01T10:04:41Z"
     },
     {
@@ -1269,7 +1269,7 @@
         "vibecoding"
       ],
       "archived": false,
-      "pushedAt": "2026-12-15T13:34:10Z",
+      "pushedAt": "2026-12-19T19:03:35Z",
       "createdAt": "2026-04-21T15:17:02Z"
     },
     {
@@ -1560,7 +1560,7 @@
       "language": "Go",
       "stars": 11,
       "forks": 5,
-      "openIssues": 102,
+      "openIssues": 103,
       "license": "Apache-2.0",
       "topics": [
         "linux",
@@ -1578,7 +1578,7 @@
         "system-programming-control-systems"
       ],
       "archived": false,
-      "pushedAt": "2026-12-17T18:23:17Z",
+      "pushedAt": "2026-12-19T15:22:41Z",
       "createdAt": "2026-07-09T15:14:16Z"
     },
     {
@@ -2241,14 +2241,14 @@
     {
       "name": "IndopenSource/awesome-indonesia",
       "url": "https://github.com/IndopenSource/awesome-indonesia",
-      "syncedAt": "2026-12-18T22:39:50.244Z"
+      "syncedAt": "2026-12-19T21:56:21.777Z"
     },
     {
       "name": "GitHub API",
       "url": "https://docs.github.com/en/rest/repos/repos#get-a-repository",
-      "syncedAt": "2026-12-18T22:39:50.244Z"
+      "syncedAt": "2026-12-19T21:56:21.777Z"
     }
   ],
-  "syncedAt": "2026-12-18T22:39:50.244Z",
+  "syncedAt": "2026-12-19T21:56:21.777Z",
   "count": 82
 }

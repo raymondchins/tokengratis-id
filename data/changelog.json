@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-19",
+    "providersAdded": [],
+    "providersRemoved": [],
+    "models": [
+      {
+        "provider": "OpenRouter",
+        "added": [
+          "Prime Intellect: INTELLECT-4 (free)"
+        ],
+        "removed": []
+      }
+    ]
+  },
+  {
     "date": "2026-12-18",
     "providersAdded": [
       {
@@ -1727,40 +1741,6 @@
         "added": [],
         "removed": [
           "inclusionAI: Ling 3.0 Flash Fin (free)"
-        ]
-      }
-    ]
-  },
-  {
-    "date": "2026-09-26",
-    "providersAdded": [],
-    "providersRemoved": [],
-    "models": [
-      {
-        "provider": "Cline",
-        "added": [
-          "Pixel Canary"
-        ],
-        "removed": []
-      },
-      {
-        "provider": "Cloudflare Workers AI",
-        "added": [
-          "Mistral 7B",
-          "Qwen 1.5 7B"
-        ],
-        "removed": []
-      },
-      {
-        "provider": "Groq",
-        "added": [
-          "Moonshot Kimi K2",
-          "Moonshot Kimi K2 0905"
-        ],
-        "removed": [
-          "meta-llama/llama-prompt-guard-2-22m",
-          "meta-llama/llama-prompt-guard-2-86m",
-          "qwen/qwen3.8-27b"
         ]
       }
     ]
