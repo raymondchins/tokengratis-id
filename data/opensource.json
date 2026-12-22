@@ -11,9 +11,9 @@
       "homepage": "https://antislop.ai.id",
       "description": "Rules for an AI coding agent to filter out generic AI-generated UI designs, text, and code.",
       "language": "Python",
-      "stars": 11693,
-      "forks": 772,
-      "openIssues": 4,
+      "stars": 11732,
+      "forks": 777,
+      "openIssues": 2,
       "license": "MIT",
       "topics": [
         "accessibility",
@@ -28,7 +28,7 @@
         "ui-design"
       ],
       "archived": false,
-      "pushedAt": "2026-12-20T10:24:03Z",
+      "pushedAt": "2026-12-21T12:10:01Z",
       "createdAt": "2026-08-07T10:29:56Z"
     },
     {
@@ -42,8 +42,8 @@
       "homepage": "https://uaparser.dev/",
       "description": "UAParser.js: The Essential Web Development Tool for User-Agent Detection. Detect Browsers, OS, Devices, Bots, Apps, AI Crawlers, and more. Run in Browser or Node",
       "language": "JavaScript",
-      "stars": 10221,
-      "forks": 1219,
+      "stars": 10220,
+      "forks": 1218,
       "openIssues": 18,
       "license": "AGPL-3.0",
       "topics": [
@@ -58,7 +58,7 @@
         "user-agent-parser"
       ],
       "archived": false,
-      "pushedAt": "2026-12-16T12:15:44Z",
+      "pushedAt": "2026-12-21T13:39:54Z",
       "createdAt": "2012-02-01T01:11:49Z"
     },
     {
@@ -100,7 +100,7 @@
       "language": "PHP",
       "stars": 1370,
       "forks": 307,
-      "openIssues": 57,
+      "openIssues": 50,
       "license": "GPL-2.0",
       "topics": [
         "blog",
@@ -129,14 +129,14 @@
       "language": "PHP",
       "stars": 1243,
       "forks": 1200,
-      "openIssues": 348,
+      "openIssues": 375,
       "license": null,
       "topics": [
         "opensid",
         "sistem-informasi-desa"
       ],
       "archived": false,
-      "pushedAt": "2026-12-17T06:46:10Z",
+      "pushedAt": "2026-12-21T05:56:09Z",
       "createdAt": "2016-05-21T10:55:38Z"
     },
     {
@@ -150,9 +150,9 @@
       "homepage": "https://bridgeplay.dev",
       "description": "Free fork of NotProton: Windows Steam games in Mac Steam, on CodeWeavers' Wine and Apple's Game Porting Toolkit",
       "language": "Scala",
-      "stars": 1179,
-      "forks": 172,
-      "openIssues": 53,
+      "stars": 1191,
+      "forks": 171,
+      "openIssues": 54,
       "license": "GPL-3.0",
       "topics": [
         "apple-silicon",
@@ -171,7 +171,7 @@
         "winecx"
       ],
       "archived": false,
-      "pushedAt": "2026-12-20T21:26:36Z",
+      "pushedAt": "2026-12-22T00:40:22Z",
       "createdAt": "2026-10-20T03:13:58Z"
     },
     {
@@ -185,8 +185,8 @@
       "homepage": null,
       "description": "Windows desktop app that turns long-form YouTube videos into 9:16 short-form clips — AI highlight detection, face-tracking portrait reframe, and word-by-word captions.",
       "language": "TypeScript",
-      "stars": 1146,
-      "forks": 322,
+      "stars": 1145,
+      "forks": 323,
       "openIssues": 1,
       "license": "MIT",
       "topics": [
@@ -223,9 +223,9 @@
       "homepage": "https://ahmadrosid.github.io/nakama",
       "description": "The AI workspace where teams share agents, skills and automations that the whole company builds on.",
       "language": "TypeScript",
-      "stars": 891,
-      "forks": 163,
-      "openIssues": 48,
+      "stars": 893,
+      "forks": 161,
+      "openIssues": 40,
       "license": "MIT",
       "topics": [
         "agents",
@@ -235,7 +235,7 @@
         "openai"
       ],
       "archived": false,
-      "pushedAt": "2026-12-20T22:08:13Z",
+      "pushedAt": "2026-12-21T17:48:46Z",
       "createdAt": "2026-05-23T06:02:30Z"
     },
     {
@@ -269,9 +269,9 @@
       "homepage": "https://usetroupe.dev",
       "description": "Troupe any Agents in one UI for Claude, ChatGPT, Antigravity and 30+ more",
       "language": "Rust",
-      "stars": 425,
-      "forks": 77,
-      "openIssues": 194,
+      "stars": 432,
+      "forks": 80,
+      "openIssues": 186,
       "license": "MIT",
       "topics": [
         "cross-platform",
@@ -289,7 +289,7 @@
         "workspace-manager"
       ],
       "archived": false,
-      "pushedAt": "2026-12-20T22:10:24Z",
+      "pushedAt": "2026-12-22T01:10:32Z",
       "createdAt": "2026-01-13T04:36:02Z"
     },
     {
@@ -400,7 +400,7 @@
       "homepage": "https://uteke.app",
       "description": "Long-term memory for AI agents (MCP). One Rust binary, offline, 98.2% recall@5 on LongMemEval-S. Works with Claude Code, Cursor, Codex. Self-host free or use Uteke Cloud.",
       "language": "Rust",
-      "stars": 341,
+      "stars": 344,
       "forks": 34,
       "openIssues": 17,
       "license": "Apache-2.0",
@@ -441,9 +441,9 @@
       "homepage": "https://www.erdbuilderpro.com",
       "description": "ERD Builder Pro is a database design and documentation tool for developers. Build ERDs, flowcharts, notes, and drawings — all in one workspace",
       "language": "TypeScript",
-      "stars": 209,
+      "stars": 210,
       "forks": 41,
-      "openIssues": 11,
+      "openIssues": 12,
       "license": null,
       "topics": [
         "coding",
@@ -459,7 +459,7 @@
         "tiptap-editor"
       ],
       "archived": false,
-      "pushedAt": "2026-12-20T12:54:58Z",
+      "pushedAt": "2026-12-21T19:48:01Z",
       "createdAt": "2026-03-30T00:18:38Z"
     },
     {
@@ -568,7 +568,7 @@
       "homepage": null,
       "description": "Stop your AI from writing like AI. A universal system prompt eliminating every known LLM style tell — works with Claude Code, Gemini CLI, Codex CLI, Copilot, Cursor, and any web AI.",
       "language": "Python",
-      "stars": 155,
+      "stars": 156,
       "forks": 12,
       "openIssues": 0,
       "license": "MIT",
@@ -650,11 +650,11 @@
       "language": "Java",
       "stars": 131,
       "forks": 100,
-      "openIssues": 0,
+      "openIssues": 2,
       "license": null,
       "topics": [],
       "archived": false,
-      "pushedAt": "2026-12-20T00:19:51Z",
+      "pushedAt": "2026-12-20T23:10:45Z",
       "createdAt": "2018-08-06T13:38:19Z"
     },
     {
@@ -668,7 +668,7 @@
       "homepage": "https://svelte-audio-ui.vercel.app/",
       "description": "A set of accessible and composable Audio UI components.",
       "language": "Svelte",
-      "stars": 117,
+      "stars": 118,
       "forks": 4,
       "openIssues": 16,
       "license": "MIT",
@@ -696,7 +696,7 @@
       "homepage": "https://manef.dev/mso/demo",
       "description": "Browser-based graphical shell and control plane for a Linux server you own — real terminal, file manager, live metrics and BYOK AI in one mobile-first workspace. Next.js 16 · React 19 · node-pty · Tailwind v4 · shadcn/ui. Public alpha, self-hosted.",
       "language": "TypeScript",
-      "stars": 107,
+      "stars": 108,
       "forks": 17,
       "openIssues": 0,
       "license": null,
@@ -721,7 +721,7 @@
         "web-terminal"
       ],
       "archived": false,
-      "pushedAt": "2026-12-20T17:15:36Z",
+      "pushedAt": "2026-12-21T23:08:38Z",
       "createdAt": "2026-05-29T17:44:06Z"
     },
     {
@@ -791,13 +791,13 @@
       "homepage": null,
       "description": "An interactive, terminal-based AI coding assistant featuring a cyberpunk style terminal UI, context token tracking, and subagent orchestration.",
       "language": "TypeScript",
-      "stars": 73,
+      "stars": 74,
       "forks": 10,
       "openIssues": 0,
       "license": "MIT",
       "topics": [],
       "archived": false,
-      "pushedAt": "2026-12-20T09:48:23Z",
+      "pushedAt": "2026-12-20T23:43:46Z",
       "createdAt": "2026-06-09T15:06:10Z"
     },
     {
@@ -832,8 +832,8 @@
       "description": "Its Factorio for coding agents",
       "language": "Ruby",
       "stars": 56,
-      "forks": 6,
-      "openIssues": 2,
+      "forks": 7,
+      "openIssues": 16,
       "license": "MIT",
       "topics": [
         "agent-orchestration",
@@ -843,8 +843,37 @@
         "ruby"
       ],
       "archived": false,
-      "pushedAt": "2026-12-20T21:01:56Z",
+      "pushedAt": "2026-12-21T03:09:27Z",
       "createdAt": "2026-05-23T01:58:17Z"
+    },
+    {
+      "slug": "ardli-firman/sha-print",
+      "fullName": "ardli-firman/sha-print",
+      "name": "sha-print",
+      "owner": "ardli-firman",
+      "ownerUrl": "https://github.com/ardli-firman",
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/48121202?v=4",
+      "url": "https://github.com/ardli-firman/sha-print",
+      "homepage": "https://sha-print.pages.dev",
+      "description": "The Simplest & Most Reliable LAN / Cross-VLAN Virtual Printer Sharing Solution for Windows",
+      "language": "Rust",
+      "stars": 55,
+      "forks": 19,
+      "openIssues": 1,
+      "license": null,
+      "topics": [
+        "android",
+        "desktop-app",
+        "linux",
+        "linux-desktop",
+        "printer",
+        "sharing",
+        "sharing-printer",
+        "windows"
+      ],
+      "archived": false,
+      "pushedAt": "2026-12-21T06:50:00Z",
+      "createdAt": "2026-05-23T05:37:35Z"
     },
     {
       "slug": "rizukirr/no-vibe",
@@ -878,35 +907,6 @@
       "archived": false,
       "pushedAt": "2026-12-16T13:42:51Z",
       "createdAt": "2026-04-09T16:08:42Z"
-    },
-    {
-      "slug": "ardli-firman/sha-print",
-      "fullName": "ardli-firman/sha-print",
-      "name": "sha-print",
-      "owner": "ardli-firman",
-      "ownerUrl": "https://github.com/ardli-firman",
-      "ownerAvatar": "https://avatars.githubusercontent.com/u/48121202?v=4",
-      "url": "https://github.com/ardli-firman/sha-print",
-      "homepage": "https://sha-print.pages.dev",
-      "description": "The Simplest & Most Reliable LAN / Cross-VLAN Virtual Printer Sharing Solution for Windows",
-      "language": "Rust",
-      "stars": 55,
-      "forks": 19,
-      "openIssues": 0,
-      "license": null,
-      "topics": [
-        "android",
-        "desktop-app",
-        "linux",
-        "linux-desktop",
-        "printer",
-        "sharing",
-        "sharing-printer",
-        "windows"
-      ],
-      "archived": false,
-      "pushedAt": "2026-11-20T22:20:13Z",
-      "createdAt": "2026-05-23T05:37:35Z"
     },
     {
       "slug": "maziyank/nats",
@@ -1028,7 +1028,7 @@
       "homepage": "https://rizukirr.github.io/hyprsimple-web/",
       "description": "Minimal aesthetic arch linux + hyprland dotfiles",
       "language": "Shell",
-      "stars": 45,
+      "stars": 46,
       "forks": 5,
       "openIssues": 0,
       "license": null,
@@ -1041,7 +1041,7 @@
         "omarchy"
       ],
       "archived": false,
-      "pushedAt": "2026-12-20T18:03:46Z",
+      "pushedAt": "2026-12-21T12:56:26Z",
       "createdAt": "2025-10-04T10:27:45Z"
     },
     {
@@ -1117,7 +1117,7 @@
       "description": "An ultra-lightweight, privacy-first, and self-hosted Disqus alternative",
       "language": "TypeScript",
       "stars": 37,
-      "forks": 1,
+      "forks": 0,
       "openIssues": 0,
       "license": "GPL-3.0",
       "topics": [
@@ -1169,6 +1169,26 @@
       "createdAt": "2026-06-14T05:07:25Z"
     },
     {
+      "slug": "raymondchins/tokengratis-id",
+      "fullName": "raymondchins/tokengratis-id",
+      "name": "tokengratis-id",
+      "owner": "raymondchins",
+      "ownerUrl": "https://github.com/raymondchins",
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/12913191?v=4",
+      "url": "https://github.com/raymondchins/tokengratis-id",
+      "homepage": "https://tokengratis.id",
+      "description": "Directory free AI credits & free tier, Indonesia-first, auto-aggregated dari sumber komunitas. Aggregator transparan (bukan verifier), anti-halusinasi, maintenance nyaris nol.",
+      "language": "JavaScript",
+      "stars": 33,
+      "forks": 8,
+      "openIssues": 3,
+      "license": "MIT",
+      "topics": [],
+      "archived": false,
+      "pushedAt": "2026-12-20T22:11:14Z",
+      "createdAt": "2026-06-01T10:04:41Z"
+    },
+    {
       "slug": "pendig/rute-bayar",
       "fullName": "pendig/rute-bayar",
       "name": "rute-bayar",
@@ -1197,26 +1217,6 @@
       "archived": false,
       "pushedAt": "2026-09-04T22:43:43Z",
       "createdAt": "2026-05-05T01:16:45Z"
-    },
-    {
-      "slug": "raymondchins/tokengratis-id",
-      "fullName": "raymondchins/tokengratis-id",
-      "name": "tokengratis-id",
-      "owner": "raymondchins",
-      "ownerUrl": "https://github.com/raymondchins",
-      "ownerAvatar": "https://avatars.githubusercontent.com/u/12913191?v=4",
-      "url": "https://github.com/raymondchins/tokengratis-id",
-      "homepage": "https://tokengratis.id",
-      "description": "Directory free AI credits & free tier, Indonesia-first, auto-aggregated dari sumber komunitas. Aggregator transparan (bukan verifier), anti-halusinasi, maintenance nyaris nol.",
-      "language": "JavaScript",
-      "stars": 32,
-      "forks": 8,
-      "openIssues": 3,
-      "license": "MIT",
-      "topics": [],
-      "archived": false,
-      "pushedAt": "2026-12-19T21:56:32Z",
-      "createdAt": "2026-06-01T10:04:41Z"
     },
     {
       "slug": "galpratama/agent-cli",
@@ -1508,8 +1508,8 @@
       "description": "A fast, lightweight NumPy-like N-dimensional tensor library in C, built for high-performance scientific computing and AI workloads.",
       "language": "C",
       "stars": 13,
-      "forks": 1,
-      "openIssues": 0,
+      "forks": 2,
+      "openIssues": 2,
       "license": "MIT",
       "topics": [
         "asm",
@@ -1560,7 +1560,7 @@
       "language": "Rust",
       "stars": 12,
       "forks": 1,
-      "openIssues": 2,
+      "openIssues": 0,
       "license": "GPL-3.0",
       "topics": [
         "api",
@@ -1606,7 +1606,7 @@
         "system-programming-control-systems"
       ],
       "archived": false,
-      "pushedAt": "2026-12-20T16:34:39Z",
+      "pushedAt": "2026-12-21T06:34:42Z",
       "createdAt": "2026-07-09T15:14:16Z"
     },
     {
@@ -2241,14 +2241,14 @@
     {
       "name": "IndopenSource/awesome-indonesia",
       "url": "https://github.com/IndopenSource/awesome-indonesia",
-      "syncedAt": "2026-12-20T22:10:59.240Z"
+      "syncedAt": "2026-12-22T01:13:19.746Z"
     },
     {
       "name": "GitHub API",
       "url": "https://docs.github.com/en/rest/repos/repos#get-a-repository",
-      "syncedAt": "2026-12-20T22:10:59.240Z"
+      "syncedAt": "2026-12-22T01:13:19.746Z"
     }
   ],
-  "syncedAt": "2026-12-20T22:10:59.240Z",
+  "syncedAt": "2026-12-22T01:13:19.746Z",
   "count": 82
 }

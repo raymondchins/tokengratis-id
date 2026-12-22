@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T22:10:51.400Z",
+  "generatedAt": "2026-12-22T01:13:12.147Z",
   "outcome": "ok-with-warnings",
   "sources": {
     "mnfst/awesome-free-llm-apis": {
@@ -122,50 +122,34 @@
     "stats": {
       "prevProviders": 28,
       "nextProviders": 28,
-      "prevModels": 310,
+      "prevModels": 311,
       "nextModels": 311,
-      "totalDropPct": -0.3225806451612903,
+      "totalDropPct": 0,
       "disappeared": [],
       "shrunk": [],
       "churned": [],
       "fieldChurn": {
         "model": {
           "context": {
-            "eligible": 292,
+            "eligible": 293,
             "changed": 0,
             "ratioPct": 0,
             "examples": []
           },
           "maxOutput": {
-            "eligible": 133,
+            "eligible": 134,
             "changed": 0,
             "ratioPct": 0,
             "examples": []
           },
           "modality": {
-            "eligible": 253,
-            "changed": 34,
-            "ratioPct": 13.438735177865613,
-            "examples": [
-              {
-                "label": "cline/nemotron-3-5-lightning",
-                "from": "text",
-                "to": "text + reasoning"
-              },
-              {
-                "label": "google-gemini/gemini-4-hydrogen",
-                "from": "vision + audio + reasoning",
-                "to": "text + image + video + audio + pdf + reasoning"
-              },
-              {
-                "label": "google-gemini/gemini-embedding-2",
-                "from": "vision + audio + embedding",
-                "to": "text + image + audio + video + pdf + embedding"
-              }
-            ]
+            "eligible": 256,
+            "changed": 0,
+            "ratioPct": 0,
+            "examples": []
           },
           "rateLimit": {
-            "eligible": 192,
+            "eligible": 193,
             "changed": 0,
             "ratioPct": 0,
             "examples": []
