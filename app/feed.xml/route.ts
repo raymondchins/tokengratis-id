@@ -53,11 +53,11 @@ function escapeXml(value: string): string {
 /** RFC-822 date buat <pubDate> — pakai jam 00:00 UTC (changelog cuma
  * nyimpen tanggal, bukan jam). */
 function toRfc822(date: string): string {
-  try {
-    return new Date(`${date}T00:00:00Z`).toUTCString();
-  } catch {
+  const parsed = new Date(`${date}T00:00:00Z`);
+  if (Number.isNaN(parsed.getTime())) {
     return new Date(0).toUTCString();
   }
+  return parsed.toUTCString();
 }
 
 function entryTitle(entry: ChangelogEntry): string {
