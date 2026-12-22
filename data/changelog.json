@@ -1,5 +1,36 @@
 [
   {
+    "date": "2026-12-22",
+    "providersAdded": [],
+    "providersRemoved": [],
+    "models": [
+      {
+        "provider": "NVIDIA NIM",
+        "added": [],
+        "removed": [
+          "moonshotai/kimi-k2.6",
+          "mistralai/mistral-large-4-1t-a52b"
+        ]
+      },
+      {
+        "provider": "OpenRouter",
+        "added": [
+          "Particle AI: Particle-1 (free)"
+        ],
+        "removed": [
+          "ScaleDown: Toolcall Fast (free)"
+        ]
+      },
+      {
+        "provider": "Vaaya",
+        "added": [
+          "qwen/qwen3-embedding-8b:free"
+        ],
+        "removed": []
+      }
+    ]
+  },
+  {
     "date": "2026-12-20",
     "providersAdded": [],
     "providersRemoved": [],
@@ -1671,47 +1702,6 @@
         "removed": [
           "DeepSeek V4 Flash Vision Exp",
           "Ling 3.0 Flash Fin"
-        ]
-      }
-    ]
-  },
-  {
-    "date": "2026-09-29",
-    "providersAdded": [],
-    "providersRemoved": [],
-    "models": [
-      {
-        "provider": "Cline",
-        "added": [],
-        "removed": [
-          "Gemini 3.8 Flash"
-        ]
-      },
-      {
-        "provider": "Cloudflare Workers AI",
-        "added": [
-          "Mistral 7B",
-          "Qwen 1.5 7B"
-        ],
-        "removed": []
-      },
-      {
-        "provider": "Groq",
-        "added": [
-          "Moonshot Kimi K2",
-          "Moonshot Kimi K2 0905"
-        ],
-        "removed": [
-          "meta-llama/llama-prompt-guard-2-22m",
-          "meta-llama/llama-prompt-guard-2-86m",
-          "qwen/qwen3.8-27b"
-        ]
-      },
-      {
-        "provider": "LLM7.io",
-        "added": [],
-        "removed": [
-          "GLM-5.3-Flash"
         ]
       }
     ]

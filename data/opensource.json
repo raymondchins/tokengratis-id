@@ -11,9 +11,9 @@
       "homepage": "https://antislop.ai.id",
       "description": "Rules for an AI coding agent to filter out generic AI-generated UI designs, text, and code.",
       "language": "Python",
-      "stars": 11732,
-      "forks": 777,
-      "openIssues": 2,
+      "stars": 11769,
+      "forks": 779,
+      "openIssues": 3,
       "license": "MIT",
       "topics": [
         "accessibility",
@@ -99,7 +99,7 @@
       "description": "Simple and fast databaseless PHP blogging platform, and Flat-File CMS",
       "language": "PHP",
       "stars": 1370,
-      "forks": 307,
+      "forks": 308,
       "openIssues": 50,
       "license": "GPL-2.0",
       "topics": [
@@ -129,7 +129,7 @@
       "language": "PHP",
       "stars": 1243,
       "forks": 1200,
-      "openIssues": 375,
+      "openIssues": 379,
       "license": null,
       "topics": [
         "opensid",
@@ -150,9 +150,9 @@
       "homepage": "https://bridgeplay.dev",
       "description": "Free fork of NotProton: Windows Steam games in Mac Steam, on CodeWeavers' Wine and Apple's Game Porting Toolkit",
       "language": "Scala",
-      "stars": 1191,
-      "forks": 171,
-      "openIssues": 54,
+      "stars": 1198,
+      "forks": 172,
+      "openIssues": 58,
       "license": "GPL-3.0",
       "topics": [
         "apple-silicon",
@@ -171,7 +171,7 @@
         "winecx"
       ],
       "archived": false,
-      "pushedAt": "2026-12-22T00:40:22Z",
+      "pushedAt": "2026-12-22T23:25:22Z",
       "createdAt": "2026-10-20T03:13:58Z"
     },
     {
@@ -185,7 +185,7 @@
       "homepage": null,
       "description": "Windows desktop app that turns long-form YouTube videos into 9:16 short-form clips — AI highlight detection, face-tracking portrait reframe, and word-by-word captions.",
       "language": "TypeScript",
-      "stars": 1145,
+      "stars": 1148,
       "forks": 323,
       "openIssues": 1,
       "license": "MIT",
@@ -223,9 +223,9 @@
       "homepage": "https://ahmadrosid.github.io/nakama",
       "description": "The AI workspace where teams share agents, skills and automations that the whole company builds on.",
       "language": "TypeScript",
-      "stars": 893,
+      "stars": 894,
       "forks": 161,
-      "openIssues": 40,
+      "openIssues": 42,
       "license": "MIT",
       "topics": [
         "agents",
@@ -235,7 +235,7 @@
         "openai"
       ],
       "archived": false,
-      "pushedAt": "2026-12-21T17:48:46Z",
+      "pushedAt": "2026-12-22T15:09:56Z",
       "createdAt": "2026-05-23T06:02:30Z"
     },
     {
@@ -270,8 +270,8 @@
       "description": "Troupe any Agents in one UI for Claude, ChatGPT, Antigravity and 30+ more",
       "language": "Rust",
       "stars": 432,
-      "forks": 80,
-      "openIssues": 186,
+      "forks": 81,
+      "openIssues": 198,
       "license": "MIT",
       "topics": [
         "cross-platform",
@@ -289,7 +289,7 @@
         "workspace-manager"
       ],
       "archived": false,
-      "pushedAt": "2026-12-22T01:10:32Z",
+      "pushedAt": "2026-12-22T23:42:12Z",
       "createdAt": "2026-01-13T04:36:02Z"
     },
     {
@@ -303,7 +303,7 @@
       "homepage": "https://jokoui.web.id",
       "description": "Free Open Source Tailwind CSS Component for Sat-set Developers with Zero Configuration, Installation, and Setup",
       "language": "TypeScript",
-      "stars": 421,
+      "stars": 420,
       "forks": 28,
       "openIssues": 8,
       "license": "MIT",
@@ -331,7 +331,7 @@
       "description": "All your daily ADB, Fastboot, and scrcpy tools in one native app.",
       "language": "TypeScript",
       "stars": 393,
-      "forks": 49,
+      "forks": 48,
       "openIssues": 2,
       "license": "GPL-3.0",
       "topics": [
@@ -361,7 +361,7 @@
       "language": "Rust",
       "stars": 384,
       "forks": 38,
-      "openIssues": 8,
+      "openIssues": 13,
       "license": "Apache-2.0",
       "topics": [
         "agentic-ai",
@@ -386,7 +386,7 @@
         "token-optimization"
       ],
       "archived": false,
-      "pushedAt": "2026-12-20T17:15:29Z",
+      "pushedAt": "2026-12-22T16:53:32Z",
       "createdAt": "2026-03-15T03:38:04Z"
     },
     {
@@ -402,7 +402,7 @@
       "language": "Rust",
       "stars": 344,
       "forks": 34,
-      "openIssues": 17,
+      "openIssues": 19,
       "license": "Apache-2.0",
       "topics": [
         "agent-memory",
@@ -427,7 +427,7 @@
         "vector-database"
       ],
       "archived": false,
-      "pushedAt": "2026-12-19T23:58:07Z",
+      "pushedAt": "2026-12-22T18:53:59Z",
       "createdAt": "2026-05-29T00:27:31Z"
     },
     {
@@ -443,7 +443,7 @@
       "language": "TypeScript",
       "stars": 210,
       "forks": 41,
-      "openIssues": 12,
+      "openIssues": 16,
       "license": null,
       "topics": [
         "coding",
@@ -459,7 +459,7 @@
         "tiptap-editor"
       ],
       "archived": false,
-      "pushedAt": "2026-12-21T19:48:01Z",
+      "pushedAt": "2026-12-22T05:46:27Z",
       "createdAt": "2026-03-30T00:18:38Z"
     },
     {
@@ -481,6 +481,45 @@
       "archived": false,
       "pushedAt": "2026-10-04T07:55:56Z",
       "createdAt": "2026-06-20T09:48:06Z"
+    },
+    {
+      "slug": "mydisha/keirouter",
+      "fullName": "mydisha/keirouter",
+      "name": "keirouter",
+      "owner": "mydisha",
+      "ownerUrl": "https://github.com/mydisha",
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/7223792?v=4",
+      "url": "https://github.com/mydisha/keirouter",
+      "homepage": "https://keirouter.app",
+      "description": "Your friendly, blazing-fast, self-hostable AI gateway",
+      "language": "Go",
+      "stars": 172,
+      "forks": 58,
+      "openIssues": 12,
+      "license": "MIT",
+      "topics": [
+        "ai",
+        "ai-gateway",
+        "ai-router",
+        "anthropic",
+        "caveman",
+        "claude",
+        "claude-code",
+        "cursor",
+        "deepseek",
+        "glm",
+        "headroom",
+        "kiro",
+        "llm-gateway",
+        "openai",
+        "qoder",
+        "qwen",
+        "rtk",
+        "zai"
+      ],
+      "archived": false,
+      "pushedAt": "2026-12-22T09:01:10Z",
+      "createdAt": "2026-05-31T09:02:50Z"
     },
     {
       "slug": "ilhamrisky/tedi",
@@ -517,45 +556,6 @@
       "archived": false,
       "pushedAt": "2026-12-10T21:50:33Z",
       "createdAt": "2026-05-13T00:00:22Z"
-    },
-    {
-      "slug": "mydisha/keirouter",
-      "fullName": "mydisha/keirouter",
-      "name": "keirouter",
-      "owner": "mydisha",
-      "ownerUrl": "https://github.com/mydisha",
-      "ownerAvatar": "https://avatars.githubusercontent.com/u/7223792?v=4",
-      "url": "https://github.com/mydisha/keirouter",
-      "homepage": "https://keirouter.app",
-      "description": "Your friendly, blazing-fast, self-hostable AI gateway",
-      "language": "Go",
-      "stars": 171,
-      "forks": 57,
-      "openIssues": 9,
-      "license": "MIT",
-      "topics": [
-        "ai",
-        "ai-gateway",
-        "ai-router",
-        "anthropic",
-        "caveman",
-        "claude",
-        "claude-code",
-        "cursor",
-        "deepseek",
-        "glm",
-        "headroom",
-        "kiro",
-        "llm-gateway",
-        "openai",
-        "qoder",
-        "qwen",
-        "rtk",
-        "zai"
-      ],
-      "archived": false,
-      "pushedAt": "2026-12-16T21:03:34Z",
-      "createdAt": "2026-05-31T09:02:50Z"
     },
     {
       "slug": "adenaufal/anti-slop-writing",
@@ -650,11 +650,11 @@
       "language": "Java",
       "stars": 131,
       "forks": 100,
-      "openIssues": 2,
+      "openIssues": 1,
       "license": null,
       "topics": [],
       "archived": false,
-      "pushedAt": "2026-12-20T23:10:45Z",
+      "pushedAt": "2026-12-22T22:25:14Z",
       "createdAt": "2018-08-06T13:38:19Z"
     },
     {
@@ -698,7 +698,7 @@
       "language": "TypeScript",
       "stars": 108,
       "forks": 17,
-      "openIssues": 0,
+      "openIssues": 4,
       "license": null,
       "topics": [
         "browser-shell",
@@ -721,7 +721,7 @@
         "web-terminal"
       ],
       "archived": false,
-      "pushedAt": "2026-12-21T23:08:38Z",
+      "pushedAt": "2026-12-22T18:51:21Z",
       "createdAt": "2026-05-29T17:44:06Z"
     },
     {
@@ -797,7 +797,7 @@
       "license": "MIT",
       "topics": [],
       "archived": false,
-      "pushedAt": "2026-12-20T23:43:46Z",
+      "pushedAt": "2026-12-22T09:20:59Z",
       "createdAt": "2026-06-09T15:06:10Z"
     },
     {
@@ -833,7 +833,7 @@
       "language": "Ruby",
       "stars": 56,
       "forks": 7,
-      "openIssues": 16,
+      "openIssues": 17,
       "license": "MIT",
       "topics": [
         "agent-orchestration",
@@ -843,7 +843,7 @@
         "ruby"
       ],
       "archived": false,
-      "pushedAt": "2026-12-21T03:09:27Z",
+      "pushedAt": "2026-12-22T05:53:22Z",
       "createdAt": "2026-05-23T01:58:17Z"
     },
     {
@@ -1041,7 +1041,7 @@
         "omarchy"
       ],
       "archived": false,
-      "pushedAt": "2026-12-21T12:56:26Z",
+      "pushedAt": "2026-12-22T17:02:49Z",
       "createdAt": "2025-10-04T10:27:45Z"
     },
     {
@@ -1180,12 +1180,12 @@
       "description": "Directory free AI credits & free tier, Indonesia-first, auto-aggregated dari sumber komunitas. Aggregator transparan (bukan verifier), anti-halusinasi, maintenance nyaris nol.",
       "language": "JavaScript",
       "stars": 33,
-      "forks": 8,
-      "openIssues": 3,
+      "forks": 9,
+      "openIssues": 5,
       "license": "MIT",
       "topics": [],
       "archived": false,
-      "pushedAt": "2026-12-20T22:11:14Z",
+      "pushedAt": "2026-12-22T01:13:31Z",
       "createdAt": "2026-06-01T10:04:41Z"
     },
     {
@@ -1444,6 +1444,57 @@
       "createdAt": "2026-01-11T03:16:04Z"
     },
     {
+      "slug": "ahmadghaisanfad2/absen-kelas",
+      "fullName": "ahmadghaisanfad2/absen-kelas",
+      "name": "absen-kelas",
+      "owner": "ahmadghaisanfad2",
+      "ownerUrl": "https://github.com/ahmadghaisanfad2",
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/82021575?v=4",
+      "url": "https://github.com/ahmadghaisanfad2/absen-kelas",
+      "homepage": null,
+      "description": null,
+      "language": "TypeScript",
+      "stars": 13,
+      "forks": 4,
+      "openIssues": 3,
+      "license": "MIT",
+      "topics": [],
+      "archived": false,
+      "pushedAt": "2026-12-22T23:16:27Z",
+      "createdAt": "2026-05-31T14:34:04Z"
+    },
+    {
+      "slug": "rizukirr/numc",
+      "fullName": "rizukirr/numc",
+      "name": "numc",
+      "owner": "rizukirr",
+      "ownerUrl": "https://github.com/rizukirr",
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/230007457?v=4",
+      "url": "https://github.com/rizukirr/numc",
+      "homepage": null,
+      "description": "A fast, lightweight NumPy-like N-dimensional tensor library in C, built for high-performance scientific computing and AI workloads.",
+      "language": "C",
+      "stars": 13,
+      "forks": 2,
+      "openIssues": 0,
+      "license": "MIT",
+      "topics": [
+        "asm",
+        "blas",
+        "c-language",
+        "matrix-multiplication",
+        "numerical-computation",
+        "numpy",
+        "openblas",
+        "scientific-computing",
+        "simd",
+        "tensor"
+      ],
+      "archived": false,
+      "pushedAt": "2026-12-22T16:53:44Z",
+      "createdAt": "2026-03-12T09:55:51Z"
+    },
+    {
       "slug": "rahmanef63/si-coder-agent",
       "fullName": "rahmanef63/si-coder-agent",
       "name": "si-coder-agent",
@@ -1497,57 +1548,6 @@
       "createdAt": "2026-05-16T04:31:37Z"
     },
     {
-      "slug": "rizukirr/numc",
-      "fullName": "rizukirr/numc",
-      "name": "numc",
-      "owner": "rizukirr",
-      "ownerUrl": "https://github.com/rizukirr",
-      "ownerAvatar": "https://avatars.githubusercontent.com/u/230007457?v=4",
-      "url": "https://github.com/rizukirr/numc",
-      "homepage": null,
-      "description": "A fast, lightweight NumPy-like N-dimensional tensor library in C, built for high-performance scientific computing and AI workloads.",
-      "language": "C",
-      "stars": 13,
-      "forks": 2,
-      "openIssues": 2,
-      "license": "MIT",
-      "topics": [
-        "asm",
-        "blas",
-        "c-language",
-        "matrix-multiplication",
-        "numerical-computation",
-        "numpy",
-        "openblas",
-        "scientific-computing",
-        "simd",
-        "tensor"
-      ],
-      "archived": false,
-      "pushedAt": "2026-06-16T16:14:20Z",
-      "createdAt": "2026-03-12T09:55:51Z"
-    },
-    {
-      "slug": "ahmadghaisanfad2/absen-kelas",
-      "fullName": "ahmadghaisanfad2/absen-kelas",
-      "name": "absen-kelas",
-      "owner": "ahmadghaisanfad2",
-      "ownerUrl": "https://github.com/ahmadghaisanfad2",
-      "ownerAvatar": "https://avatars.githubusercontent.com/u/82021575?v=4",
-      "url": "https://github.com/ahmadghaisanfad2/absen-kelas",
-      "homepage": null,
-      "description": null,
-      "language": "TypeScript",
-      "stars": 13,
-      "forks": 4,
-      "openIssues": 2,
-      "license": "MIT",
-      "topics": [],
-      "archived": false,
-      "pushedAt": "2026-06-11T16:34:43Z",
-      "createdAt": "2026-05-31T14:34:04Z"
-    },
-    {
       "slug": "rizukirr/apic",
       "fullName": "rizukirr/apic",
       "name": "apic",
@@ -1588,7 +1588,7 @@
       "language": "Go",
       "stars": 11,
       "forks": 5,
-      "openIssues": 105,
+      "openIssues": 106,
       "license": "Apache-2.0",
       "topics": [
         "linux",
@@ -1606,7 +1606,7 @@
         "system-programming-control-systems"
       ],
       "archived": false,
-      "pushedAt": "2026-12-21T06:34:42Z",
+      "pushedAt": "2026-12-22T18:15:53Z",
       "createdAt": "2026-07-09T15:14:16Z"
     },
     {
@@ -1868,13 +1868,13 @@
       "createdAt": "2026-01-09T17:20:39Z"
     },
     {
-      "slug": "immutory/hippocrates",
-      "fullName": "Immutory/hippocrates",
+      "slug": "achmdfzn/hippocrates",
+      "fullName": "achmdfzn/hippocrates",
       "name": "hippocrates",
-      "owner": "Immutory",
-      "ownerUrl": "https://github.com/Immutory",
+      "owner": "achmdfzn",
+      "ownerUrl": "https://github.com/achmdfzn",
       "ownerAvatar": "https://avatars.githubusercontent.com/u/288616154?v=4",
-      "url": "https://github.com/Immutory/hippocrates",
+      "url": "https://github.com/achmdfzn/hippocrates",
       "homepage": "https://www.npmjs.com/package/hippocrates-middleware",
       "description": "Next.js security middleware with Redis-backed threat scoring, honeypot decoy routing, and Python ML engine for advanced detection.",
       "language": "TypeScript",
@@ -2170,11 +2170,11 @@
       "language": "TypeScript",
       "stars": 0,
       "forks": 0,
-      "openIssues": 7,
+      "openIssues": 9,
       "license": null,
       "topics": [],
       "archived": false,
-      "pushedAt": "2026-12-08T15:05:24Z",
+      "pushedAt": "2026-12-22T21:10:05Z",
       "createdAt": "2026-06-13T11:24:30Z"
     },
     {
@@ -2241,14 +2241,14 @@
     {
       "name": "IndopenSource/awesome-indonesia",
       "url": "https://github.com/IndopenSource/awesome-indonesia",
-      "syncedAt": "2026-12-22T01:13:19.746Z"
+      "syncedAt": "2026-12-22T23:43:19.802Z"
     },
     {
       "name": "GitHub API",
       "url": "https://docs.github.com/en/rest/repos/repos#get-a-repository",
-      "syncedAt": "2026-12-22T01:13:19.746Z"
+      "syncedAt": "2026-12-22T23:43:19.802Z"
     }
   ],
-  "syncedAt": "2026-12-22T01:13:19.746Z",
+  "syncedAt": "2026-12-22T23:43:19.802Z",
   "count": 82
 }
