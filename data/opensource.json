@@ -11,9 +11,9 @@
       "homepage": "https://antislop.ai.id",
       "description": "Rules for an AI coding agent to filter out generic AI-generated UI designs, text, and code.",
       "language": "Python",
-      "stars": 11807,
-      "forks": 782,
-      "openIssues": 2,
+      "stars": 11841,
+      "forks": 783,
+      "openIssues": 0,
       "license": "MIT",
       "topics": [
         "accessibility",
@@ -28,7 +28,7 @@
         "ui-design"
       ],
       "archived": false,
-      "pushedAt": "2026-12-23T03:32:15Z",
+      "pushedAt": "2026-12-24T04:22:17Z",
       "createdAt": "2026-08-07T10:29:56Z"
     },
     {
@@ -42,9 +42,9 @@
       "homepage": "https://uaparser.dev/",
       "description": "UAParser.js: The Essential Web Development Tool for User-Agent Detection. Detect Browsers, OS, Devices, Bots, Apps, AI Crawlers, and more. Run in Browser or Node",
       "language": "JavaScript",
-      "stars": 10221,
+      "stars": 10222,
       "forks": 1220,
-      "openIssues": 17,
+      "openIssues": 18,
       "license": "AGPL-3.0",
       "topics": [
         "ai-detection",
@@ -72,7 +72,7 @@
       "homepage": null,
       "description": "Plug n play avatar, turn name, email, and any other string into beautiful avatar (or gravatar), effortless.",
       "language": "PHP",
-      "stars": 1980,
+      "stars": 1981,
       "forks": 187,
       "openIssues": 1,
       "license": "MIT",
@@ -98,8 +98,8 @@
       "homepage": "https://www.htmly.com",
       "description": "Simple and fast databaseless PHP blogging platform, and Flat-File CMS",
       "language": "PHP",
-      "stars": 1370,
-      "forks": 308,
+      "stars": 1371,
+      "forks": 307,
       "openIssues": 50,
       "license": "GPL-2.0",
       "topics": [
@@ -129,7 +129,7 @@
       "language": "PHP",
       "stars": 1244,
       "forks": 1200,
-      "openIssues": 359,
+      "openIssues": 363,
       "license": null,
       "topics": [
         "opensid",
@@ -150,9 +150,9 @@
       "homepage": "https://bridgeplay.dev",
       "description": "Free fork of NotProton: Windows Steam games in Mac Steam, on CodeWeavers' Wine and Apple's Game Porting Toolkit",
       "language": "Scala",
-      "stars": 1201,
-      "forks": 172,
-      "openIssues": 59,
+      "stars": 1206,
+      "forks": 171,
+      "openIssues": 61,
       "license": "GPL-3.0",
       "topics": [
         "apple-silicon",
@@ -171,7 +171,7 @@
         "winecx"
       ],
       "archived": false,
-      "pushedAt": "2026-12-23T23:26:02Z",
+      "pushedAt": "2026-12-24T22:25:57Z",
       "createdAt": "2026-10-20T03:13:58Z"
     },
     {
@@ -185,7 +185,7 @@
       "homepage": null,
       "description": "Windows desktop app that turns long-form YouTube videos into 9:16 short-form clips — AI highlight detection, face-tracking portrait reframe, and word-by-word captions.",
       "language": "TypeScript",
-      "stars": 1148,
+      "stars": 1150,
       "forks": 323,
       "openIssues": 1,
       "license": "MIT",
@@ -225,7 +225,7 @@
       "language": "TypeScript",
       "stars": 895,
       "forks": 161,
-      "openIssues": 43,
+      "openIssues": 45,
       "license": "MIT",
       "topics": [
         "agents",
@@ -235,7 +235,7 @@
         "openai"
       ],
       "archived": false,
-      "pushedAt": "2026-12-23T19:29:37Z",
+      "pushedAt": "2026-12-24T12:28:08Z",
       "createdAt": "2026-05-23T06:02:30Z"
     },
     {
@@ -269,9 +269,9 @@
       "homepage": "https://usetroupe.dev",
       "description": "Troupe any Agents in one UI for Claude, ChatGPT, Antigravity and 30+ more",
       "language": "Rust",
-      "stars": 433,
+      "stars": 434,
       "forks": 81,
-      "openIssues": 201,
+      "openIssues": 213,
       "license": "MIT",
       "topics": [
         "cross-platform",
@@ -289,7 +289,7 @@
         "workspace-manager"
       ],
       "archived": false,
-      "pushedAt": "2026-12-23T23:39:54Z",
+      "pushedAt": "2026-12-24T23:21:39Z",
       "createdAt": "2026-01-13T04:36:02Z"
     },
     {
@@ -361,7 +361,7 @@
       "language": "Rust",
       "stars": 384,
       "forks": 38,
-      "openIssues": 16,
+      "openIssues": 17,
       "license": "Apache-2.0",
       "topics": [
         "agentic-ai",
@@ -400,9 +400,9 @@
       "homepage": "https://uteke.app",
       "description": "Long-term memory for AI agents (MCP). One Rust binary, offline, 98.2% recall@5 on LongMemEval-S. Works with Claude Code, Cursor, Codex. Self-host free or use Uteke Cloud.",
       "language": "Rust",
-      "stars": 346,
+      "stars": 347,
       "forks": 34,
-      "openIssues": 29,
+      "openIssues": 30,
       "license": "Apache-2.0",
       "topics": [
         "agent-memory",
@@ -443,7 +443,7 @@
       "language": "TypeScript",
       "stars": 210,
       "forks": 42,
-      "openIssues": 21,
+      "openIssues": 31,
       "license": null,
       "topics": [
         "coding",
@@ -459,7 +459,7 @@
         "tiptap-editor"
       ],
       "archived": false,
-      "pushedAt": "2026-12-23T23:39:45Z",
+      "pushedAt": "2026-12-24T23:07:22Z",
       "createdAt": "2026-03-30T00:18:38Z"
     },
     {
@@ -670,7 +670,7 @@
       "language": "Svelte",
       "stars": 118,
       "forks": 4,
-      "openIssues": 20,
+      "openIssues": 16,
       "license": "MIT",
       "topics": [
         "audio",
@@ -682,7 +682,7 @@
         "sveltekit"
       ],
       "archived": false,
-      "pushedAt": "2026-12-23T20:50:16Z",
+      "pushedAt": "2026-12-24T06:36:38Z",
       "createdAt": "2026-03-17T12:55:21Z"
     },
     {
@@ -698,7 +698,7 @@
       "language": "TypeScript",
       "stars": 108,
       "forks": 17,
-      "openIssues": 1,
+      "openIssues": 3,
       "license": null,
       "topics": [
         "browser-shell",
@@ -721,7 +721,7 @@
         "web-terminal"
       ],
       "archived": false,
-      "pushedAt": "2026-12-23T23:01:28Z",
+      "pushedAt": "2026-12-24T22:46:15Z",
       "createdAt": "2026-05-29T17:44:06Z"
     },
     {
@@ -833,7 +833,7 @@
       "language": "Ruby",
       "stars": 57,
       "forks": 7,
-      "openIssues": 31,
+      "openIssues": 2,
       "license": "MIT",
       "topics": [
         "agent-orchestration",
@@ -843,7 +843,7 @@
         "ruby"
       ],
       "archived": false,
-      "pushedAt": "2026-12-23T14:30:44Z",
+      "pushedAt": "2026-12-24T13:27:35Z",
       "createdAt": "2026-05-23T01:58:17Z"
     },
     {
@@ -1041,7 +1041,7 @@
         "omarchy"
       ],
       "archived": false,
-      "pushedAt": "2026-12-22T17:02:49Z",
+      "pushedAt": "2026-12-24T12:40:22Z",
       "createdAt": "2025-10-04T10:27:45Z"
     },
     {
@@ -1082,8 +1082,8 @@
       "homepage": "https://silong-os.vercel.app/",
       "description": "Open-source, self-hostable Notion/Obsidian-style workspace — block editor for notes, docs and lightweight databases, plus a knowledge graph over them. Next.js 16 · React 19 · Convex · Tailwind v4.",
       "language": "TypeScript",
-      "stars": 38,
-      "forks": 9,
+      "stars": 39,
+      "forks": 10,
       "openIssues": 0,
       "license": "MIT",
       "topics": [
@@ -1215,7 +1215,7 @@
       "license": "MIT",
       "topics": [],
       "archived": false,
-      "pushedAt": "2026-12-22T23:43:36Z",
+      "pushedAt": "2026-12-23T23:40:27Z",
       "createdAt": "2026-06-01T10:04:41Z"
     },
     {
@@ -1584,11 +1584,11 @@
       "ownerAvatar": "https://avatars.githubusercontent.com/u/301789713?v=4",
       "url": "https://github.com/NAEOS-foundation/naeos",
       "homepage": "https://naeos.dev",
-      "description": "The Enterprise AI Engineering Framework for building production-ready software with AI coding agents.",
+      "description": "Open-source AI Engineering Governance & Verification: an engineering control plane for AI coding agents, connecting specifications, policy, authorized execution, evidence, and independent verification.",
       "language": "Go",
       "stars": 11,
       "forks": 5,
-      "openIssues": 107,
+      "openIssues": 113,
       "license": "Apache-2.0",
       "topics": [
         "linux",
@@ -1606,7 +1606,7 @@
         "system-programming-control-systems"
       ],
       "archived": false,
-      "pushedAt": "2026-12-23T17:36:27Z",
+      "pushedAt": "2026-12-24T18:27:54Z",
       "createdAt": "2026-07-09T15:14:16Z"
     },
     {
@@ -2241,14 +2241,14 @@
     {
       "name": "IndopenSource/awesome-indonesia",
       "url": "https://github.com/IndopenSource/awesome-indonesia",
-      "syncedAt": "2026-12-23T23:40:17.104Z"
+      "syncedAt": "2026-12-24T23:22:03.645Z"
     },
     {
       "name": "GitHub API",
       "url": "https://docs.github.com/en/rest/repos/repos#get-a-repository",
-      "syncedAt": "2026-12-23T23:40:17.104Z"
+      "syncedAt": "2026-12-24T23:22:03.645Z"
     }
   ],
-  "syncedAt": "2026-12-23T23:40:17.104Z",
+  "syncedAt": "2026-12-24T23:22:03.645Z",
   "count": 82
 }
