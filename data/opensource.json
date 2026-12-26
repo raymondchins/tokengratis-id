@@ -11,8 +11,8 @@
       "homepage": "https://antislop.ai.id",
       "description": "Rules for an AI coding agent to filter out generic AI-generated UI designs, text, and code.",
       "language": "Python",
-      "stars": 11841,
-      "forks": 783,
+      "stars": 11924,
+      "forks": 788,
       "openIssues": 0,
       "license": "MIT",
       "topics": [
@@ -28,7 +28,7 @@
         "ui-design"
       ],
       "archived": false,
-      "pushedAt": "2026-12-24T04:22:17Z",
+      "pushedAt": "2026-12-26T13:50:21Z",
       "createdAt": "2026-08-07T10:29:56Z"
     },
     {
@@ -42,9 +42,9 @@
       "homepage": "https://uaparser.dev/",
       "description": "UAParser.js: The Essential Web Development Tool for User-Agent Detection. Detect Browsers, OS, Devices, Bots, Apps, AI Crawlers, and more. Run in Browser or Node",
       "language": "JavaScript",
-      "stars": 10222,
+      "stars": 10221,
       "forks": 1220,
-      "openIssues": 18,
+      "openIssues": 17,
       "license": "AGPL-3.0",
       "topics": [
         "ai-detection",
@@ -58,7 +58,7 @@
         "user-agent-parser"
       ],
       "archived": false,
-      "pushedAt": "2026-12-23T13:15:16Z",
+      "pushedAt": "2026-12-26T08:46:12Z",
       "createdAt": "2012-02-01T01:11:49Z"
     },
     {
@@ -72,9 +72,9 @@
       "homepage": null,
       "description": "Plug n play avatar, turn name, email, and any other string into beautiful avatar (or gravatar), effortless.",
       "language": "PHP",
-      "stars": 1981,
-      "forks": 187,
-      "openIssues": 1,
+      "stars": 1980,
+      "forks": 188,
+      "openIssues": 2,
       "license": "MIT",
       "topics": [
         "avatar",
@@ -128,8 +128,8 @@
       "description": "Sistem Informasi Desa (SID) yang sengaja dibuat terbuka agar dapat dikembangkan secara bersama-sama oleh komunitas peduli SID",
       "language": "PHP",
       "stars": 1244,
-      "forks": 1200,
-      "openIssues": 363,
+      "forks": 1201,
+      "openIssues": 367,
       "license": null,
       "topics": [
         "opensid",
@@ -150,9 +150,9 @@
       "homepage": "https://bridgeplay.dev",
       "description": "Free fork of NotProton: Windows Steam games in Mac Steam, on CodeWeavers' Wine and Apple's Game Porting Toolkit",
       "language": "Scala",
-      "stars": 1206,
-      "forks": 171,
-      "openIssues": 61,
+      "stars": 1218,
+      "forks": 172,
+      "openIssues": 56,
       "license": "GPL-3.0",
       "topics": [
         "apple-silicon",
@@ -171,7 +171,7 @@
         "winecx"
       ],
       "archived": false,
-      "pushedAt": "2026-12-24T22:25:57Z",
+      "pushedAt": "2026-12-26T22:24:52Z",
       "createdAt": "2026-10-20T03:13:58Z"
     },
     {
@@ -185,7 +185,7 @@
       "homepage": null,
       "description": "Windows desktop app that turns long-form YouTube videos into 9:16 short-form clips — AI highlight detection, face-tracking portrait reframe, and word-by-word captions.",
       "language": "TypeScript",
-      "stars": 1150,
+      "stars": 1152,
       "forks": 323,
       "openIssues": 1,
       "license": "MIT",
@@ -223,9 +223,9 @@
       "homepage": "https://ahmadrosid.github.io/nakama",
       "description": "The AI workspace where teams share agents, skills and automations that the whole company builds on.",
       "language": "TypeScript",
-      "stars": 895,
-      "forks": 161,
-      "openIssues": 45,
+      "stars": 897,
+      "forks": 162,
+      "openIssues": 36,
       "license": "MIT",
       "topics": [
         "agents",
@@ -235,7 +235,7 @@
         "openai"
       ],
       "archived": false,
-      "pushedAt": "2026-12-24T12:28:08Z",
+      "pushedAt": "2026-12-26T19:52:06Z",
       "createdAt": "2026-05-23T06:02:30Z"
     },
     {
@@ -250,7 +250,7 @@
       "description": "Package Laravel yang berisi data Provinsi, Kabupaten/Kota, dan Kecamatan/Desa di seluruh Indonesia.",
       "language": "PHP",
       "stars": 685,
-      "forks": 209,
+      "forks": 208,
       "openIssues": 1,
       "license": "MIT",
       "topics": [],
@@ -269,9 +269,9 @@
       "homepage": "https://usetroupe.dev",
       "description": "Troupe any Agents in one UI for Claude, ChatGPT, Antigravity and 30+ more",
       "language": "Rust",
-      "stars": 434,
+      "stars": 435,
       "forks": 81,
-      "openIssues": 213,
+      "openIssues": 135,
       "license": "MIT",
       "topics": [
         "cross-platform",
@@ -289,7 +289,7 @@
         "workspace-manager"
       ],
       "archived": false,
-      "pushedAt": "2026-12-24T23:21:39Z",
+      "pushedAt": "2026-12-26T22:31:48Z",
       "createdAt": "2026-01-13T04:36:02Z"
     },
     {
@@ -330,8 +330,8 @@
       "homepage": "https://adbkit.xyz",
       "description": "All your daily ADB, Fastboot, and scrcpy tools in one native app.",
       "language": "TypeScript",
-      "stars": 393,
-      "forks": 48,
+      "stars": 395,
+      "forks": 47,
       "openIssues": 2,
       "license": "GPL-3.0",
       "topics": [
@@ -400,7 +400,7 @@
       "homepage": "https://uteke.app",
       "description": "Long-term memory for AI agents (MCP). One Rust binary, offline, 98.2% recall@5 on LongMemEval-S. Works with Claude Code, Cursor, Codex. Self-host free or use Uteke Cloud.",
       "language": "Rust",
-      "stars": 347,
+      "stars": 348,
       "forks": 34,
       "openIssues": 30,
       "license": "Apache-2.0",
@@ -459,7 +459,7 @@
         "tiptap-editor"
       ],
       "archived": false,
-      "pushedAt": "2026-12-24T23:07:22Z",
+      "pushedAt": "2026-12-26T12:20:39Z",
       "createdAt": "2026-03-30T00:18:38Z"
     },
     {
@@ -494,8 +494,8 @@
       "description": "Your friendly, blazing-fast, self-hostable AI gateway",
       "language": "Go",
       "stars": 172,
-      "forks": 59,
-      "openIssues": 13,
+      "forks": 60,
+      "openIssues": 14,
       "license": "MIT",
       "topics": [
         "ai",
@@ -568,7 +568,7 @@
       "homepage": null,
       "description": "Stop your AI from writing like AI. A universal system prompt eliminating every known LLM style tell — works with Claude Code, Gemini CLI, Codex CLI, Copilot, Cursor, and any web AI.",
       "language": "Python",
-      "stars": 156,
+      "stars": 157,
       "forks": 12,
       "openIssues": 0,
       "license": "MIT",
@@ -650,11 +650,11 @@
       "language": "Java",
       "stars": 131,
       "forks": 100,
-      "openIssues": 2,
+      "openIssues": 1,
       "license": null,
       "topics": [],
       "archived": false,
-      "pushedAt": "2026-12-23T22:19:33Z",
+      "pushedAt": "2026-12-26T04:35:31Z",
       "createdAt": "2018-08-06T13:38:19Z"
     },
     {
@@ -668,7 +668,7 @@
       "homepage": "https://svelte-audio-ui.vercel.app/",
       "description": "A set of accessible and composable Audio UI components.",
       "language": "Svelte",
-      "stars": 118,
+      "stars": 119,
       "forks": 4,
       "openIssues": 16,
       "license": "MIT",
@@ -696,9 +696,9 @@
       "homepage": "https://manef.dev/mso/demo",
       "description": "Self-hosted Linux control plane for terminal, files, workflows and AI agents. Svelte 5 workspace, Bun API and optional Rust cockpit. Public alpha.",
       "language": "TypeScript",
-      "stars": 108,
-      "forks": 17,
-      "openIssues": 3,
+      "stars": 107,
+      "forks": 16,
+      "openIssues": 2,
       "license": null,
       "topics": [
         "browser-shell",
@@ -721,7 +721,7 @@
         "web-terminal"
       ],
       "archived": false,
-      "pushedAt": "2026-12-24T22:46:15Z",
+      "pushedAt": "2026-12-26T12:29:24Z",
       "createdAt": "2026-05-29T17:44:06Z"
     },
     {
@@ -781,8 +781,8 @@
       "description": "bansos.dev — Promo developer Indonesia: domain gratis, AI credits, cloud credits, hosting free-tier, API credits, database credits, startup credits, diskon tools coding & hosting gratis. Open source.",
       "language": "Svelte",
       "stars": 74,
-      "forks": 19,
-      "openIssues": 2,
+      "forks": 20,
+      "openIssues": 3,
       "license": "MIT",
       "topics": [
         "bansos",
@@ -833,7 +833,7 @@
       "language": "Ruby",
       "stars": 57,
       "forks": 7,
-      "openIssues": 2,
+      "openIssues": 4,
       "license": "MIT",
       "topics": [
         "agent-orchestration",
@@ -843,7 +843,7 @@
         "ruby"
       ],
       "archived": false,
-      "pushedAt": "2026-12-24T13:27:35Z",
+      "pushedAt": "2026-12-26T16:31:15Z",
       "createdAt": "2026-05-23T01:58:17Z"
     },
     {
@@ -1169,6 +1169,26 @@
       "createdAt": "2026-06-14T05:07:25Z"
     },
     {
+      "slug": "raymondchins/tokengratis-id",
+      "fullName": "raymondchins/tokengratis-id",
+      "name": "tokengratis-id",
+      "owner": "raymondchins",
+      "ownerUrl": "https://github.com/raymondchins",
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/12913191?v=4",
+      "url": "https://github.com/raymondchins/tokengratis-id",
+      "homepage": "https://tokengratis.id",
+      "description": "Directory free AI credits & free tier, Indonesia-first, auto-aggregated dari sumber komunitas. Aggregator transparan (bukan verifier), anti-halusinasi, maintenance nyaris nol.",
+      "language": "JavaScript",
+      "stars": 33,
+      "forks": 8,
+      "openIssues": 4,
+      "license": "MIT",
+      "topics": [],
+      "archived": false,
+      "pushedAt": "2026-12-26T05:39:28Z",
+      "createdAt": "2026-06-01T10:04:41Z"
+    },
+    {
       "slug": "pendig/rute-bayar",
       "fullName": "pendig/rute-bayar",
       "name": "rute-bayar",
@@ -1197,26 +1217,6 @@
       "archived": false,
       "pushedAt": "2026-09-04T22:43:43Z",
       "createdAt": "2026-05-05T01:16:45Z"
-    },
-    {
-      "slug": "raymondchins/tokengratis-id",
-      "fullName": "raymondchins/tokengratis-id",
-      "name": "tokengratis-id",
-      "owner": "raymondchins",
-      "ownerUrl": "https://github.com/raymondchins",
-      "ownerAvatar": "https://avatars.githubusercontent.com/u/12913191?v=4",
-      "url": "https://github.com/raymondchins/tokengratis-id",
-      "homepage": "https://tokengratis.id",
-      "description": "Directory free AI credits & free tier, Indonesia-first, auto-aggregated dari sumber komunitas. Aggregator transparan (bukan verifier), anti-halusinasi, maintenance nyaris nol.",
-      "language": "JavaScript",
-      "stars": 32,
-      "forks": 8,
-      "openIssues": 3,
-      "license": "MIT",
-      "topics": [],
-      "archived": false,
-      "pushedAt": "2026-12-23T23:40:27Z",
-      "createdAt": "2026-06-01T10:04:41Z"
     },
     {
       "slug": "galpratama/agent-cli",
@@ -1251,7 +1251,7 @@
       "language": "JavaScript",
       "stars": 25,
       "forks": 1,
-      "openIssues": 0,
+      "openIssues": 1,
       "license": "MIT",
       "topics": [
         "antigravity",
@@ -1269,7 +1269,7 @@
         "vibecoding"
       ],
       "archived": false,
-      "pushedAt": "2026-12-23T11:51:51Z",
+      "pushedAt": "2026-12-26T00:11:51Z",
       "createdAt": "2026-04-21T15:17:02Z"
     },
     {
@@ -1335,8 +1335,8 @@
       "homepage": "https://warungos.vercel.app",
       "description": null,
       "language": "TypeScript",
-      "stars": 21,
-      "forks": 7,
+      "stars": 22,
+      "forks": 8,
       "openIssues": 1,
       "license": null,
       "topics": [],
@@ -1414,7 +1414,7 @@
       "license": "MIT",
       "topics": [],
       "archived": false,
-      "pushedAt": "2026-09-26T07:25:55Z",
+      "pushedAt": "2026-12-26T00:23:55Z",
       "createdAt": "2026-06-15T14:35:14Z"
     },
     {
@@ -1451,7 +1451,7 @@
       "ownerUrl": "https://github.com/rizukirr",
       "ownerAvatar": "https://avatars.githubusercontent.com/u/230007457?v=4",
       "url": "https://github.com/rizukirr/numc",
-      "homepage": null,
+      "homepage": "https://rizukirr.github.io/numc-web/",
       "description": "A fast, lightweight NumPy-like N-dimensional tensor library in C, built for high-performance scientific computing and AI workloads.",
       "language": "C",
       "stars": 13,
@@ -1471,7 +1471,7 @@
         "tensor"
       ],
       "archived": false,
-      "pushedAt": "2026-12-23T13:13:52Z",
+      "pushedAt": "2026-12-26T20:06:43Z",
       "createdAt": "2026-03-12T09:55:51Z"
     },
     {
@@ -1576,6 +1576,26 @@
       "createdAt": "2026-06-04T12:15:07Z"
     },
     {
+      "slug": "rifqiakrm/code-island",
+      "fullName": "rifqiakrm/code-island",
+      "name": "code-island",
+      "owner": "rifqiakrm",
+      "ownerUrl": "https://github.com/rifqiakrm",
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/35358522?v=4",
+      "url": "https://github.com/rifqiakrm/code-island",
+      "homepage": "https://rifqiakrm.github.io/code-island/",
+      "description": "macOS app that turns your MacBook's notch into a live dashboard for Claude Code, Codex, etc",
+      "language": "Swift",
+      "stars": 12,
+      "forks": 3,
+      "openIssues": 1,
+      "license": "GPL-3.0",
+      "topics": [],
+      "archived": false,
+      "pushedAt": "2026-12-06T02:35:42Z",
+      "createdAt": "2026-04-23T06:17:57Z"
+    },
+    {
       "slug": "naeos-foundation/naeos",
       "fullName": "NAEOS-foundation/naeos",
       "name": "naeos",
@@ -1588,7 +1608,7 @@
       "language": "Go",
       "stars": 11,
       "forks": 5,
-      "openIssues": 113,
+      "openIssues": 122,
       "license": "Apache-2.0",
       "topics": [
         "linux",
@@ -1606,7 +1626,7 @@
         "system-programming-control-systems"
       ],
       "archived": false,
-      "pushedAt": "2026-12-24T18:27:54Z",
+      "pushedAt": "2026-12-26T17:31:33Z",
       "createdAt": "2026-07-09T15:14:16Z"
     },
     {
@@ -1639,26 +1659,6 @@
       "archived": false,
       "pushedAt": "2026-10-01T04:23:44Z",
       "createdAt": "2026-03-25T12:38:25Z"
-    },
-    {
-      "slug": "rifqiakrm/code-island",
-      "fullName": "rifqiakrm/code-island",
-      "name": "code-island",
-      "owner": "rifqiakrm",
-      "ownerUrl": "https://github.com/rifqiakrm",
-      "ownerAvatar": "https://avatars.githubusercontent.com/u/35358522?v=4",
-      "url": "https://github.com/rifqiakrm/code-island",
-      "homepage": "https://rifqiakrm.github.io/code-island/",
-      "description": "macOS app that turns your MacBook's notch into a live dashboard for Claude Code, Codex, etc",
-      "language": "Swift",
-      "stars": 10,
-      "forks": 3,
-      "openIssues": 1,
-      "license": "GPL-3.0",
-      "topics": [],
-      "archived": false,
-      "pushedAt": "2026-12-06T02:35:42Z",
-      "createdAt": "2026-04-23T06:17:57Z"
     },
     {
       "slug": "wauputr4/agent-proxmox",
@@ -2067,6 +2067,26 @@
       "createdAt": "2025-12-10T04:16:53Z"
     },
     {
+      "slug": "aofsnorth/artidor",
+      "fullName": "Aofsnorth/Artidor",
+      "name": "Artidor",
+      "owner": "Aofsnorth",
+      "ownerUrl": "https://github.com/Aofsnorth",
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/108259309?v=4",
+      "url": "https://github.com/Aofsnorth/Artidor",
+      "homepage": "https://artidor.vercel.app",
+      "description": null,
+      "language": "TypeScript",
+      "stars": 1,
+      "forks": 0,
+      "openIssues": 9,
+      "license": null,
+      "topics": [],
+      "archived": false,
+      "pushedAt": "2026-12-22T21:10:05Z",
+      "createdAt": "2026-06-13T11:24:30Z"
+    },
+    {
       "slug": "azmifauzan/suaranetijen",
       "fullName": "azmifauzan/suaranetijen",
       "name": "suaranetijen",
@@ -2158,26 +2178,6 @@
       "createdAt": "2026-06-04T02:35:05Z"
     },
     {
-      "slug": "aofsnorth/artidor",
-      "fullName": "Aofsnorth/Artidor",
-      "name": "Artidor",
-      "owner": "Aofsnorth",
-      "ownerUrl": "https://github.com/Aofsnorth",
-      "ownerAvatar": "https://avatars.githubusercontent.com/u/108259309?v=4",
-      "url": "https://github.com/Aofsnorth/Artidor",
-      "homepage": "https://artidor.vercel.app",
-      "description": null,
-      "language": "TypeScript",
-      "stars": 0,
-      "forks": 0,
-      "openIssues": 9,
-      "license": null,
-      "topics": [],
-      "archived": false,
-      "pushedAt": "2026-12-22T21:10:05Z",
-      "createdAt": "2026-06-13T11:24:30Z"
-    },
-    {
       "slug": "caturseptian/laravel-indonesia-territory",
       "fullName": "caturseptian/laravel-indonesia-territory",
       "name": "laravel-indonesia-territory",
@@ -2241,14 +2241,14 @@
     {
       "name": "IndopenSource/awesome-indonesia",
       "url": "https://github.com/IndopenSource/awesome-indonesia",
-      "syncedAt": "2026-12-24T23:22:03.645Z"
+      "syncedAt": "2026-12-26T22:39:02.436Z"
     },
     {
       "name": "GitHub API",
       "url": "https://docs.github.com/en/rest/repos/repos#get-a-repository",
-      "syncedAt": "2026-12-24T23:22:03.645Z"
+      "syncedAt": "2026-12-26T22:39:02.436Z"
     }
   ],
-  "syncedAt": "2026-12-24T23:22:03.645Z",
+  "syncedAt": "2026-12-26T22:39:02.436Z",
   "count": 82
 }

@@ -1,5 +1,31 @@
 [
   {
+    "date": "2026-12-26",
+    "providersAdded": [
+      {
+        "slug": "amd-radeon-cloud",
+        "name": "AMD Radeon Cloud"
+      }
+    ],
+    "providersRemoved": [],
+    "models": [
+      {
+        "provider": "Cline",
+        "added": [],
+        "removed": [
+          "Nemotron 3.5 Lightning"
+        ]
+      },
+      {
+        "provider": "Google Gemini",
+        "added": [],
+        "removed": [
+          "Gemini 2.5 Pro"
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-22",
     "providersAdded": [],
     "providersRemoved": [],
@@ -1688,21 +1714,6 @@
           "Apodex: Apodex 1.1 Mini (free)"
         ],
         "removed": []
-      }
-    ]
-  },
-  {
-    "date": "2026-09-30",
-    "providersAdded": [],
-    "providersRemoved": [],
-    "models": [
-      {
-        "provider": "OpenCode Zen",
-        "added": [],
-        "removed": [
-          "DeepSeek V4 Flash Vision Exp",
-          "Ling 3.0 Flash Fin"
-        ]
       }
     ]
   }
