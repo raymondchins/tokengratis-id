@@ -87,7 +87,7 @@ Semua field di atas BENERAN ada di sumber → **zero "Unknown"**. Field absent g
 
 ## Testing
 
-No automated tests yet — verify via Vercel preview + click-through. Pipeline harus punya smoke test: parse sumber → assert tiap entry punya `source` + `synced_at`, ga ada field yang di-infer.
+Pakai `npm test` untuk guard dan self-test offline. Saat iterasi, jalankan cek yang kena dampak sekali per batch. Untuk kosmetik cukup cek diff atau sintaks. Perubahan data dan pipeline tetap wajib lolos seluruh tes, termasuk smoke test yang memastikan setiap entri punya `source` dan `synced_at` tanpa menebak field. Ikuti cek sumber di `CONTRIBUTING.md`. Buka preview atau klik lewat browser hanya kalau diminta.
 
 ## Contributing
 
