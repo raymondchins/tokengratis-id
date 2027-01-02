@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-26T22:38:54.948Z",
+  "generatedAt": "2027-01-02T12:27:38.099Z",
   "outcome": "ok-with-warnings",
   "sources": {
     "mnfst/awesome-free-llm-apis": {
       "status": "ok",
-      "providers": 19,
-      "models": 86,
+      "providers": 23,
+      "models": 93,
       "shapeIssues": [
         {
           "severity": "warn",
@@ -13,31 +13,31 @@
           "field": "maxOutput",
           "rule": "maxoutput-shape",
           "count": 2,
-          "total": 79,
-          "ratio": 0.02531645569620253,
+          "total": 85,
+          "ratio": 0.023529411764705882,
           "samples": [
             "600",
             "400"
           ],
-          "message": "Field \"maxOutput\": 2/79 (3%) nilai TIDAK berbentuk token output yang wajar (contoh valid: \"8K\", \"Varies\", \"Model-dependent\"). Sample: 600, 400. Cek apakah kolom maxOutput di sumber \"mnfst/awesome-free-llm-apis\" ketuker dengan kolom lain (currency/tanggal/persentase/prosa bebas bukan bentuk maxOutput yang valid)."
+          "message": "Field \"maxOutput\": 2/85 (2%) nilai TIDAK berbentuk token output yang wajar (contoh valid: \"8K\", \"Varies\", \"Model-dependent\"). Sample: 600, 400. Cek apakah kolom maxOutput di sumber \"mnfst/awesome-free-llm-apis\" ketuker dengan kolom lain (currency/tanggal/persentase/prosa bebas bukan bentuk maxOutput yang valid)."
         }
       ]
     },
     "freellm.net": {
       "status": "ok",
       "providers": 23,
-      "models": 259,
+      "models": 265,
       "shapeIssues": [
         {
           "severity": "warn",
           "source": "freellm.net",
           "field": "maxOutput",
           "rule": "all-null-collapse",
-          "count": 259,
-          "total": 259,
+          "count": 265,
+          "total": 265,
           "ratio": 1,
           "samples": [],
-          "message": "Field \"maxOutput\": 100% null di 259 model dari sumber \"freellm.net\". Ini BISA legit (sumber emang ga publish kolom ini — persis kasus freellm.net yang Max Output-nya hilang dari layout baru, lihat INCIDENT 2026-07-25) ATAU tanda parser patah gagal narik kolom yang harusnya ada. Manusia perlu cek struktur sumber \"freellm.net\" langsung untuk mutusin."
+          "message": "Field \"maxOutput\": 100% null di 265 model dari sumber \"freellm.net\". Ini BISA legit (sumber emang ga publish kolom ini — persis kasus freellm.net yang Max Output-nya hilang dari layout baru, lihat INCIDENT 2026-07-25) ATAU tanda parser patah gagal narik kolom yang harusnya ada. Manusia perlu cek struktur sumber \"freellm.net\" langsung untuk mutusin."
         },
         {
           "severity": "warn",
@@ -79,8 +79,8 @@
     "cheahjs/free-llm-api-resources"
   ],
   "merged": {
-    "providers": 28,
-    "models": 269,
+    "providers": 32,
+    "models": 282,
     "shapeIssues": [
       {
         "severity": "warn",
@@ -88,12 +88,12 @@
         "field": "context",
         "rule": "context-shape",
         "count": 1,
-        "total": 249,
-        "ratio": 0.004016064257028112,
+        "total": 262,
+        "ratio": 0.003816793893129771,
         "samples": [
           "448"
         ],
-        "message": "Field \"context\": 1/249 (0%) nilai TIDAK berbentuk context window yang wajar (contoh valid: \"128K\", \"1M\", \"8192\"). Sample: 448. Ini pola PERSIS INCIDENT 2026-07-25 (kolom \"Score\" freellm.net kebaca sebagai context — nilai 40-81 telanjang tanpa unit K/M). Cek mapping header kolom di adapter sumber \"merged\" sebelum percaya angka ini."
+        "message": "Field \"context\": 1/262 (0%) nilai TIDAK berbentuk context window yang wajar (contoh valid: \"128K\", \"1M\", \"8192\"). Sample: 448. Ini pola PERSIS INCIDENT 2026-07-25 (kolom \"Score\" freellm.net kebaca sebagai context — nilai 40-81 telanjang tanpa unit K/M). Cek mapping header kolom di adapter sumber \"merged\" sebelum percaya angka ini."
       },
       {
         "severity": "warn",
@@ -101,13 +101,13 @@
         "field": "maxOutput",
         "rule": "maxoutput-shape",
         "count": 2,
-        "total": 130,
-        "ratio": 0.015384615384615385,
+        "total": 134,
+        "ratio": 0.014925373134328358,
         "samples": [
           "448",
           "600"
         ],
-        "message": "Field \"maxOutput\": 2/130 (2%) nilai TIDAK berbentuk token output yang wajar (contoh valid: \"8K\", \"Varies\", \"Model-dependent\"). Sample: 448, 600. Cek apakah kolom maxOutput di sumber \"merged\" ketuker dengan kolom lain (currency/tanggal/persentase/prosa bebas bukan bentuk maxOutput yang valid)."
+        "message": "Field \"maxOutput\": 2/134 (1%) nilai TIDAK berbentuk token output yang wajar (contoh valid: \"8K\", \"Varies\", \"Model-dependent\"). Sample: 448, 600. Cek apakah kolom maxOutput di sumber \"merged\" ketuker dengan kolom lain (currency/tanggal/persentase/prosa bebas bukan bentuk maxOutput yang valid)."
       }
     ]
   },
@@ -118,21 +118,24 @@
   "diffGuard": {
     "ok": false,
     "errors": [
+      "provider \"ollama-cloud\" disappeared (was in prev, missing in next)",
+      "provider \"xai\" disappeared (was in prev, missing in next)",
       "provider \"llm7-io\" model count dropped 72.7% (11 → 3), threshold is 40%",
       "provider \"nvidia-nim\" model count dropped 53.0% (83 → 39), threshold is 40%",
+      "provider \"opencode-zen\" model count dropped 50.0% (20 → 10), threshold is 40%",
       "provider \"llm7-io\" model ids churned 72.7% at same-ish count (overlap 27.3%, 11→3 ids) — possible source corruption",
-      "provider \"nvidia-nim\" model ids churned 53.0% at same-ish count (overlap 47.0%, 83→39 ids) — possible source corruption"
+      "provider \"nvidia-nim\" model ids churned 54.2% at same-ish count (overlap 45.8%, 83→39 ids) — possible source corruption",
+      "provider \"opencode-zen\" model ids churned 55.0% at same-ish count (overlap 45.0%, 20→10 ids) — possible source corruption"
     ],
-    "warnings": [
-      "provider \"xai\" disappeared, but catalog grew (28→28 providers, 310→269 models) — treating as normal upstream churn"
-    ],
+    "warnings": [],
     "stats": {
-      "prevProviders": 28,
-      "nextProviders": 28,
-      "prevModels": 310,
-      "nextModels": 269,
-      "totalDropPct": 13.225806451612904,
+      "prevProviders": 29,
+      "nextProviders": 32,
+      "prevModels": 323,
+      "nextModels": 282,
+      "totalDropPct": 12.693498452012383,
       "disappeared": [
+        "ollama-cloud",
         "xai"
       ],
       "shrunk": [
@@ -147,6 +150,12 @@
           "prev": 83,
           "next": 39,
           "dropPct": 53.01204819277109
+        },
+        {
+          "slug": "opencode-zen",
+          "prev": 20,
+          "next": 10,
+          "dropPct": 50
         }
       ],
       "churned": [
@@ -158,52 +167,42 @@
         },
         {
           "slug": "nvidia-nim",
-          "overlapPct": 46.98795180722892,
+          "overlapPct": 45.78313253012048,
           "prevIds": 83,
           "nextIds": 39
+        },
+        {
+          "slug": "opencode-zen",
+          "overlapPct": 45,
+          "prevIds": 20,
+          "nextIds": 10
         }
       ],
       "fieldChurn": {
         "model": {
           "context": {
-            "eligible": 235,
+            "eligible": 233,
             "changed": 0,
             "ratioPct": 0,
             "examples": []
           },
           "maxOutput": {
-            "eligible": 124,
+            "eligible": 122,
             "changed": 0,
             "ratioPct": 0,
             "examples": []
           },
           "modality": {
-            "eligible": 201,
+            "eligible": 202,
             "changed": 0,
             "ratioPct": 0,
             "examples": []
           },
           "rateLimit": {
-            "eligible": 144,
-            "changed": 8,
-            "ratioPct": 5.555555555555555,
-            "examples": [
-              {
-                "label": "openrouter/particle-ai/particle-1:free",
-                "from": "200 req/day (free tier)",
-                "to": "20 RPM, 50 req/day (1,000/day w/ $10 credit)"
-              },
-              {
-                "label": "openrouter/prime-intellect/intellect-4:free",
-                "from": "200 req/day (free tier)",
-                "to": "20 RPM, 50 req/day (1,000/day w/ $10 credit)"
-              },
-              {
-                "label": "openrouter/z-ai/glm-5.3:free",
-                "from": "200 req/day (free tier)",
-                "to": "20 RPM, 50 req/day (1,000/day w/ $10 credit)"
-              }
-            ]
+            "eligible": 155,
+            "changed": 0,
+            "ratioPct": 0,
+            "examples": []
           }
         },
         "provider": {
@@ -227,13 +226,18 @@
           },
           "maxContext": {
             "eligible": 24,
-            "changed": 1,
-            "ratioPct": 4.166666666666666,
+            "changed": 2,
+            "ratioPct": 8.333333333333332,
             "examples": [
               {
                 "label": "llm7-io",
                 "from": "1M",
                 "to": "262K"
+              },
+              {
+                "label": "opencode-zen",
+                "from": "4.2M",
+                "to": "1M"
               }
             ]
           }
@@ -249,24 +253,24 @@
       "field": "maxOutput",
       "rule": "maxoutput-shape",
       "count": 2,
-      "total": 79,
-      "ratio": 0.02531645569620253,
+      "total": 85,
+      "ratio": 0.023529411764705882,
       "samples": [
         "600",
         "400"
       ],
-      "message": "Field \"maxOutput\": 2/79 (3%) nilai TIDAK berbentuk token output yang wajar (contoh valid: \"8K\", \"Varies\", \"Model-dependent\"). Sample: 600, 400. Cek apakah kolom maxOutput di sumber \"mnfst/awesome-free-llm-apis\" ketuker dengan kolom lain (currency/tanggal/persentase/prosa bebas bukan bentuk maxOutput yang valid)."
+      "message": "Field \"maxOutput\": 2/85 (2%) nilai TIDAK berbentuk token output yang wajar (contoh valid: \"8K\", \"Varies\", \"Model-dependent\"). Sample: 600, 400. Cek apakah kolom maxOutput di sumber \"mnfst/awesome-free-llm-apis\" ketuker dengan kolom lain (currency/tanggal/persentase/prosa bebas bukan bentuk maxOutput yang valid)."
     },
     {
       "severity": "warn",
       "source": "freellm.net",
       "field": "maxOutput",
       "rule": "all-null-collapse",
-      "count": 259,
-      "total": 259,
+      "count": 265,
+      "total": 265,
       "ratio": 1,
       "samples": [],
-      "message": "Field \"maxOutput\": 100% null di 259 model dari sumber \"freellm.net\". Ini BISA legit (sumber emang ga publish kolom ini — persis kasus freellm.net yang Max Output-nya hilang dari layout baru, lihat INCIDENT 2026-07-25) ATAU tanda parser patah gagal narik kolom yang harusnya ada. Manusia perlu cek struktur sumber \"freellm.net\" langsung untuk mutusin."
+      "message": "Field \"maxOutput\": 100% null di 265 model dari sumber \"freellm.net\". Ini BISA legit (sumber emang ga publish kolom ini — persis kasus freellm.net yang Max Output-nya hilang dari layout baru, lihat INCIDENT 2026-07-25) ATAU tanda parser patah gagal narik kolom yang harusnya ada. Manusia perlu cek struktur sumber \"freellm.net\" langsung untuk mutusin."
     },
     {
       "severity": "warn",
@@ -296,12 +300,12 @@
       "field": "context",
       "rule": "context-shape",
       "count": 1,
-      "total": 249,
-      "ratio": 0.004016064257028112,
+      "total": 262,
+      "ratio": 0.003816793893129771,
       "samples": [
         "448"
       ],
-      "message": "Field \"context\": 1/249 (0%) nilai TIDAK berbentuk context window yang wajar (contoh valid: \"128K\", \"1M\", \"8192\"). Sample: 448. Ini pola PERSIS INCIDENT 2026-07-25 (kolom \"Score\" freellm.net kebaca sebagai context — nilai 40-81 telanjang tanpa unit K/M). Cek mapping header kolom di adapter sumber \"merged\" sebelum percaya angka ini."
+      "message": "Field \"context\": 1/262 (0%) nilai TIDAK berbentuk context window yang wajar (contoh valid: \"128K\", \"1M\", \"8192\"). Sample: 448. Ini pola PERSIS INCIDENT 2026-07-25 (kolom \"Score\" freellm.net kebaca sebagai context — nilai 40-81 telanjang tanpa unit K/M). Cek mapping header kolom di adapter sumber \"merged\" sebelum percaya angka ini."
     },
     {
       "severity": "warn",
@@ -309,35 +313,49 @@
       "field": "maxOutput",
       "rule": "maxoutput-shape",
       "count": 2,
-      "total": 130,
-      "ratio": 0.015384615384615385,
+      "total": 134,
+      "ratio": 0.014925373134328358,
       "samples": [
         "448",
         "600"
       ],
-      "message": "Field \"maxOutput\": 2/130 (2%) nilai TIDAK berbentuk token output yang wajar (contoh valid: \"8K\", \"Varies\", \"Model-dependent\"). Sample: 448, 600. Cek apakah kolom maxOutput di sumber \"merged\" ketuker dengan kolom lain (currency/tanggal/persentase/prosa bebas bukan bentuk maxOutput yang valid)."
+      "message": "Field \"maxOutput\": 2/134 (1%) nilai TIDAK berbentuk token output yang wajar (contoh valid: \"8K\", \"Varies\", \"Model-dependent\"). Sample: 448, 600. Cek apakah kolom maxOutput di sumber \"merged\" ketuker dengan kolom lain (currency/tanggal/persentase/prosa bebas bukan bentuk maxOutput yang valid)."
     }
   ],
   "quarantine": {
     "heldProviders": [
       {
-        "slug": "xai",
+        "slug": "ollama-cloud",
         "kind": "disappeared",
         "detail": "provider hilang dari hasil merge",
         "streak": 1,
         "needs": 3
       },
       {
+        "slug": "xai",
+        "kind": "disappeared",
+        "detail": "provider hilang dari hasil merge",
+        "streak": 2,
+        "needs": 3
+      },
+      {
         "slug": "llm7-io",
         "kind": "shrunk",
         "detail": "model 11 -> 3 (-73%)",
-        "streak": 1,
+        "streak": 2,
         "needs": 3
       },
       {
         "slug": "nvidia-nim",
         "kind": "shrunk",
         "detail": "model 83 -> 39 (-53%)",
+        "streak": 2,
+        "needs": 3
+      },
+      {
+        "slug": "opencode-zen",
+        "kind": "shrunk",
+        "detail": "model 20 -> 10 (-50%)",
         "streak": 1,
         "needs": 3
       }

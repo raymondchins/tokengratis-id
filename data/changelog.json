@@ -1,5 +1,71 @@
 [
   {
+    "date": "2027-01-02",
+    "providersAdded": [
+      {
+        "slug": "adaption-labs",
+        "name": "Adaption Labs"
+      },
+      {
+        "slug": "derouter",
+        "name": "deRouter"
+      },
+      {
+        "slug": "dl-new",
+        "name": "dl.new"
+      },
+      {
+        "slug": "flopmesh",
+        "name": "FLOPMesh"
+      },
+      {
+        "slug": "inferdex",
+        "name": "InferDex"
+      }
+    ],
+    "providersRemoved": [],
+    "models": [
+      {
+        "provider": "Agnes AI",
+        "added": [
+          "agnes-3.1-flash"
+        ],
+        "removed": []
+      },
+      {
+        "provider": "Cloudflare Workers AI",
+        "added": [],
+        "removed": [
+          "@cf/deepseek-ai/deepseek-v4.1-flash-1017"
+        ]
+      },
+      {
+        "provider": "Google Gemini",
+        "added": [
+          "Gemini 2.5 Pro"
+        ],
+        "removed": []
+      },
+      {
+        "provider": "Kilo Code",
+        "added": [
+          "nvidia/nemotron-3-ultra-550b-a55b:free",
+          "Particle AI: Particle-1 (free)",
+          "Prime Intellect: INTELLECT-4 (free)",
+          "Reflection: Beam 1.0 Contributor",
+          "ScaleDown: Toolcall (free)",
+          "Upstage: Solar Mini 4.5 (free)",
+          "LiquidAI: LFM3-1.7B (free)",
+          "Recursive: Flint 1.1 (free)",
+          "OpenRouter: Free Models Router"
+        ],
+        "removed": [
+          "nvidia/nemotron-3-ultra-550b-a55b:free"
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-26",
     "providersAdded": [
       {
@@ -1670,48 +1736,6 @@
         "provider": "OpenCode Zen",
         "added": [
           "GLM-5"
-        ],
-        "removed": []
-      }
-    ]
-  },
-  {
-    "date": "2026-10-01",
-    "providersAdded": [],
-    "providersRemoved": [
-      {
-        "slug": "github-models",
-        "name": "GitHub Models"
-      }
-    ],
-    "models": [
-      {
-        "provider": "Cline",
-        "added": [],
-        "removed": [
-          "Pixel Canary"
-        ]
-      },
-      {
-        "provider": "LLM7.io",
-        "added": [
-          "GLM-5.3-Flash"
-        ],
-        "removed": [
-          "DeepSeek V4 Flash 0731"
-        ]
-      },
-      {
-        "provider": "OpenCode Zen",
-        "added": [],
-        "removed": [
-          "Nemotron 3 Ultra 550B A55B"
-        ]
-      },
-      {
-        "provider": "OpenRouter",
-        "added": [
-          "Apodex: Apodex 1.1 Mini (free)"
         ],
         "removed": []
       }

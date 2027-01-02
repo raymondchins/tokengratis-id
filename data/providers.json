@@ -1,5 +1,112 @@
 [
   {
+    "slug": "adaption-labs",
+    "name": "Adaption Labs",
+    "category": null,
+    "country": null,
+    "flag": null,
+    "domain": null,
+    "logo": null,
+    "url": null,
+    "baseUrl": null,
+    "modalities": [
+      "text",
+      "image"
+    ],
+    "modelCount": 9,
+    "maxContext": "1M",
+    "freeLimit": null,
+    "moreModels": null,
+    "models": [
+      {
+        "id": "deepseek-v4-1-flash",
+        "name": "DeepSeek V4.1 Flash",
+        "context": "1.0M",
+        "maxOutput": "384K",
+        "modality": "text + reasoning",
+        "rateLimit": "25 RPM, 250K TPM (never-expiring free credits)"
+      },
+      {
+        "id": "glm-5-3-flash",
+        "name": "GLM 5.3 Flash",
+        "context": "1.0M",
+        "maxOutput": "128K",
+        "modality": "text + image + reasoning",
+        "rateLimit": "25 RPM, 250K TPM (never-expiring free credits)"
+      },
+      {
+        "id": "qwen-4-35b-a3b",
+        "name": "Qwen 4 35B A3B",
+        "context": "1.0M",
+        "maxOutput": "64K",
+        "modality": "text + image + reasoning",
+        "rateLimit": "25 RPM, 250K TPM (never-expiring free credits)"
+      },
+      {
+        "id": "glm-5-2",
+        "name": "GLM 5.2",
+        "context": "786K",
+        "maxOutput": null,
+        "modality": "text + reasoning",
+        "rateLimit": "25 RPM, 250K TPM (never-expiring free credits)"
+      },
+      {
+        "id": "nemotron-sea-lion-v4-8-120b-a12b",
+        "name": "Nemotron-SEA-LION-v4.8-120B-A12B",
+        "context": "262K",
+        "maxOutput": null,
+        "modality": "text + reasoning",
+        "rateLimit": "25 RPM, 250K TPM (never-expiring free credits)"
+      },
+      {
+        "id": "qwen-sea-lion-v5-397b-a17b-plus",
+        "name": "Qwen-SEA-LION-v5-397B-A17B-Plus",
+        "context": "262K",
+        "maxOutput": null,
+        "modality": "text + reasoning",
+        "rateLimit": "25 RPM, 250K TPM (never-expiring free credits)"
+      },
+      {
+        "id": "gemma-4-26b-a4b-instruct",
+        "name": "Gemma 4 26B A4B Instruct",
+        "context": "256K",
+        "maxOutput": null,
+        "modality": "text + image + reasoning",
+        "rateLimit": "25 RPM, 250K TPM (never-expiring free credits)"
+      },
+      {
+        "id": "gemma-4-31b-instruct",
+        "name": "Gemma 4 31B Instruct",
+        "context": "256K",
+        "maxOutput": null,
+        "modality": "text + image + reasoning",
+        "rateLimit": "25 RPM, 250K TPM (never-expiring free credits)"
+      },
+      {
+        "id": "qwen-3-5-397b",
+        "name": "Qwen 3.5 397B",
+        "context": "131K",
+        "maxOutput": null,
+        "modality": "text + image + reasoning",
+        "rateLimit": "25 RPM, 250K TPM (never-expiring free credits)"
+      }
+    ],
+    "sources": [
+      {
+        "name": "freellm.net",
+        "url": "https://freellm.net",
+        "syncedAt": "2027-01-02T12:27:38.302Z"
+      },
+      {
+        "name": "models.dev",
+        "url": "https://models.dev",
+        "syncedAt": "2027-01-02T12:27:38.331Z"
+      }
+    ],
+    "syncedAt": "2027-01-02T12:27:38.302Z",
+    "sourceUpdatedAt": null
+  },
+  {
     "slug": "agnes-ai",
     "name": "Agnes AI",
     "category": null,
@@ -15,7 +122,7 @@
       "image",
       "video"
     ],
-    "modelCount": 6,
+    "modelCount": 7,
     "maxContext": "256K",
     "freeLimit": null,
     "moreModels": null,
@@ -34,6 +141,14 @@
         "context": "256K",
         "maxOutput": "64K",
         "modality": "text + vision + image + reasoning",
+        "rateLimit": "Dynamic (30 RPM)"
+      },
+      {
+        "id": "agnes-3-1-flash",
+        "name": "agnes-3.1-flash",
+        "context": "256K",
+        "maxOutput": null,
+        "modality": "text",
         "rateLimit": "Dynamic (30 RPM)"
       },
       {
@@ -73,15 +188,15 @@
       {
         "name": "freellm.net",
         "url": "https://freellm.net",
-        "syncedAt": "2026-12-26T22:38:55.202Z"
+        "syncedAt": "2027-01-02T12:27:38.302Z"
       },
       {
         "name": "models.dev",
         "url": "https://models.dev",
-        "syncedAt": "2026-12-26T22:38:55.261Z"
+        "syncedAt": "2027-01-02T12:27:38.331Z"
       }
     ],
-    "syncedAt": "2026-12-26T22:38:55.202Z",
+    "syncedAt": "2027-01-02T12:27:38.302Z",
     "sourceUpdatedAt": null
   },
   {
@@ -140,16 +255,16 @@
       {
         "name": "mnfst/awesome-free-llm-apis",
         "url": "https://github.com/mnfst/awesome-free-llm-apis",
-        "syncedAt": "2026-12-26T22:38:55.131Z"
+        "syncedAt": "2027-01-02T12:27:38.218Z"
       },
       {
         "name": "freellm.net",
         "url": "https://freellm.net",
-        "syncedAt": "2026-12-26T22:38:55.202Z"
+        "syncedAt": "2027-01-02T12:27:38.302Z"
       }
     ],
-    "syncedAt": "2026-12-26T22:38:55.202Z",
-    "sourceUpdatedAt": "2026-11-15"
+    "syncedAt": "2027-01-02T12:27:38.302Z",
+    "sourceUpdatedAt": "2026-12-31"
   },
   {
     "slug": "amd-radeon-cloud",
@@ -296,15 +411,15 @@
       {
         "name": "freellm.net",
         "url": "https://freellm.net",
-        "syncedAt": "2026-12-26T22:38:55.202Z"
+        "syncedAt": "2027-01-02T12:27:38.302Z"
       },
       {
         "name": "models.dev",
         "url": "https://models.dev",
-        "syncedAt": "2026-12-26T22:38:55.261Z"
+        "syncedAt": "2027-01-02T12:27:38.331Z"
       }
     ],
-    "syncedAt": "2026-12-26T22:38:55.202Z",
+    "syncedAt": "2027-01-02T12:27:38.302Z",
     "sourceUpdatedAt": null
   },
   {
@@ -364,11 +479,11 @@
       {
         "name": "mnfst/awesome-free-llm-apis",
         "url": "https://github.com/mnfst/awesome-free-llm-apis",
-        "syncedAt": "2026-12-26T22:38:55.131Z"
+        "syncedAt": "2027-01-02T12:27:38.218Z"
       }
     ],
-    "syncedAt": "2026-12-26T22:38:55.131Z",
-    "sourceUpdatedAt": "2026-11-15"
+    "syncedAt": "2027-01-02T12:27:38.218Z",
+    "sourceUpdatedAt": "2026-12-31"
   },
   {
     "slug": "chutes-ai",
@@ -409,10 +524,10 @@
       {
         "name": "freellm.net",
         "url": "https://freellm.net",
-        "syncedAt": "2026-12-26T22:38:55.202Z"
+        "syncedAt": "2027-01-02T12:27:38.302Z"
       }
     ],
-    "syncedAt": "2026-12-26T22:38:55.202Z",
+    "syncedAt": "2027-01-02T12:27:38.302Z",
     "sourceUpdatedAt": null
   },
   {
@@ -464,11 +579,11 @@
       {
         "name": "mnfst/awesome-free-llm-apis",
         "url": "https://github.com/mnfst/awesome-free-llm-apis",
-        "syncedAt": "2026-12-26T22:38:55.131Z"
+        "syncedAt": "2027-01-02T12:27:38.218Z"
       }
     ],
-    "syncedAt": "2026-12-26T22:38:55.131Z",
-    "sourceUpdatedAt": "2026-11-15"
+    "syncedAt": "2027-01-02T12:27:38.218Z",
+    "sourceUpdatedAt": "2026-12-31"
   },
   {
     "slug": "cline",
@@ -502,10 +617,10 @@
       {
         "name": "freellm.net",
         "url": "https://freellm.net",
-        "syncedAt": "2026-12-26T22:38:55.202Z"
+        "syncedAt": "2027-01-02T12:27:38.302Z"
       }
     ],
-    "syncedAt": "2026-12-26T22:38:55.202Z",
+    "syncedAt": "2027-01-02T12:27:38.302Z",
     "sourceUpdatedAt": null
   },
   {
@@ -524,7 +639,7 @@
       "vision",
       "embeddings"
     ],
-    "modelCount": 25,
+    "modelCount": 24,
     "maxContext": "256K",
     "freeLimit": "10,000 Neurons/hari",
     "moreModels": "55 more models",
@@ -622,14 +737,6 @@
         "name": "@cf/daily-co/phonellm-mini-alpha-2",
         "context": "8K",
         "maxOutput": "262140",
-        "modality": null,
-        "rateLimit": null
-      },
-      {
-        "id": "cf-deepseek-ai-deepseek-v4-1-flash-1017",
-        "name": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
-        "context": "8K",
-        "maxOutput": "384K",
         "modality": null,
         "rateLimit": null
       },
@@ -734,21 +841,21 @@
       {
         "name": "mnfst/awesome-free-llm-apis",
         "url": "https://github.com/mnfst/awesome-free-llm-apis",
-        "syncedAt": "2026-12-26T22:38:55.131Z"
+        "syncedAt": "2027-01-02T12:27:38.218Z"
       },
       {
         "name": "freellm.net",
         "url": "https://freellm.net",
-        "syncedAt": "2026-12-26T22:38:55.202Z"
+        "syncedAt": "2027-01-02T12:27:38.302Z"
       },
       {
         "name": "models.dev",
         "url": "https://models.dev",
-        "syncedAt": "2026-12-26T22:38:55.261Z"
+        "syncedAt": "2027-01-02T12:27:38.331Z"
       }
     ],
-    "syncedAt": "2026-12-26T22:38:55.202Z",
-    "sourceUpdatedAt": "2026-11-15"
+    "syncedAt": "2027-01-02T12:27:38.302Z",
+    "sourceUpdatedAt": "2026-12-31"
   },
   {
     "slug": "cohere",
@@ -855,16 +962,155 @@
       {
         "name": "mnfst/awesome-free-llm-apis",
         "url": "https://github.com/mnfst/awesome-free-llm-apis",
-        "syncedAt": "2026-12-26T22:38:55.131Z"
+        "syncedAt": "2027-01-02T12:27:38.218Z"
       },
       {
         "name": "freellm.net",
         "url": "https://freellm.net",
-        "syncedAt": "2026-12-26T22:38:55.202Z"
+        "syncedAt": "2027-01-02T12:27:38.302Z"
       }
     ],
-    "syncedAt": "2026-12-26T22:38:55.202Z",
-    "sourceUpdatedAt": "2026-11-15"
+    "syncedAt": "2027-01-02T12:27:38.302Z",
+    "sourceUpdatedAt": "2026-12-31"
+  },
+  {
+    "slug": "derouter",
+    "name": "deRouter",
+    "category": "inference_provider",
+    "country": "US",
+    "flag": "🇺🇸",
+    "domain": "derouter.app",
+    "logo": "/logos/derouter.png",
+    "url": "https://derouter.app/app/#/keys",
+    "baseUrl": "https://api.derouter.app/v1",
+    "description": "Free messages with no key, no account and no card: 10 a day and 6 a minute per IP address, on the default model only, with answers up to 1,024 tokens. All visitors without a key share one daily budget, so the free messages can run out earlier. A router for about 560 models of other suppliers; the free model is an open-weight Gemma 4 31B build that deRouter pays Chutes to serve. OpenAI SDK-compatible.",
+    "modalities": [
+      "text",
+      "image"
+    ],
+    "modelCount": 1,
+    "maxContext": "131K",
+    "freeLimit": null,
+    "moreModels": null,
+    "models": [
+      {
+        "id": "coder3101/gemma-4-31B-it-heretic-TEE",
+        "name": "coder3101/gemma-4-31B-it-heretic-TEE",
+        "context": "131K",
+        "maxOutput": "1K",
+        "modality": "Text + Image",
+        "rateLimit": "6 RPM, 10 RPD (per IP, shared daily budget)"
+      }
+    ],
+    "sources": [
+      {
+        "name": "mnfst/awesome-free-llm-apis",
+        "url": "https://github.com/mnfst/awesome-free-llm-apis",
+        "syncedAt": "2027-01-02T12:27:38.218Z"
+      }
+    ],
+    "syncedAt": "2027-01-02T12:27:38.218Z",
+    "sourceUpdatedAt": "2026-12-31"
+  },
+  {
+    "slug": "dl-new",
+    "name": "dl.new",
+    "category": "inference_provider",
+    "country": "US",
+    "flag": "🇺🇸",
+    "domain": "dl.new",
+    "logo": "/logos/dl-new.png",
+    "url": "https://dl.new/keys",
+    "baseUrl": "https://api.dl.new/v1",
+    "description": "Permanent free tier, no credit card: 10M DeepSeek V4.1 Flash tokens/week (95.5% caching applied) with a GitHub sign-in (account-age check, one free account per person). Flat-rate router for coding agents; the same key works on OpenAI- and Anthropic-compatible endpoints.",
+    "modalities": [
+      "text"
+    ],
+    "modelCount": 1,
+    "maxContext": "1M",
+    "freeLimit": "Free (permanen)",
+    "moreModels": null,
+    "models": [
+      {
+        "id": "deepseek/deepseek-v4.1-flash-1214",
+        "name": "deepseek/deepseek-v4.1-flash-1214",
+        "context": "1M",
+        "maxOutput": "65K",
+        "modality": "Text (reasoning)",
+        "rateLimit": "10M tokens/week"
+      }
+    ],
+    "sources": [
+      {
+        "name": "mnfst/awesome-free-llm-apis",
+        "url": "https://github.com/mnfst/awesome-free-llm-apis",
+        "syncedAt": "2027-01-02T12:27:38.218Z"
+      }
+    ],
+    "syncedAt": "2027-01-02T12:27:38.218Z",
+    "sourceUpdatedAt": "2026-12-31"
+  },
+  {
+    "slug": "flopmesh",
+    "name": "FLOPMesh",
+    "category": "inference_provider",
+    "country": "US",
+    "flag": "🇺🇸",
+    "domain": "flopmesh.com",
+    "logo": "/logos/flopmesh.png",
+    "url": "https://flopmesh.com/broker",
+    "baseUrl": "https://api.flopmesh.com/v1",
+    "description": "Free tier served across calibrated GPUs on the FLOP decentralized network. No credit card, phone, or email required — mint a key directly via POST https://api.flopmesh.com/v1/free/keys (up to 3 keys/24h per IP). 30 RPM and 4 concurrent requests per key. Model lineup follows live network capacity — current list at /v1/models.",
+    "modalities": [
+      "text"
+    ],
+    "modelCount": 4,
+    "maxContext": "40K",
+    "freeLimit": "30 RPM/IP",
+    "moreModels": null,
+    "models": [
+      {
+        "id": "qwen/qwen3-14b",
+        "name": "qwen/qwen3-14b",
+        "context": "40K",
+        "maxOutput": "32K",
+        "modality": "Text (reasoning)",
+        "rateLimit": "30 RPM, 4 concurrent"
+      },
+      {
+        "id": "qwen/qwen3-4b",
+        "name": "qwen/qwen3-4b",
+        "context": "40K",
+        "maxOutput": "32K",
+        "modality": "Text",
+        "rateLimit": "30 RPM, 4 concurrent"
+      },
+      {
+        "id": "qwen/qwen2.5-14b-instruct",
+        "name": "qwen/qwen2.5-14b-instruct",
+        "context": "32K",
+        "maxOutput": "32K",
+        "modality": "Text",
+        "rateLimit": "30 RPM, 4 concurrent"
+      },
+      {
+        "id": "qwen/qwen3-32b-fp8",
+        "name": "qwen/qwen3-32b-fp8",
+        "context": "16K",
+        "maxOutput": "16K",
+        "modality": "Text (reasoning)",
+        "rateLimit": "30 RPM, 4 concurrent"
+      }
+    ],
+    "sources": [
+      {
+        "name": "mnfst/awesome-free-llm-apis",
+        "url": "https://github.com/mnfst/awesome-free-llm-apis",
+        "syncedAt": "2027-01-02T12:27:38.218Z"
+      }
+    ],
+    "syncedAt": "2027-01-02T12:27:38.218Z",
+    "sourceUpdatedAt": "2026-12-31"
   },
   {
     "slug": "glhf-chat",
@@ -905,10 +1151,10 @@
       {
         "name": "freellm.net",
         "url": "https://freellm.net",
-        "syncedAt": "2026-12-26T22:38:55.202Z"
+        "syncedAt": "2027-01-02T12:27:38.302Z"
       }
     ],
-    "syncedAt": "2026-12-26T22:38:55.202Z",
+    "syncedAt": "2027-01-02T12:27:38.302Z",
     "sourceUpdatedAt": null
   },
   {
@@ -968,21 +1214,21 @@
       {
         "name": "mnfst/awesome-free-llm-apis",
         "url": "https://github.com/mnfst/awesome-free-llm-apis",
-        "syncedAt": "2026-12-26T22:38:55.131Z"
+        "syncedAt": "2027-01-02T12:27:38.218Z"
       },
       {
         "name": "freellm.net",
         "url": "https://freellm.net",
-        "syncedAt": "2026-12-26T22:38:55.202Z"
+        "syncedAt": "2027-01-02T12:27:38.302Z"
       },
       {
         "name": "models.dev",
         "url": "https://models.dev",
-        "syncedAt": "2026-12-26T22:38:55.261Z"
+        "syncedAt": "2027-01-02T12:27:38.331Z"
       }
     ],
-    "syncedAt": "2026-12-26T22:38:55.202Z",
-    "sourceUpdatedAt": "2026-11-15"
+    "syncedAt": "2027-01-02T12:27:38.302Z",
+    "sourceUpdatedAt": "2026-12-31"
   },
   {
     "slug": "google-gemini",
@@ -1002,7 +1248,7 @@
       "video",
       "embeddings"
     ],
-    "modelCount": 14,
+    "modelCount": 15,
     "maxContext": "1M",
     "freeLimit": null,
     "moreModels": null,
@@ -1022,6 +1268,14 @@
         "maxOutput": "65K",
         "modality": "Text + Image + Audio + Video",
         "rateLimit": null
+      },
+      {
+        "id": "gemini-2-5-pro",
+        "name": "Gemini 2.5 Pro",
+        "context": "1.0M",
+        "maxOutput": null,
+        "modality": "text + image + audio + video + pdf + reasoning",
+        "rateLimit": "5 RPM, 50 RPD"
       },
       {
         "id": "gemini-3.1-flash-lite",
@@ -1124,21 +1378,21 @@
       {
         "name": "mnfst/awesome-free-llm-apis",
         "url": "https://github.com/mnfst/awesome-free-llm-apis",
-        "syncedAt": "2026-12-26T22:38:55.131Z"
+        "syncedAt": "2027-01-02T12:27:38.218Z"
       },
       {
         "name": "freellm.net",
         "url": "https://freellm.net",
-        "syncedAt": "2026-12-26T22:38:55.202Z"
+        "syncedAt": "2027-01-02T12:27:38.302Z"
       },
       {
         "name": "models.dev",
         "url": "https://models.dev",
-        "syncedAt": "2026-12-26T22:38:55.261Z"
+        "syncedAt": "2027-01-02T12:27:38.331Z"
       }
     ],
-    "syncedAt": "2026-12-26T22:38:55.202Z",
-    "sourceUpdatedAt": "2026-11-15"
+    "syncedAt": "2027-01-02T12:27:38.302Z",
+    "sourceUpdatedAt": "2026-12-31"
   },
   {
     "slug": "groq",
@@ -1238,21 +1492,59 @@
       {
         "name": "mnfst/awesome-free-llm-apis",
         "url": "https://github.com/mnfst/awesome-free-llm-apis",
-        "syncedAt": "2026-12-26T22:38:55.131Z"
+        "syncedAt": "2027-01-02T12:27:38.218Z"
       },
       {
         "name": "freellm.net",
         "url": "https://freellm.net",
-        "syncedAt": "2026-12-26T22:38:55.202Z"
+        "syncedAt": "2027-01-02T12:27:38.302Z"
       },
       {
         "name": "models.dev",
         "url": "https://models.dev",
-        "syncedAt": "2026-12-26T22:38:55.261Z"
+        "syncedAt": "2027-01-02T12:27:38.331Z"
       }
     ],
-    "syncedAt": "2026-12-26T22:38:55.202Z",
-    "sourceUpdatedAt": "2026-11-15"
+    "syncedAt": "2027-01-02T12:27:38.302Z",
+    "sourceUpdatedAt": "2026-12-31"
+  },
+  {
+    "slug": "inferdex",
+    "name": "InferDex",
+    "category": "inference_provider",
+    "country": "US",
+    "flag": "🇺🇸",
+    "domain": "inferdex.dev",
+    "logo": "/logos/inferdex.png",
+    "url": "https://inferdex.dev/signup",
+    "baseUrl": "https://inferdex.dev/v1",
+    "description": "Permanent free models with no credit card required (email verification only). 100M tokens/day and 1 concurrent request on free models (3 concurrent after $5 deposit). OpenAI, Anthropic, and Gemini compatible API.",
+    "modalities": [
+      "text"
+    ],
+    "modelCount": 1,
+    "maxContext": "1M",
+    "freeLimit": "$5 kredit",
+    "moreModels": null,
+    "models": [
+      {
+        "id": "inferdex/muse-ember-1.1:free",
+        "name": "inferdex/muse-ember-1.1:free",
+        "context": "1M",
+        "maxOutput": "65K",
+        "modality": "Text (reasoning)",
+        "rateLimit": "100M TPD, 1 concurrent"
+      }
+    ],
+    "sources": [
+      {
+        "name": "mnfst/awesome-free-llm-apis",
+        "url": "https://github.com/mnfst/awesome-free-llm-apis",
+        "syncedAt": "2027-01-02T12:27:38.218Z"
+      }
+    ],
+    "syncedAt": "2027-01-02T12:27:38.218Z",
+    "sourceUpdatedAt": "2026-12-31"
   },
   {
     "slug": "inpherio",
@@ -1303,11 +1595,11 @@
       {
         "name": "mnfst/awesome-free-llm-apis",
         "url": "https://github.com/mnfst/awesome-free-llm-apis",
-        "syncedAt": "2026-12-26T22:38:55.131Z"
+        "syncedAt": "2027-01-02T12:27:38.218Z"
       }
     ],
-    "syncedAt": "2026-12-26T22:38:55.131Z",
-    "sourceUpdatedAt": "2026-11-15"
+    "syncedAt": "2027-01-02T12:27:38.218Z",
+    "sourceUpdatedAt": "2026-12-31"
   },
   {
     "slug": "kilo-code",
@@ -1325,17 +1617,17 @@
       "image",
       "code"
     ],
-    "modelCount": 17,
+    "modelCount": 25,
     "maxContext": "1M",
     "freeLimit": null,
     "moreModels": null,
     "models": [
       {
-        "id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+        "id": "nvidia-nemotron-3-ultra-550b-a55b-free",
         "name": "nvidia/nemotron-3-ultra-550b-a55b:free",
-        "context": "1M",
-        "maxOutput": "65K",
-        "modality": "Text",
+        "context": "1.0M",
+        "maxOutput": null,
+        "modality": "text + reasoning",
         "rateLimit": "200 req/hr"
       },
       {
@@ -1344,7 +1636,7 @@
         "context": "1M",
         "maxOutput": "65K",
         "modality": "Text",
-        "rateLimit": "200 req/hr"
+        "rateLimit": null
       },
       {
         "id": "nvidia/nemotron-3.5-super-vl:free",
@@ -1352,7 +1644,31 @@
         "context": "1M",
         "maxOutput": "131K",
         "modality": "Multimodal",
-        "rateLimit": "200 req/hr"
+        "rateLimit": null
+      },
+      {
+        "id": "particle-ai-particle-1-free",
+        "name": "Particle AI: Particle-1 (free)",
+        "context": "1.0M",
+        "maxOutput": null,
+        "modality": "text + image + reasoning",
+        "rateLimit": "~200 req/hr"
+      },
+      {
+        "id": "prime-intellect-intellect-4-free",
+        "name": "Prime Intellect: INTELLECT-4 (free)",
+        "context": "1.0M",
+        "maxOutput": null,
+        "modality": "text + reasoning",
+        "rateLimit": "~200 req/hr"
+      },
+      {
+        "id": "reflection-beam-1-0-contributor",
+        "name": "Reflection: Beam 1.0 Contributor",
+        "context": "1.0M",
+        "maxOutput": null,
+        "modality": "text + reasoning",
+        "rateLimit": "~200 req/hr"
       },
       {
         "id": "reflection-beam-free",
@@ -1363,12 +1679,36 @@
         "rateLimit": "200 req/hr"
       },
       {
+        "id": "scaledown-toolcall-free",
+        "name": "ScaleDown: Toolcall (free)",
+        "context": "1.0M",
+        "maxOutput": null,
+        "modality": "text",
+        "rateLimit": "~200 req/hr"
+      },
+      {
+        "id": "upstage-solar-mini-4-5-free",
+        "name": "Upstage: Solar Mini 4.5 (free)",
+        "context": "524K",
+        "maxOutput": null,
+        "modality": "text + reasoning",
+        "rateLimit": "~200 req/hr"
+      },
+      {
         "id": "dots-studio-dots-3-note-preview-free",
         "name": "dots-studio/dots-3-note-preview:free",
         "context": "512K",
         "maxOutput": null,
         "modality": "text + image + reasoning",
         "rateLimit": "200 req/hr"
+      },
+      {
+        "id": "liquidai-lfm3-1-7b-free",
+        "name": "LiquidAI: LFM3-1.7B (free)",
+        "context": "262K",
+        "maxOutput": null,
+        "modality": "text + reasoning",
+        "rateLimit": "~200 req/hr"
       },
       {
         "id": "nvidia-nemotron-3-super-120b-a12b-free",
@@ -1393,6 +1733,14 @@
         "maxOutput": null,
         "modality": "text + reasoning",
         "rateLimit": "200 req/hr"
+      },
+      {
+        "id": "recursive-flint-1-1-free",
+        "name": "Recursive: Flint 1.1 (free)",
+        "context": "262K",
+        "maxOutput": null,
+        "modality": "text + reasoning",
+        "rateLimit": "~200 req/hr"
       },
       {
         "id": "recursive-flint-v1-0-free",
@@ -1424,7 +1772,7 @@
         "context": "256K",
         "maxOutput": "32K",
         "modality": "Text",
-        "rateLimit": "200 req/hr"
+        "rateLimit": null
       },
       {
         "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
@@ -1432,7 +1780,7 @@
         "context": "256K",
         "maxOutput": "65K",
         "modality": "Multimodal",
-        "rateLimit": "200 req/hr"
+        "rateLimit": null
       },
       {
         "id": "stealth/glyph-cluster",
@@ -1440,7 +1788,15 @@
         "context": "256K",
         "maxOutput": "256K",
         "modality": "Text (code)",
-        "rateLimit": "200 req/hr"
+        "rateLimit": null
+      },
+      {
+        "id": "openrouter-free-models-router",
+        "name": "OpenRouter: Free Models Router",
+        "context": "200K",
+        "maxOutput": null,
+        "modality": "text + image + reasoning",
+        "rateLimit": "~200 req/hr"
       },
       {
         "id": "nvidia-nemotron-3-5-content-safety-free",
@@ -1464,28 +1820,28 @@
         "context": "Varies",
         "maxOutput": "Varies",
         "modality": "Text",
-        "rateLimit": "200 req/hr"
+        "rateLimit": null
       }
     ],
     "sources": [
       {
         "name": "mnfst/awesome-free-llm-apis",
         "url": "https://github.com/mnfst/awesome-free-llm-apis",
-        "syncedAt": "2026-12-26T22:38:55.131Z"
+        "syncedAt": "2027-01-02T12:27:38.218Z"
       },
       {
         "name": "freellm.net",
         "url": "https://freellm.net",
-        "syncedAt": "2026-12-26T22:38:55.202Z"
+        "syncedAt": "2027-01-02T12:27:38.302Z"
       },
       {
         "name": "models.dev",
         "url": "https://models.dev",
-        "syncedAt": "2026-12-26T22:38:55.261Z"
+        "syncedAt": "2027-01-02T12:27:38.331Z"
       }
     ],
-    "syncedAt": "2026-12-26T22:38:55.202Z",
-    "sourceUpdatedAt": "2026-11-15"
+    "syncedAt": "2027-01-02T12:27:38.302Z",
+    "sourceUpdatedAt": "2026-12-31"
   },
   {
     "slug": "llm7-io",
@@ -1690,7 +2046,7 @@
         "id": "codestral",
         "name": "Codestral",
         "context": "128K",
-        "maxOutput": null,
+        "maxOutput": "8K",
         "modality": "text + code",
         "rateLimit": "~1 RPS, 500K TPM"
       },
@@ -1723,15 +2079,15 @@
       {
         "name": "freellm.net",
         "url": "https://freellm.net",
-        "syncedAt": "2026-12-26T22:38:55.202Z"
+        "syncedAt": "2027-01-02T12:27:38.302Z"
       },
       {
         "name": "models.dev",
         "url": "https://models.dev",
-        "syncedAt": "2026-12-26T22:38:55.261Z"
+        "syncedAt": "2027-01-02T12:27:38.331Z"
       }
     ],
-    "syncedAt": "2026-12-26T22:38:55.202Z",
+    "syncedAt": "2027-01-02T12:27:38.302Z",
     "sourceUpdatedAt": null
   },
   {
@@ -2032,21 +2388,21 @@
       {
         "name": "mnfst/awesome-free-llm-apis",
         "url": "https://github.com/mnfst/awesome-free-llm-apis",
-        "syncedAt": "2026-12-26T22:38:55.131Z"
+        "syncedAt": "2027-01-02T12:27:38.218Z"
       },
       {
         "name": "freellm.net",
         "url": "https://freellm.net",
-        "syncedAt": "2026-12-26T22:38:55.202Z"
+        "syncedAt": "2027-01-02T12:27:38.302Z"
       },
       {
         "name": "models.dev",
         "url": "https://models.dev",
-        "syncedAt": "2026-12-26T22:38:55.261Z"
+        "syncedAt": "2027-01-02T12:27:38.331Z"
       }
     ],
-    "syncedAt": "2026-12-26T22:38:55.202Z",
-    "sourceUpdatedAt": "2026-11-15"
+    "syncedAt": "2027-01-02T12:27:38.302Z",
+    "sourceUpdatedAt": "2026-12-31"
   },
   {
     "slug": "nvidia-nim",
@@ -2758,53 +3114,6 @@
     "sourceUpdatedAt": "2026-11-15"
   },
   {
-    "slug": "ollama-cloud",
-    "name": "Ollama Cloud",
-    "category": null,
-    "country": null,
-    "flag": null,
-    "domain": null,
-    "logo": null,
-    "url": null,
-    "baseUrl": null,
-    "modalities": [
-      "text",
-      "image",
-      "video"
-    ],
-    "modelCount": 2,
-    "maxContext": "1M",
-    "freeLimit": null,
-    "moreModels": null,
-    "models": [
-      {
-        "id": "deepseek-v4-pro",
-        "name": "deepseek-v4-pro",
-        "context": "1.0M",
-        "maxOutput": null,
-        "modality": "text + reasoning",
-        "rateLimit": "Session/weekly limits (unpublished)"
-      },
-      {
-        "id": "minimax-m3",
-        "name": "minimax-m3",
-        "context": "512K",
-        "maxOutput": null,
-        "modality": "text + image + video + reasoning",
-        "rateLimit": "Session/weekly limits (unpublished)"
-      }
-    ],
-    "sources": [
-      {
-        "name": "freellm.net",
-        "url": "https://freellm.net",
-        "syncedAt": "2026-12-26T22:38:55.202Z"
-      }
-    ],
-    "syncedAt": "2026-12-26T22:38:55.202Z",
-    "sourceUpdatedAt": null
-  },
-  {
     "slug": "opencode-zen",
     "name": "OpenCode Zen",
     "category": null,
@@ -3141,21 +3450,21 @@
       {
         "name": "openrouter.ai/api/v1/models",
         "url": "https://openrouter.ai/api/v1/models",
-        "syncedAt": "2026-12-26T22:38:55.126Z"
+        "syncedAt": "2027-01-02T12:27:38.211Z"
       },
       {
         "name": "mnfst/awesome-free-llm-apis",
         "url": "https://github.com/mnfst/awesome-free-llm-apis",
-        "syncedAt": "2026-12-26T22:38:55.131Z"
+        "syncedAt": "2027-01-02T12:27:38.218Z"
       },
       {
         "name": "freellm.net",
         "url": "https://freellm.net",
-        "syncedAt": "2026-12-26T22:38:55.202Z"
+        "syncedAt": "2027-01-02T12:27:38.302Z"
       }
     ],
-    "syncedAt": "2026-12-26T22:38:55.202Z",
-    "sourceUpdatedAt": "2026-11-15"
+    "syncedAt": "2027-01-02T12:27:38.302Z",
+    "sourceUpdatedAt": "2026-12-31"
   },
   {
     "slug": "ovhcloud-ai-endpoints",
@@ -3254,16 +3563,16 @@
       {
         "name": "mnfst/awesome-free-llm-apis",
         "url": "https://github.com/mnfst/awesome-free-llm-apis",
-        "syncedAt": "2026-12-26T22:38:55.131Z"
+        "syncedAt": "2027-01-02T12:27:38.218Z"
       },
       {
         "name": "freellm.net",
         "url": "https://freellm.net",
-        "syncedAt": "2026-12-26T22:38:55.202Z"
+        "syncedAt": "2027-01-02T12:27:38.302Z"
       }
     ],
-    "syncedAt": "2026-12-26T22:38:55.202Z",
-    "sourceUpdatedAt": "2026-11-15"
+    "syncedAt": "2027-01-02T12:27:38.302Z",
+    "sourceUpdatedAt": "2026-12-31"
   },
   {
     "slug": "perch-ai",
@@ -3314,15 +3623,15 @@
       {
         "name": "freellm.net",
         "url": "https://freellm.net",
-        "syncedAt": "2026-12-26T22:38:55.202Z"
+        "syncedAt": "2027-01-02T12:27:38.302Z"
       },
       {
         "name": "models.dev",
         "url": "https://models.dev",
-        "syncedAt": "2026-12-26T22:38:55.261Z"
+        "syncedAt": "2027-01-02T12:27:38.331Z"
       }
     ],
-    "syncedAt": "2026-12-26T22:38:55.202Z",
+    "syncedAt": "2027-01-02T12:27:38.302Z",
     "sourceUpdatedAt": null
   },
   {
@@ -3390,11 +3699,11 @@
       {
         "name": "mnfst/awesome-free-llm-apis",
         "url": "https://github.com/mnfst/awesome-free-llm-apis",
-        "syncedAt": "2026-12-26T22:38:55.131Z"
+        "syncedAt": "2027-01-02T12:27:38.218Z"
       }
     ],
-    "syncedAt": "2026-12-26T22:38:55.131Z",
-    "sourceUpdatedAt": "2026-11-15"
+    "syncedAt": "2027-01-02T12:27:38.218Z",
+    "sourceUpdatedAt": "2026-12-31"
   },
   {
     "slug": "siliconflow",
@@ -3436,16 +3745,16 @@
       {
         "name": "mnfst/awesome-free-llm-apis",
         "url": "https://github.com/mnfst/awesome-free-llm-apis",
-        "syncedAt": "2026-12-26T22:38:55.131Z"
+        "syncedAt": "2027-01-02T12:27:38.218Z"
       },
       {
         "name": "freellm.net",
         "url": "https://freellm.net",
-        "syncedAt": "2026-12-26T22:38:55.202Z"
+        "syncedAt": "2027-01-02T12:27:38.302Z"
       }
     ],
-    "syncedAt": "2026-12-26T22:38:55.202Z",
-    "sourceUpdatedAt": "2026-11-15"
+    "syncedAt": "2027-01-02T12:27:38.302Z",
+    "sourceUpdatedAt": "2026-12-31"
   },
   {
     "slug": "vaaya",
@@ -3513,11 +3822,11 @@
       {
         "name": "mnfst/awesome-free-llm-apis",
         "url": "https://github.com/mnfst/awesome-free-llm-apis",
-        "syncedAt": "2026-12-26T22:38:55.131Z"
+        "syncedAt": "2027-01-02T12:27:38.218Z"
       }
     ],
-    "syncedAt": "2026-12-26T22:38:55.131Z",
-    "sourceUpdatedAt": "2026-11-15"
+    "syncedAt": "2027-01-02T12:27:38.218Z",
+    "sourceUpdatedAt": "2026-12-31"
   },
   {
     "slug": "z-ai-zhipu-ai",
@@ -3575,8 +3884,55 @@
       {
         "name": "mnfst/awesome-free-llm-apis",
         "url": "https://github.com/mnfst/awesome-free-llm-apis",
-        "syncedAt": "2026-12-26T22:38:55.131Z"
+        "syncedAt": "2027-01-02T12:27:38.218Z"
       },
+      {
+        "name": "freellm.net",
+        "url": "https://freellm.net",
+        "syncedAt": "2027-01-02T12:27:38.302Z"
+      }
+    ],
+    "syncedAt": "2027-01-02T12:27:38.302Z",
+    "sourceUpdatedAt": "2026-12-31"
+  },
+  {
+    "slug": "ollama-cloud",
+    "name": "Ollama Cloud",
+    "category": null,
+    "country": null,
+    "flag": null,
+    "domain": null,
+    "logo": null,
+    "url": null,
+    "baseUrl": null,
+    "modalities": [
+      "text",
+      "image",
+      "video"
+    ],
+    "modelCount": 2,
+    "maxContext": "1M",
+    "freeLimit": null,
+    "moreModels": null,
+    "models": [
+      {
+        "id": "deepseek-v4-pro",
+        "name": "deepseek-v4-pro",
+        "context": "1.0M",
+        "maxOutput": null,
+        "modality": "text + reasoning",
+        "rateLimit": "Session/weekly limits (unpublished)"
+      },
+      {
+        "id": "minimax-m3",
+        "name": "minimax-m3",
+        "context": "512K",
+        "maxOutput": null,
+        "modality": "text + image + video + reasoning",
+        "rateLimit": "Session/weekly limits (unpublished)"
+      }
+    ],
+    "sources": [
       {
         "name": "freellm.net",
         "url": "https://freellm.net",
@@ -3584,7 +3940,7 @@
       }
     ],
     "syncedAt": "2026-12-26T22:38:55.202Z",
-    "sourceUpdatedAt": "2026-11-15"
+    "sourceUpdatedAt": null
   },
   {
     "slug": "xai",

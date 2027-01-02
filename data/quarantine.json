@@ -1,29 +1,45 @@
 {
   "version": 1,
   "entries": {
-    "xai": {
+    "ollama-cloud": {
       "kind": "disappeared",
       "magnitude": 0,
       "detail": "provider hilang dari hasil merge",
       "streak": 1,
+      "firstSeen": "2027-01-02T12:27:38.098Z",
+      "lastSeen": "2027-01-02T12:27:38.098Z"
+    },
+    "xai": {
+      "kind": "disappeared",
+      "magnitude": 0,
+      "detail": "provider hilang dari hasil merge",
+      "streak": 2,
       "firstSeen": "2026-12-26T22:38:54.947Z",
-      "lastSeen": "2026-12-26T22:38:54.947Z"
+      "lastSeen": "2027-01-02T12:27:38.098Z"
     },
     "llm7-io": {
       "kind": "shrunk",
       "magnitude": 3,
       "detail": "model 11 -> 3 (-73%)",
-      "streak": 1,
+      "streak": 2,
       "firstSeen": "2026-12-26T22:38:54.947Z",
-      "lastSeen": "2026-12-26T22:38:54.947Z"
+      "lastSeen": "2027-01-02T12:27:38.098Z"
     },
     "nvidia-nim": {
       "kind": "shrunk",
       "magnitude": 39,
       "detail": "model 83 -> 39 (-53%)",
-      "streak": 1,
+      "streak": 2,
       "firstSeen": "2026-12-26T22:38:54.947Z",
-      "lastSeen": "2026-12-26T22:38:54.947Z"
+      "lastSeen": "2027-01-02T12:27:38.098Z"
+    },
+    "opencode-zen": {
+      "kind": "shrunk",
+      "magnitude": 10,
+      "detail": "model 20 -> 10 (-50%)",
+      "streak": 1,
+      "firstSeen": "2027-01-02T12:27:38.098Z",
+      "lastSeen": "2027-01-02T12:27:38.098Z"
     }
   }
 }
