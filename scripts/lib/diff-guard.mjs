@@ -113,6 +113,12 @@ function computeChurn(entries) {
  *                                                     lower floor because provider catalogs are naturally
  *                                                     much smaller than model catalogs.
  *
+ * @param {string[]} [opts.alreadyHeld=[]]  Slugs whose SAME anomaly is already in quarantine
+ *                                           (see continuingSlugs in quarantine.mjs). Left out of BOTH
+ *                                           sides of the total-drop check only: prev holds their old
+ *                                           record on purpose, so that loss was already measured on the
+ *                                           run that quarantined them. Every other rule still sees them.
+ *
  * @returns {{
  *   ok: boolean,
  *   errors: string[],
@@ -144,6 +150,7 @@ export function snapshotDiff(prev, next, opts = {}) {
     warnFieldChurnPct = 15,
     minFieldSample = 20,
     minProviderFieldSample = 10,
+    alreadyHeld = [],
   } = opts;
 
   const errors = [];
@@ -264,10 +271,21 @@ export function snapshotDiff(prev, next, opts = {}) {
   }
 
   // ── Rule 2: total model count drop ───────────────────────────────────────
-  if (totalDropPct !== null && totalDropPct > maxTotalDropPct) {
+  // INCIDENT 2026-12-27: prev memuat record LAMA provider yang lagi dikarantina,
+  // jadi kehilangan yang sama kehitung lagi tiap malam → fatal → streak ga
+  // pernah maju → macet permanen. Provider itu dikeluarin dari dua sisi; anomali
+  // BARU tetep kehitung penuh dengan ambang yang sama.
+  const heldSet = new Set(alreadyHeld);
+  const sumUnheld = (map) =>
+    [...map].reduce((a, [slug, n]) => (heldSet.has(slug) ? a : a + n), 0);
+  const prevUnheld = sumUnheld(prevMap);
+  const nextUnheld = sumUnheld(nextMap);
+  const unheldDropPct =
+    prevUnheld > 0 ? ((prevUnheld - nextUnheld) / prevUnheld) * 100 : null;
+  if (unheldDropPct !== null && unheldDropPct > maxTotalDropPct) {
     errors.push(
-      `total model count dropped ${totalDropPct.toFixed(1)}% ` +
-        `(${prevModels} → ${nextModels}), threshold is ${maxTotalDropPct}%`,
+      `total model count dropped ${unheldDropPct.toFixed(1)}% ` +
+        `(${prevUnheld} → ${nextUnheld}), threshold is ${maxTotalDropPct}%`,
     );
   }
 
@@ -811,6 +829,20 @@ if (process.argv.includes("--selftest")) {
         result.errors.some((e) => e.includes('field "description"') && e.includes("level provider")),
         `expected provider-level description churn error, got: ${result.errors.join("; ")}`,
       );
+    });
+
+    // ── (q) INCIDENT 2026-12-27: kehilangan yang udah dikarantina ga kehitung 2x ──
+    run("(q) already-held loss is not counted twice; new loss still is", () => {
+      const ids = (n) => Array.from({ length: n }, (_, i) => `m${i}`);
+      const prev = [makeProvider("held", ids(80)), makeProvider("a", ids(100)), makeProvider("b", ids(100))];
+      const next = [makeProvider("held", ids(30)), makeProvider("a", ids(100)), makeProvider("b", ids(100))];
+      const hasTotal = (r) => r.errors.some((e) => e.includes("total model count dropped"));
+      assert.ok(hasTotal(snapshotDiff(prev, next)), "first sighting must still trip the total check");
+      const again = snapshotDiff(prev, next, { alreadyHeld: ["held"] });
+      assert.ok(!hasTotal(again), `held loss counted twice: ${again.errors.join("; ")}`);
+      assert.ok(again.errors.some((e) => e.includes('provider "held"')), "per-provider error must remain");
+      const worse = [next[0], makeProvider("a", ids(65)), next[2]];
+      assert.ok(hasTotal(snapshotDiff(prev, worse, { alreadyHeld: ["held"] })), "new 17.5% loss must still fail");
     });
 
     console.log(`\n${passed + failed} tests — ${passed} passed, ${failed} failed\n`);

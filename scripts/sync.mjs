@@ -63,6 +63,7 @@ import {
   applyCarryForward,
   parseState as parseQuarantine,
   reconcile as reconcileQuarantine,
+  continuingSlugs,
 } from "./lib/quarantine.mjs";
 import { checkSourceFloor, updateBaselines } from "./lib/source-sanity.mjs";
 import { GENERIC_MODELS_PATTERN } from "./lib/normalize.mjs";
@@ -773,7 +774,12 @@ async function main() {
   //     model anjlok / 1 provider nyusut drastis → FAIL → push step di CI ga
   //     jalan → last-known-good tetep live. ALLOW_DATA_SHRINK=1 buat override
   //     (mis. sumber emang sengaja ngebuang provider).
-  const diff = snapshotDiff(prevProviders, providers, { minProviders: prevProviders.length ? Math.floor(prevProviders.length * 0.8) : null });
+  const diffOpts = { minProviders: prevProviders.length ? Math.floor(prevProviders.length * 0.8) : null };
+  let diff = snapshotDiff(prevProviders, providers, diffOpts);
+  // Snapshot lama memuat record LAMA provider yang lagi dikarantina — jangan
+  // hitung kehilangan yang sama dua kali di total (INCIDENT 2026-12-27).
+  const alreadyHeld = continuingSlugs(quarantineState, anomaliesFromStats(diff.stats));
+  if (alreadyHeld.length) diff = snapshotDiff(prevProviders, providers, { ...diffOpts, alreadyHeld });
   if (diff.warnings.length)
     console.warn("⚠ Snapshot guard:\n" + diff.warnings.join("\n"));
   report.diffGuard = { ok: diff.ok, errors: diff.errors, warnings: diff.warnings, stats: diff.stats };

@@ -114,6 +114,18 @@ function sameAnomaly(entry, anomaly) {
 }
 
 /**
+ * Slug yang anomalinya SAMA dengan yang udah dicatat di karantina. Dipakai
+ * diff-guard biar kehilangan yang udah ditahan ga kehitung dua kali di total.
+ * Anomali baru atau yang magnitude-nya berubah jauh SENGAJA ga masuk.
+ */
+export function continuingSlugs(state, anomalies) {
+  const entries = state?.entries ?? {};
+  return anomalies
+    .filter((a) => entries[a.slug] && sameAnomaly(entries[a.slug], a))
+    .map((a) => a.slug);
+}
+
+/**
  * Putusin tiap anomali: tahan (carry-forward) atau terima.
  *
  * @param {object} o
@@ -151,7 +163,10 @@ export function reconcile({ state, anomalies, totalProviders, now, confirmRuns =
   const nowMs = Date.parse(now);
   const stale = [];
   for (const [slug, e] of Object.entries(prevEntries)) {
-    if (!anomalies.some((a) => a.slug === slug)) continue;
+    const a = anomalies.find((x) => x.slug === slug);
+    if (!a) continue;
+    // Run ini ngegenapin streak → anomalinya stabil, bukan flapping.
+    if (sameAnomaly(e, a) && (e.streak ?? 1) + 1 >= confirmRuns) continue;
     const firstMs = Date.parse(e.firstSeen ?? now);
     if (!Number.isFinite(firstMs) || !Number.isFinite(nowMs)) continue;
     const days = (nowMs - firstMs) / 86_400_000;
@@ -357,6 +372,27 @@ function selftest() {
     const r = reconcile({ state, anomalies: mk(20), totalProviders: 24, now: "2026-07-10T00:00:00.000Z" });
     assert(r.fatal !== null, `flapping > ${MAX_QUARANTINE_DAYS} hari → fatal`);
     assert(r.carryForward.length === 0, "flapping kelamaan ga di-carry-forward lagi");
+  }
+
+  // 8b. Umur lewat batas TAPI run ini ngegenapin streak → stabil, diterima.
+  //     Streak belum genap tetep fatal.
+  {
+    const gone = anomaliesFromStats({ disappeared: ["x"], shrunk: [], churned: [] });
+    const mk = (streak) => ({ entries: { x: { kind: "disappeared", magnitude: 0, streak, firstSeen: "2026-07-01T00:00:00.000Z" } } });
+    const at = { anomalies: gone, totalProviders: 24, now: "2026-07-10T00:00:00.000Z" };
+    assert(reconcile({ state: mk(2), ...at }).accepted.length === 1, "lewat 7 hari tapi run ke-3 konsisten → diterima");
+    assert(reconcile({ state: mk(1), ...at }).fatal !== null, "lewat 7 hari dan baru run ke-2 → tetep fatal");
+  }
+
+  // 8c. continuingSlugs: cuma anomali yang sama; baru / memburuk ga ikut.
+  {
+    const state = { entries: { same: { kind: "shrunk", magnitude: 39 }, worse: { kind: "shrunk", magnitude: 39 } } };
+    const anomalies = anomaliesFromStats({
+      disappeared: ["baru"],
+      shrunk: [{ slug: "same", prev: 83, next: 39, dropPct: 53 }, { slug: "worse", prev: 83, next: 5, dropPct: 94 }],
+      churned: [],
+    });
+    assert(continuingSlugs(state, anomalies).join() === "same", "cuma anomali yang sama dianggap lanjutan");
   }
 
   // 9. Karantina normal (sembuh cepat) ga kena batas umur.
